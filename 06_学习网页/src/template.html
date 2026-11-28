@@ -181,6 +181,29 @@ kbd{font-family:"JetBrains Mono",monospace;font-size:11px;border:1px solid var(-
 .cathead:first-child{margin-top:0}
 .plist tr.grp th{background:transparent;border-bottom:2px solid var(--c);color:var(--ink);font-size:15px;padding-top:16px}
 .jump{margin-top:6px}
+/* 证据与文献 */
+.evid{margin-top:22px;padding-top:14px;border-top:2px solid var(--line)}
+.evid>h3{font-size:16px;margin:0 0 10px;color:var(--teal)}
+.pcard{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:var(--soft)}
+.pcard>summary{cursor:pointer;padding:8px 12px;font-size:14px;list-style:none;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pcard>summary::before{content:"+";font-family:"JetBrains Mono",monospace;color:var(--teal);width:12px}
+.pcard[open]>summary::before{content:"−"}
+.pcb{padding:0 14px 10px;font-size:14px}.pcb p{margin:6px 0}
+.ptitle{font-style:italic;color:var(--mute)}
+.warn{color:var(--bad)!important}
+.pfig{margin:14px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.pfig img{display:block;width:100%;height:auto;background:#fff;cursor:zoom-in}
+.pfig figcaption{padding:10px 14px;font-size:14px;border-top:1px solid var(--line)}
+.flab{font-weight:600;margin-bottom:6px;color:var(--ink)}
+.pfig dl{margin:0;display:grid;grid-template-columns:7em minmax(0,1fr);gap:4px 10px}
+.pfig dt{color:var(--teal);font-weight:600}.pfig dd{margin:0}
+@media(max-width:600px){.pfig dl{grid-template-columns:minmax(0,1fr)}}
+abbr.gl{text-decoration:underline dotted var(--teal);text-underline-offset:3px;cursor:help}
+#abbrpop{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);max-width:min(560px,92vw);background:var(--card);border:1px solid var(--teal);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.18);z-index:58;display:none;font-size:14px}
+#abbrpop.on{display:block}
+#zoom{position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:70;display:none;align-items:center;justify-content:center;padding:12px;cursor:zoom-out}
+#zoom.on{display:flex}#zoom img{max-width:100%;max-height:100%;background:#fff;border-radius:6px}
+.libgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
 mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
 @media(prefers-reduced-motion:no-preference){.card{animation:fade .25s ease}@keyframes fade{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}}
 </style>
@@ -230,6 +253,7 @@ window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$
   <div id="plistbox"></div>
  </div></section>
  <section id="routeView" class="view"><div class="wrap" id="route"></div></section>
+ <section id="libView" class="view"><div class="wrap" id="lib"></div></section>
 </main>
 
 <div class="modal" id="mGl"><div class="mbox gl"><h2>术语对照</h2><input id="glq" placeholder="搜索中文或英文"><dl id="gllist"></dl><button data-close>关闭</button></div></div>
@@ -245,6 +269,7 @@ window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$
  <div class="qrow" style="margin-top:16px"><button data-close>关闭</button></div>
 </div></div>
 <div class="modal" id="mStory"><div class="mbox"><h2 id="msTitle">本课主线</h2><div id="msBody"></div><button data-close>关闭</button></div></div>
+<div id="abbrpop"></div><div id="zoom"><img alt=""></div>
 <div class="toast" id="toast"><span id="toastMsg"></span><button id="toastUndo">撤销</button></div>
 <div id="pad" aria-label="方向键"><button class="u" data-pad="up" title="上一课（↑）" aria-label="上一课"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 15l6-6 6 6"/></svg></button><button class="l" data-pad="left" title="上一步（←）" aria-label="上一步"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 6l-6 6 6 6"/></svg></button><button class="d" data-pad="down" title="下一课（↓）" aria-label="下一课"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></button><button class="r" data-pad="right" title="下一步（→）" aria-label="下一步"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg></button></div>
 <div id="away"><div id="awayMsg"></div><div class="qrow"><button id="awayYes" class="pri">算学习</button><button id="awayNo">不算</button></div></div>
@@ -268,7 +293,7 @@ try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(blank(),JSON.parse(r)
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 let toastT=null;
 function toast(msg,undo){$('#toastMsg').textContent=msg;const t=$('#toast');t.classList.add('on');$('#toastUndo').style.display=undo?'':'none';$('#toastUndo').onclick=()=>{undo&&undo();t.classList.remove('on')};clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),8000)}
-function typeset(el){if(window.MathJax&&MathJax.typesetPromise){MathJax.typesetPromise([el]).catch(()=>{})}else setTimeout(()=>typeset(el),400)}
+function typeset(el,cb){if(window.MathJax&&MathJax.typesetPromise){MathJax.typesetPromise([el]).catch(()=>{}).then(()=>cb&&cb())}else setTimeout(()=>typeset(el,cb),400)}
 const fmt=ms=>{const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
 const stepKey=(l,i)=>l+':'+i;
 const nSteps=l=>Lm[l].steps.length+1;
@@ -345,7 +370,7 @@ function renderStep(){
   head=`<span>第 ${i+1} 步 · 约 ${s.min} 分钟</span>${s.points.length?'<span>'+s.points.map(ptag).join('　')+'</span>':''}${s.en?`<span class="en">${esc(s.en)}</span>`:''}`;
   body=s.body;qs=s.q.map(id=>Qm[id]);
   const srcs=[...new Set(s.points.flatMap(p=>P[p].src.map(x=>x.source)))];
-  if(srcs.length)src=`<div class="src">出处：${srcs.map(srcLabel).join('；')}</div>`;
+  if(srcs.length)src=`<div class="src">知识点来源：${srcs.map(srcLabel).join('；')}${(s.papers||[]).length?'<br>本步引用论文：'+s.papers.map(id=>`<a href="https://doi.org/${D.papers[id].doi}" target="_blank" rel="noopener">${esc(D.papers[id].cite)}</a>`).join('；'):''}</div>`;
  }else{title='逻辑主线';head=`<span>第 ${i+1} 步 · 约 5 分钟</span><span>回顾整课</span>`;
   body=`<p>不看细节，只看因果：这一课从什么问题出发，用什么思路和做法，得到什么结果，又留下什么新问题。每一环都可以点回对应的步骤。</p>${storyHTML(l)}`;qs=[MLQ['ml-'+l.id]];
   const ni=D.lessons.findIndex(x=>x.id===l.id)+1;if(ni<D.lessons.length)body+=`<p class="note">下一课：<a href="#lesson-${D.lessons[ni].id}-0">${D.lesson_label[D.lessons[ni].id]}　${esc(D.lessons[ni].title)}</a></p>`;
@@ -357,7 +382,7 @@ function renderStep(){
  <div class="lt">${D.lesson_label[l.id]}　${esc(l.title)}</div><h1 class="ctitle">${esc(title)}</h1><div class="body">${body}</div>
  ${qs.length?'<h3 style="font-size:16px;margin:18px 0 0">本步自测</h3>'+qs.map(qcard).join(''):''}${src}
  <div class="nav"><button ${i===0?'disabled':''} data-nav="-1">上一步</button><button class="donebtn ${S.sd[k]?'on':''}" data-done>${S.sd[k]?'已完成（再点取消）':'标记本步已完成'}</button><button class="pri" data-nav="1" ${last&&D.lessons.findIndex(x=>x.id===l.id)===D.lessons.length-1?'disabled':''}>下一步</button></div><div class="keys">键盘 <kbd>←</kbd> <kbd>→</kbd> 上一步 / 下一步，<kbd>↑</kbd> <kbd>↓</kbd> 上一课 / 下一课；右下角也有方向键</div></article>`;
- typeset($('#stage'));refreshSide();updProg();window.scrollTo({top:0});
+ typeset($('#stage'),()=>markAbbr($('#stage .body')));refreshSide();updProg();window.scrollTo({top:0});
 }
 $('#stage').addEventListener('click',e=>{
  const t=e.target.closest('[data-t]');if(t){const a=t.dataset.t;const k=stepKey(S.cur,S.curStep);
@@ -368,6 +393,30 @@ $('#stage').addEventListener('click',e=>{
  if(e.target.closest('[data-done]')){const k=stepKey(S.cur,S.curStep);S.sd[k]=!S.sd[k];if(!S.sd[k])delete S.sd[k];save();renderStep();return}
  const tc=e.target.closest('[data-tipclose]');if(tc){S.tips[tc.dataset.tipclose]=1;save();tc.parentElement.remove()}
 });
+// ---------- 缩写解释与图片放大 ----------
+const AB=D.glossary.filter(g=>g.abbr).sort((a,b)=>b.abbr.length-a.abbr.length);
+const abRe=new RegExp('(?<![A-Za-z0-9\\-])('+AB.map(g=>g.abbr.replace(/[.*+?^${}()|[\]\\\/&]/g,'\\$&')).join('|')+')(?![A-Za-z0-9])');
+const abMap=Object.fromEntries(AB.map(g=>[g.abbr,g]));
+function markAbbr(root){if(!root)return;const seen=new Set();const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('a,abbr,code,pre,mjx-container,summary,.flab,dt,script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+ const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+ for(const n of nodes){let txt=n.nodeValue;let m;const frag=document.createDocumentFragment();let changed=false;
+  while((m=txt.match(abRe))){const tok=m[1];if(seen.has(tok)){frag.append(txt.slice(0,m.index+tok.length));txt=txt.slice(m.index+tok.length);continue}
+   seen.add(tok);changed=true;frag.append(txt.slice(0,m.index));const a=document.createElement('abbr');a.className='gl';a.dataset.ab=tok;a.title=abMap[tok].zh+'：'+abMap[tok].def;a.textContent=tok;frag.append(a);txt=txt.slice(m.index+tok.length)}
+  if(changed){frag.append(txt);n.replaceWith(frag)}}}
+let abT=null;
+document.addEventListener('click',e=>{const a=e.target.closest('abbr.gl');if(a){const g=abMap[a.dataset.ab];const p=$('#abbrpop');p.innerHTML=`<b>${esc(g.abbr)}</b>　${esc(g.zh)}<br><span class="small">${esc(g.en)}</span><br>${esc(g.def)}`;p.classList.add('on');clearTimeout(abT);abT=setTimeout(()=>p.classList.remove('on'),9000);return}
+ if(!e.target.closest('#abbrpop'))$('#abbrpop').classList.remove('on');
+ const im=e.target.closest('img[data-zoom]');if(im){$('#zoom img').src=im.getAttribute('src');$('#zoom').classList.add('on');return}
+ if(e.target.closest('#zoom'))$('#zoom').classList.remove('on')});
+// ---------- 文献库 ----------
+function renderLib(){const ps=Object.entries(D.papers);
+ const used={};D.lessons.forEach(l=>l.steps.forEach((s,i)=>(s.papers||[]).forEach(p=>{(used[p]=used[p]||[]).push([l.id,i])})));
+ $('#lib').innerHTML=`<h2 style="font-size:22px;margin:4px 0 6px">文献库</h2><p class="small" style="margin:0 0 12px">课堂里引用的全部论文与原文图。"读取深度"说明编者读到了全文还是只读到摘要；只读到摘要的论文，引用其中数字前请核对原文。</p>
+ <h3 style="font-size:18px;margin:10px 0">论文（${ps.length} 篇）</h3>`+ps.map(([id,p])=>`<div>${paperCard(id)}<div class="small" style="margin:-4px 0 10px 12px">${(used[id]||[]).map(([l,i])=>`<a href="#lesson-${l}-${i}">${D.lesson_label[l]} 第 ${i+1} 步</a>`).join('、')||'课堂中暂未引用'}</div></div>`).join('')+
+ `<h3 style="font-size:18px;margin:18px 0 10px">原文图（${Object.keys(D.figs).length} 张）</h3><div class="libgrid">${Object.entries(D.figs).map(([id,f])=>`<figure class="pfig"><img src="${f.file}" alt="${esc(f.title)}" loading="lazy" data-zoom="${f.file}"><figcaption><div class="flab">${esc(f.label)}　${esc(f.title)}</div><div class="small">${f.what}</div></figcaption></figure>`).join('')}</div>`;
+ typeset($('#lib'),()=>markAbbr($('#lib')))}
+function paperCard(id){const p=D.papers[id];const warn=p.depth.startsWith('全文')?'':'<p class="small warn">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p>';
+ return `<details class="pcard"><summary><span class="chip">论文</span> <b>${esc(p.cite)}</b> · <i>${esc(p.journal)}</i> <span class="chip">读取深度：${esc(p.depth)}</span></summary><div class="pcb"><p class="ptitle">${esc(p.title)}</p>${warn}<p><b>研究了什么：</b>${esc(p.studied)}</p><p><b>怎么做的：</b>${esc(p.method)}</p><p><b>发现：</b>${esc(p.finding)}</p><p class="small"><a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">doi:${esc(p.doi)}</a> · 许可：${esc(p.license)}</p></div></details>`}
 // ---------- 方向键 ----------
 function goStep(d){const l=Lm[S.cur];let i=S.curStep+d;const li=D.lessons.findIndex(x=>x.id===l.id);
  if(i>l.steps.length){if(li<D.lessons.length-1)location.hash='lesson-'+D.lessons[li+1].id+'-0';return}
@@ -472,17 +521,17 @@ function renderRoute(){
 // ---------- 视图与路由 ----------
 let view='lesson',sub='map';
 function curView(){return view}
-function subtabs(){const r=$('#subtabs');if(view==='overview'){r.innerHTML=`<button class="sub ${sub==='map'?'on':''}" data-sub="map">地图</button><button class="sub ${sub==='route'?'on':''}" data-sub="route">学习路径</button>`}else if(view==='practice'){r.innerHTML=`<button class="sub on">练习</button>`}else r.innerHTML=''}
+function subtabs(){const r=$('#subtabs');if(view==='overview'){r.innerHTML=`<button class="sub ${sub==='map'?'on':''}" data-sub="map">地图</button><button class="sub ${sub==='lib'?'on':''}" data-sub="lib">文献库</button><button class="sub ${sub==='route'?'on':''}" data-sub="route">学习路径</button>`}else if(view==='practice'){r.innerHTML=`<button class="sub on">练习</button>`}else r.innerHTML=''}
 $('#subtabs').addEventListener('click',e=>{const b=e.target.closest('[data-sub]');if(b)location.hash=b.dataset.sub});
 function showView(v,s){view=v;if(s)sub=s;$$('.tab').forEach(t=>t.classList.toggle('on',t.dataset.v===v));
  $('#lessonView').classList.toggle('on',v==='lesson');$('#pad').classList.toggle('on',v==='lesson');$('#practiceView').classList.toggle('on',v==='practice');
- $('#mapView').classList.toggle('on',v==='overview'&&sub==='map');$('#routeView').classList.toggle('on',v==='overview'&&sub==='route');subtabs();
- if(v==='practice')renderPractice();if(v==='overview'&&sub==='map'){renderMapStatic();if(!vb0)initMap();paintMastered();paintColors()}if(v==='overview'&&sub==='route')renderRoute()}
+ $('#mapView').classList.toggle('on',v==='overview'&&sub==='map');$('#routeView').classList.toggle('on',v==='overview'&&sub==='route');$('#libView').classList.toggle('on',v==='overview'&&sub==='lib');subtabs();
+ if(v==='practice')renderPractice();if(v==='overview'&&sub==='map'){renderMapStatic();if(!vb0)initMap();paintMastered();paintColors()}if(v==='overview'&&sub==='route')renderRoute();if(v==='overview'&&sub==='lib')renderLib()}
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;const v=b.dataset.v;location.hash=v==='lesson'?'lesson-'+S.cur+'-'+S.curStep:v==='practice'?'practice':(sub||'map')});
 function route(){const h=location.hash.slice(1);let m;
  if((m=h.match(/^lesson-(L\w+?)-(\d+)$/))&&Lm[m[1]]){S.cur=m[1];S.curStep=Math.min(+m[2],Lm[m[1]].steps.length);save();showView('lesson');renderStep()}
  else if(h==='practice')showView('practice');
- else if(h==='map'||h==='route')showView('overview',h);
+ else if(h==='map'||h==='route'||h==='lib')showView('overview',h);
  else if((m=h.match(/^pt-(.+)$/))&&P[m[1]]){showView('overview','map');requestAnimationFrame(()=>{selectPt(m[1]);centerOn(m[1])})}
  else if((m=h.match(/^q-(.+)$/))){pf={mod:'all',st:'all'};showView('practice');setTimeout(()=>{const el=document.getElementById('q-'+m[1]);el&&el.scrollIntoView({block:'center'})},80)}
  else{showView('lesson');renderStep()}}

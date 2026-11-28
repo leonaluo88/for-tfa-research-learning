@@ -5,6 +5,10 @@ from c_points import COURSE, MODULES, SOURCES, POINTS, STORYLINE, GLOSSARY, ROUT
 from c_lessons1 import L0, L1, L2, L3
 from c_lessons2 import L4, L5, LR2
 from c_questions import Q
+from c_papers import PAPERS, FIGS
+from c_evidence import E as EVID
+from c_points import ABBR
+import html as _html
 
 LESSONS = [L0, L1, L2, L3, L4, L5, LR2]
 LESSON_LABEL = {"L0": "第 0 课", "L1": "第 1 课", "L2": "第 2 课", "L3": "第 3 课", "L4": "第 4 课", "L5": "第 5 课", "LR2": "方向 2 专题"}
@@ -44,6 +48,50 @@ for L in LESSONS:
 gen_pts = {x for L in LESSONS for x in L["points"]}
 for x in gen_pts:
     if not any(x in q["points"] for q in Q): errs.append(f"知识点无题 {x}")
+
+# --- 证据与文献：追加到步骤正文，并展开论文卡片和原文图
+def paper_html(pid_):
+    p = PAPERS[pid_]
+    warn = '' if p['depth'].startswith('全文') else '<p class="small warn">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p>'
+    return (f'<details class="pcard"><summary><span class="chip">论文</span> <b>{p["cite"]}</b> · <i>{p["journal"]}</i> <span class="chip">读取深度：{p["depth"]}</span></summary>'
+            f'<div class="pcb"><p class="ptitle">{p["title"]}</p>{warn}<p><b>研究了什么：</b>{p["studied"]}</p><p><b>怎么做的：</b>{p["method"]}</p><p><b>发现：</b>{p["finding"]}</p>'
+            f'<p class="small"><a href="https://doi.org/{p["doi"]}" target="_blank" rel="noopener">doi:{p["doi"]}</a> · 许可：{p["license"]}</p></div></details>')
+def fig_html(fid):
+    f = FIGS[fid]; p = PAPERS[f['paper']]
+    return (f'<figure class="pfig" id="fig-{fid}"><img src="{f["file"]}" alt="{_html.escape(f["title"])}" loading="lazy" data-zoom="{f["file"]}">'
+            f'<figcaption><div class="flab">{f["label"]}　{f["title"]}</div><dl><dt>这张图是什么</dt><dd>{f["what"]}</dd><dt>怎么看</dt><dd>{f["how"]}</dd><dt>能看出什么</dt><dd>{f["key"]}</dd>'
+            f'<dt>出处</dt><dd>{p["cite"]}，<i>{p["journal"]}</i>，<a href="https://doi.org/{p["doi"]}" target="_blank" rel="noopener">doi:{p["doi"]}</a>。原图未经修改，按 {p["license"]} 许可转载；点击图片可放大。</dd></dl></figcaption></figure>')
+def expand(s):
+    s = re.sub(r'\[\[paper:([\w-]+)\]\]', lambda m: paper_html(m.group(1)), s)
+    return re.sub(r'\[\[fig:([\w-]+)\]\]', lambda m: fig_html(m.group(1)), s)
+for k in EVID:
+    for x in re.findall(r'\[\[(paper|fig):([\w-]+)\]\]', EVID[k]):
+        if (x[0]=='paper' and x[1] not in PAPERS) or (x[0]=='fig' and x[1] not in FIGS): errs.append(f"{k} 引用不存在 {x}")
+for L in LESSONS:
+    for i, s in enumerate(L["steps"]):
+        ev = EVID.get((L["id"], i))
+        s["papers"] = sorted(set(re.findall(r'\[\[paper:([\w-]+)\]\]', ev or '')) | set(PAPERS[FIGS[f]['paper']] and FIGS[f]['paper'] for f in re.findall(r'\[\[fig:([\w-]+)\]\]', ev or '')))
+        if ev: s["body"] = s["body"] + '<section class="evid"><h3>证据与文献</h3>' + expand(ev) + '</section>'
+# --- 缩写检查
+ELEM=set("H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Ag Cd In Sn Sb I Xe Cs Ba W Pt Au Hg Pb Bi Ce Ru Rh Pd Mo".split())
+def is_formula(tok):
+    return re.fullmatch(r'(?:(?:%s)\d*)+' % '|'.join(sorted(ELEM, key=len, reverse=True)), tok) is not None
+abbr_set = {a[0] for a in ABBR}
+def plain(s): 
+    s = re.sub(r'\$\$.*?\$\$|\$.*?\$', ' ', s, flags=re.S); s = re.sub(r'<[^>]+>', ' ', s); return _html.unescape(s)
+alltext = ' '.join(plain(s["body"]) for L in LESSONS for s in L["steps"]) + ' '.join(plain(json.dumps(q, ensure_ascii=False)) for q in Q)
+alltext += ' '.join(p["title"] + ' ' + p["full"] + ' ' + p["mastery"] for p in POINTS)
+missing = set()
+for tok in re.findall(r'(?<![A-Za-z0-9])([A-Z][A-Za-z0-9]*[A-Z][A-Za-z0-9]*(?:[-/][A-Za-z0-9]+)*)', alltext):
+    parts = re.split(r'[/]', tok)
+    if all((x in abbr_set or is_formula(x) or re.fullmatch(r'[IVX]+', x) or x in ('KI','BY','NC','ND')) for x in parts if x): continue
+    if tok in abbr_set or is_formula(tok) or re.fullmatch(r'[IVX]+', tok): continue
+    if any(tok.startswith(a) for a in abbr_set if '-' in a): continue
+    missing.add(tok)
+IGNORE = {"LR2", "TBAClO4", "TBAPF6", "CuT2", "CuT", "ClO4", "OpenAlex", "Kd", "HCl", "BY-NC-ND", "PFASs", "ChemSusChem", "HA", "ES", "RCOO", "OH"}
+missing -= IGNORE
+if missing: print("缩写未收录：", sorted(missing))
+
 if errs:
     print("\n".join(errs)); sys.exit(1)
 
@@ -110,7 +158,7 @@ svg = re.sub(r'<!--.*?-->', '', svg, flags=re.S)
 # --- course.json
 course = {"course": COURSE, "cats": CATS, "clusters": CLUSTERS, "modules": MODULES, "sources": SOURCES, "points": POINTS, "storyline": STORYLINE,
           "lessons": LESSONS, "lesson_label": LESSON_LABEL, "units": UNITS, "questions": Q,
-          "glossary": [{"zh": a, "en": b, "def": c} for a, b, c in GLOSSARY], "route": ROUTE,
+          "glossary": [{"zh": a, "en": b, "def": c} for a, b, c in GLOSSARY] + [{"zh": f"{a}（{b}）", "en": c, "def": d, "abbr": a} for a, b, c, d in ABBR], "papers": PAPERS, "figs": FIGS, "route": ROUTE,
           "changelog": [{"date": "2026-11-29", "summary": "第一批：全路线拓扑图 + 第 0–5 课 + 方向 2 专题"}, {"date": "2026-11-29", "summary": "更新：知识点按两层能力聚类归类（8 个能力簇，归入基础知识 / 专精方向知识 / 研究方法 / 读文献能力 4 个大类），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 %d 个知识点、%d 道题" % (len(POINTS), len(Q))}],
           "course_notes": [{"date": "2026-11-29", "note": "学习者化学基础薄弱：先讲直觉与日常类比，每个化学术语首次出现时解释；研究方向 2（水相 Cu–LMCT）为重点，后续批次的讲解尽量与方向 2 建立联系。"}]}
 os.makedirs("site/data", exist_ok=True)
