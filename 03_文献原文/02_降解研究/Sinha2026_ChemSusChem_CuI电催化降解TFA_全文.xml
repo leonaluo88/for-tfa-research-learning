@@ -1,0 +1,1536 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="cssc70593" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">ChemSusChem</journal-id><journal-id journal-id-type="iso-abbrev">ChemSusChem</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101319536</journal-id><journal-id journal-id-type="publisher-id">CSSC</journal-id><journal-title-group><journal-title>Chemsuschem</journal-title></journal-title-group><issn pub-type="ppub">1864-5631</issn><issn pub-type="epub">1864-564X</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13091075</article-id><article-id pub-id-type="pmcid-ver">PMC13091075.1</article-id><article-id pub-id-type="pmcaid">13091075</article-id><article-id pub-id-type="pmcaiid">13091075</article-id><article-id pub-id-type="pmid">41999226</article-id><article-id pub-id-type="doi">10.1002/cssc.202502358</article-id><article-id pub-id-type="publisher-id">CSSC70593</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Homogeneous Copper(I) Electrocatalyzed Degradation of Ultra‐Short and Long‐Chain Perfluoroalkyl Substances</article-title></title-group><contrib-group><contrib id="cssc70593-cr-0001" contrib-type="author"><name name-style="western"><surname>Sinha</surname><given-names initials="S">Soumalya</given-names></name><xref rid="cssc70593-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cssc70593-cr-0002" contrib-type="author"><name name-style="western"><surname>Chaturvedi</surname><given-names initials="A">Ashwin</given-names></name><xref rid="cssc70593-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cssc70593-cr-0003" contrib-type="author"><name name-style="western"><surname>Pandey</surname><given-names initials="N">Nabin</given-names></name><xref rid="cssc70593-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cssc70593-cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Panetier</surname><given-names initials="JA">Julien A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4905-8396</contrib-id><xref rid="cssc70593-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>panetier@binghamton.edu</email></address></contrib><contrib id="cssc70593-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>“Jimmy” Jiang</surname><given-names initials="J">Jianbing</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7466-522X</contrib-id><xref rid="cssc70593-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>jianbing.jiang@uc.edu</email></address></contrib></contrib-group><aff id="cssc70593-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Chemistry</named-content>
+<institution>University of Cincinnati</institution>
+<city>Cincinnati</city>
+<named-content content-type="country-part">Ohio</named-content>
+<country country="US">USA</country>
+</aff><aff id="cssc70593-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Chemistry</named-content>
+<institution>State University of New York</institution>
+<city>Binghamton</city>
+<named-content content-type="country-part">New York</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>Julien A. Panetier (<email>panetier@binghamton.edu</email>) | Jianbing “Jimmy” Jiang (<email>jianbing.jiang@uc.edu</email>)</corresp></author-notes><pub-date pub-type="epub"><day>18</day><month>4</month><year>2026</year></pub-date><pub-date pub-type="ppub"><day>28</day><month>4</month><year>2026</year></pub-date><volume>19</volume><issue seq="150">8</issue><issue-id pub-id-type="pmc-issue-id">511916</issue-id><issue-id pub-id-type="doi">10.1002/cssc.v19.8</issue-id><elocation-id>e202502358</elocation-id><history>
+<date date-type="rev-recd"><day>02</day><month>3</month><year>2026</year></date>
+<date date-type="received"><day>22</day><month>10</month><year>2025</year></date>
+<date date-type="accepted"><day>03</day><month>3</month><year>2026</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>18</day><month>04</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>19</day><month>04</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-20 09:25:16.773"><day>20</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). ChemSusChem published by Wiley‐VCH GmbH</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="CSSC-19-e202502358.pdf"><?pdf-name CSSC-19-e202502358.pdf?><?pdf-size 1980852?><?pdf-md5 2f9ecac705179f311157e03554aa6b16?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:9441/13091075/2f9ecac70517/CSSC-19-e202502358.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:CSSC-19-e202502358.pdf"/><abstract><p>While the defluorination of environmentally persistent poly‐ and perfluoroalkyl substances (PFASs) requires the development of energy‐efficient methodologies for complete mineralization, electrochemical C—F bond activation remains a fundamental research challenge. Although C—F activation chemistry is commonly studied using fluoromethylarenes as substrates, the stronger C—F bonds in short‐chain perfluoroalkyl carboxylic acids (PFCAs), fluorinated aliphatic alcohols, and fluorotelomers are yet to be explored. Herein, we report a molecular copper(I) complex that activates the C—F bonds in trifluoroacetic acid (<bold>TFA</bold>), 2,2,2‐trifluoroethanol (<bold>TFE</bold>), 2,2‐difluoroethanol (<bold>DFE</bold>), and 2‐fluoroethanol (<bold>MFE</bold>) when a constant reductive current of 6 mA is applied. 99% free fluoride was recovered from <bold>MFE</bold> after 12 h of electrolysis, which is comparatively higher than that of <bold>TFE</bold> (∼15%), <bold>DFE</bold> (19.2%), or <bold>TFA</bold> (∼14%), and is attributable to the strengths of the C—F bonds in these molecules. We also defluorinated four selected PFCAs bearing short‐chain C—F backbones and terminal trifluoromethyl groups, which are common end products formed by the degradation of toxic perfluoroalkyl substances. In addition, we investigated the defluorination and degradation of two fluorotelomers under ambient conditions. Density functional theory calculations revealed a correlation between the %fluoride recovery and the C—F bond dissociation energy of each substrate. Accordingly, we report a rare example of a molecular electrocatalytic system that activates the strong C—F bonds in fluoromethylalkyls, including short‐chain PFASs, which are typical end products of common PFAS degradation processes.</p></abstract><abstract abstract-type="graphical"><p>Molecular copper(I) electrocatalyst promoted ultra‐short and long‐chain perfluoroalkyl substance (PFAS) degradation under ambient homogeneous electrochemical conditions. Substrate scopes also include fluoroalkyl alcohols and trifluoroacetic acid. Controlled‐current electrolysis studies in the presence of the copper(I) catalyst showed the defluorination of resilient C–F bonds under ambient conditions.<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="CSSC-19-e202502358-g005.jpg"><?image-name CSSC-19-e202502358-g005.jpg?><?image-size 12522?><?image-md5 9b4ee46fa29ed1b28e4fcd1be75fb91c?><?image-image-server-status NEVER_LOAD?><?image-original-height 95?><?image-original-width 217?><?image-scaled-height 95?><?image-scaled-width 217?><?image-cloudpmc-urn urn:cdn:blobs/9441/13091075/9b4ee46fa29e/CSSC-19-e202502358-g005.jpg?><permissions><copyright-holder>© 2026 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="cssc70593-kwd-0001">C—F bond activation</kwd><kwd id="cssc70593-kwd-0002">electrocatalysis</kwd><kwd id="cssc70593-kwd-0003">perfluoroalkyl substance degradation</kwd><kwd id="cssc70593-kwd-0004">short‐/long chain perfluoroalkyl substance</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>National Science Foundation</institution><institution-id institution-id-type="doi">10.13039/100000001</institution-id></institution-wrap>
+</funding-source><award-id>CHE‐2347912</award-id></award-group></funding-group><counts><fig-count count="8"/><table-count count="0"/><equation-count count="0"/><ref-count count="51"/><page-count count="10"/><word-count count="7359"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>28 April 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:18.04.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="cssc70593-sec-0001"><label>1</label><title>Introduction</title><p>Activating the C—F bonds in poly‐ and perfluoroalkyl carboxylic acids (PFCAs), which are common groundwater contaminants, has been a key challenge for their mineralization [<xref rid="cssc70593-bib-0001" ref-type="bibr">1</xref>, <xref rid="cssc70593-bib-0002" ref-type="bibr">2</xref>, <xref rid="cssc70593-bib-0003" ref-type="bibr">3</xref>, <xref rid="cssc70593-bib-0004" ref-type="bibr">4</xref>]. Although the C—F bond is highly polarized, the net electrostatic interaction between the polarized C<sup>δ+</sup> and F<sup>δ–</sup> endows the bond with significant stability and a bond dissociation energy (BDE) greater than 105 kcal/mol [<xref rid="cssc70593-bib-0005" ref-type="bibr">5</xref>, <xref rid="cssc70593-bib-0006" ref-type="bibr">6</xref>, <xref rid="cssc70593-bib-0007" ref-type="bibr">7</xref>, <xref rid="cssc70593-bib-0008" ref-type="bibr">8</xref>, <xref rid="cssc70593-bib-0009" ref-type="bibr">9</xref>, <xref rid="cssc70593-bib-0010" ref-type="bibr">10</xref>]. Therefore, activating a C—F bond requires overcoming a high activation energy barrier, for which determining mild operating conditions is challenging. Many methods, including the use of high doses of chemical oxidants/reductants [<xref rid="cssc70593-bib-0011" ref-type="bibr">11</xref>], ultraviolet exposure [<xref rid="cssc70593-bib-0005" ref-type="bibr">5</xref>, <xref rid="cssc70593-bib-0012" ref-type="bibr">12</xref>, <xref rid="cssc70593-bib-0013" ref-type="bibr">13</xref>, <xref rid="cssc70593-bib-0014" ref-type="bibr">14</xref>], and metalloenzymes [<xref rid="cssc70593-bib-0015" ref-type="bibr">15</xref>], as well as mechanochemical [<xref rid="cssc70593-bib-0016" ref-type="bibr">16</xref>, <xref rid="cssc70593-bib-0017" ref-type="bibr">17</xref>, <xref rid="cssc70593-bib-0018" ref-type="bibr">18</xref>], photochemical [<xref rid="cssc70593-bib-0019" ref-type="bibr">19</xref>, <xref rid="cssc70593-bib-0020" ref-type="bibr">20</xref>, <xref rid="cssc70593-bib-0021" ref-type="bibr">21</xref>, <xref rid="cssc70593-bib-0022" ref-type="bibr">22</xref>], and electrochemical [<xref rid="cssc70593-bib-0023" ref-type="bibr">23</xref>, <xref rid="cssc70593-bib-0024" ref-type="bibr">24</xref>, <xref rid="cssc70593-bib-0025" ref-type="bibr">25</xref>, <xref rid="cssc70593-bib-0026" ref-type="bibr">26</xref>, <xref rid="cssc70593-bib-0027" ref-type="bibr">27</xref>] strategies, are promising for cleaving typical C—F bonds in PFCAs or fluorinated organic compounds [<xref rid="cssc70593-bib-0028" ref-type="bibr">28</xref>]. However, common drawbacks include harsh reaction conditions and the use of toxic chemicals. Although these strategies effectively break the C—F bonds in the ‐CF<sub>2</sub>‐ backbone of a PFCA, the final degraded products are typically short‐chain PFCAs with trifluoromethyl (CF<sub>3</sub>) terminal groups whose further defluorination remains challenging owing to the comparatively strong C—F bonds in the CF<sub>3</sub> moiety (117 kcal/mol) [<xref rid="cssc70593-bib-0005" ref-type="bibr">5</xref>, <xref rid="cssc70593-bib-0029" ref-type="bibr">29</xref>, <xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]. In addition, activating C—F bonds in shorter‐chain PFCAs is more challenging than those in longer‐chain ones with more than six carbon atoms [<xref rid="cssc70593-bib-0005" ref-type="bibr">5</xref>, <xref rid="cssc70593-bib-0013" ref-type="bibr">13</xref>]. In this study, we focused on electrochemically defluorinating shorter PFCA chains and organofluorine compounds bearing CF<sub>3</sub> groups under ambient conditions.</p><p>Reported defluorination strategies typically focus on fluoroarenes, trifluoromethylarenes, α‐trifluoromethylalkenes, difluoroalkenes, and trifluoromethylketones [<xref rid="cssc70593-bib-0031" ref-type="bibr">31</xref>, <xref rid="cssc70593-bib-0032" ref-type="bibr">32</xref>, <xref rid="cssc70593-bib-0033" ref-type="bibr">33</xref>, <xref rid="cssc70593-bib-0034" ref-type="bibr">34</xref>, <xref rid="cssc70593-bib-0035" ref-type="bibr">35</xref>], while studies involving saturated fluoro‐aliphatic acids or alcohols have rarely been reported. Chemically treating PFCAs and fluorotelomers in aprotic solvents with NaOH at 120°C for 24 h leads to the formation of free fluoride ions (F<sup>–</sup>) along with trifluoroacetate (CF<sub>3</sub>CO<sub>2</sub>
+<sup>–</sup>) as a byproduct [<xref rid="cssc70593-bib-0029" ref-type="bibr">29</xref>, <xref rid="cssc70593-bib-0036" ref-type="bibr">36</xref>]. However, CF<sub>3</sub>CO<sub>2</sub>
+<sup>–</sup> was unable to be further defluorinated under identical chemical conditions, and molecular electrocatalysts that activate the C—F bonds in the CF<sub>3</sub> group have not been reported.</p><p>We recently reported <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>, a molecular Cu(I) electrocatalyst bearing triazole‐based ligands (Figure <xref rid="cssc70593-fig-0001" ref-type="fig">1A</xref>) that defluorinates perfluorooctanoic acid (PFOA) at a rate of 99% within 4 h of controlled‐current electrolysis (CCE) under homogeneous ambient conditions [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]. However, CF<sub>3</sub>‐containing byproducts, such as CF<sub>3</sub>CO<sub>2</sub>
+<sup>–</sup>, CF<sub>3</sub>H, and CF<sub>4</sub>, were detected during analysis of the postelectrolysis solution and headspaces of the electrochemical cells (Figure <xref rid="cssc70593-fig-0001" ref-type="fig">1B</xref>), which suggests that the terminal CF<sub>3</sub> group in PFOA mainly remained intact [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]. Inspired by our previous work, we now report the electrochemical defluorination performance of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> toward six CF<sub>3</sub>‐containing substrates under homogeneous CCE conditions (Figure <xref rid="cssc70593-fig-0001" ref-type="fig">1C–F</xref>), namely 2,2,2‐trifluoroethanol (<bold>TFE</bold>), trifluoroacetic acid (<bold>TFA</bold>, <bold>CF</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>A</bold>), pentafluoropropionic acid (<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold>), perfluorobutanoic acid (<bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold>), 4,4,5,5,5‐pentafluoropentanoic acid (<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold>), and 4,4,5,5,6,6,6‐heptafluorohexanoic acid (<bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold>), where <bold>A</bold> refers to the “carboxylic acid” (CO<sub>2</sub>H) moiety. We also studied analogs devoid of terminal CF<sub>3</sub> groups (Figure <xref rid="cssc70593-fig-0001" ref-type="fig">1D,E</xref>), including 2,2‐difluoroethanol (<bold>DFE</bold>), 2‐fluoroethanol (<bold>MFE</bold>), and difluoropropanedioic acid (<bold>ACF</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>A</bold>), to compare the rates of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>‐promoted defluorination. <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> effectively activated the C—F bonds in all of the abovementioned fluoroalkyl substances when a reductive current (–1 or –6 mA) was constantly applied over 8–12 h at room temperature. Free F<sup>–</sup> was recovered from post‐CCE solutions and quantified by ion chromatography (IC). The %fluoride recovery was found to depend on the strength of the C—F bond. This study reveals a rare molecular electrocatalyst capable of activating C—F bonds in both CF<sub>3</sub>‐ and CF<sub>2</sub>‐containing alkyl fluorides.</p><fig position="float" fig-type="FIGURE" id="cssc70593-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>(A) The <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> molecular Cu(I) catalyst. (B) Fully mineralized and partially degraded products produced by PFCA decomposition processes. (C) Electrochemical activation of the C–F bonds in the CF<sub>3</sub>‐group‐containing systems studied in this work. The (D) three perfluoroalkyl alcohols, (E) four PFCAs, and (F) two fluorotelomers investigated in this study.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="CSSC-19-e202502358-g004.jpg"><?image-name CSSC-19-e202502358-g004.jpg?><?image-size 70724?><?image-md5 80fc647de071136c98a61d25c572ff1f?><?image-image-server-status NEVER_LOAD?><?image-original-height 399?><?image-original-width 546?><?image-scaled-height 399?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/9441/13091075/80fc647de071/CSSC-19-e202502358-g004.jpg?><?thumb-name CSSC-19-e202502358-g004.gif?><?thumb-size 3868?><?thumb-md5 164dc98a6978627491eea468d403b914?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 109?><?thumb-cloudpmc-urn urn:cdn:blobs/9441/13091075/164dc98a6978/CSSC-19-e202502358-g004.gif?><permissions><copyright-holder>© 2026 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig></sec><sec id="cssc70593-sec-0002"><label>2</label><title>Results and Discussion</title><p>We synthesized and characterized <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> according to our previously reported method [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]. All CCE experiments were performed in a membrane‐separated H‐cell at room temperature under N<sub>2</sub>. A nonaqueous electrolyte was prepared by adding 0.1 M tetrabutylammonium perchlorate (TBAClO<sub>4</sub>) to MeCN as the solvent, which we refer to as the “MeCN electrolyte”. The reported potentials were calibrated against the ferrocene–ferrocenium redox couple (Fc/Fc<sup>+</sup>), and reductively applied currents are indicated with negative signs. Further experimental details are provided in the Experimental Section below.</p><sec id="cssc70593-sec-0003"><label>2.1</label><title>Defluorinating Fluoroalkyl Alcohols</title><p>We applied a current of –6 mA for 12 h under CCE conditions to 1 mM <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> and 0.86 M <bold>TFE</bold> in the MeCN electrolyte to defluorinate the CF<sub>3</sub> group in <bold>TFE</bold>. The potential at the working electrode shifted from –2.1 to –2.9 V versus Fc/Fc<sup>+</sup> during CCE (Figure S1), which is comparatively more positive than that of the bare electrode in the absence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> under identical electrochemical conditions (Figure S2). The headspace of the cathodic compartment of the electrochemical H‐cell was analyzed using gas chromatography (GC), which, as expected, revealed the formation of H<sub>2</sub> during CCE at potentials more negative than –2.1 V versus Fc/Fc<sup>+</sup> in the presence of <bold>TFE</bold> [<xref rid="cssc70593-bib-0037" ref-type="bibr">37</xref>]. The <sup>19</sup>F nuclear magnetic resonance (NMR) spectrum of the post‐CCE catholyte solution revealed a new peak at –117 ppm (Figure <xref rid="cssc70593-fig-0002" ref-type="fig">2A</xref>) that was not present in the spectrum of the pre‐CCE electrolyte. However, this peak disappeared when the post‐CCE catholyte was exposed to the air for more than 1 h, while a new broad peak appeared at –151 ppm (Figure S3). We recorded a <sup>19</sup>F NMR spectrum for commercially purchased tetrabutylammonium fluoride trihydrate (TBAF•3H<sub>2</sub>O) in CD<sub>3</sub>CN to provide an understanding of the observed NMR behavior; this sample exhibited a signal at –117 ppm for F<sup>–</sup> and an additional peak at –151 ppm that corresponds to hydrated fluoride, HF<sub>2</sub>
+<sup>–</sup> (Figure S3) [<xref rid="cssc70593-bib-0038" ref-type="bibr">38</xref>]. Both NMR peaks are broad, which is possibly ascribable to spontaneous interchange between F<sup>–</sup> and HF<sub>2</sub>
+<sup>–</sup> in the pure TBAF•3H<sub>2</sub>O solution. Accordingly, we conclude that the peak at –117 ppm in the <sup>19</sup>F NMR spectrum of the post‐CCE catholyte is due to free F<sup>–</sup>, which transformed into HF<sub>2</sub>
+<sup>–</sup> upon exposure to moisture, which indicates the C—F bonds in <bold>TFE</bold> were activated by the <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> in the MeCN electrolyte. The post‐CCE solution following <bold>TFE</bold> defluorination for 12 h at –6 mA in the presence of the Cu(I) catalyst was also analyzed by IC, which revealed 14.3% F<sup>–</sup> in the post‐CCE catholyte (Figure S4). We investigated the stability of the supporting electrolyte (TBAClO<sub>4</sub>) and solvent (MeCN) under the applied CCE conditions. <sup>1</sup>H NMR data collected before and after 12 h of CCE using the 0.1 M TBAClO<sub>4</sub> in MeCN solution in the presence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> did not show any significant changes or additional <sup>1</sup>H NMR signals after the electrolysis (Figure S5), suggesting that the electrolyte molecules and solvent system are stable under the applied CCE conditions.</p><fig position="float" fig-type="FIGURE" id="cssc70593-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>(A) Comparative <sup>19</sup>F NMR spectra recorded for a catholyte solution containing 0.86 M <bold>TFE</bold> and 1 mM <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> before and after controlled‐current electrolysis (CCE) at –6 mA for 12 h. <sup>19</sup>F NMR spectra of post‐CCE catholyte solutions of degraded (B) <bold>DFE</bold> and (C) <bold>MFE</bold>. (D) Degradation and F<sup>–</sup> recovery percentages for <bold>TFE</bold>, <bold>DFE</bold>, and <bold>MFE</bold> after CCE. TBAPF<sub>6</sub> was used as the internal standard, and its NMR peaks are marked with asterisks (*). <sup>19</sup>F NMR peak integration values are listed in Table S1 in the Supporting Information.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="CSSC-19-e202502358-g002.jpg"><?image-name CSSC-19-e202502358-g002.jpg?><?image-size 37938?><?image-md5 c079d5e4346c9e54882cc1c488c55d71?><?image-image-server-status NEVER_LOAD?><?image-original-height 448?><?image-original-width 331?><?image-scaled-height 448?><?image-scaled-width 331?><?image-cloudpmc-urn urn:cdn:blobs/9441/13091075/c079d5e4346c/CSSC-19-e202502358-g002.jpg?><?thumb-name CSSC-19-e202502358-g002.gif?><?thumb-size 4371?><?thumb-md5 bd4281bab6248c6bc6baa213315d268b?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 135?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/9441/13091075/bd4281bab624/CSSC-19-e202502358-g002.gif?><permissions><copyright-holder>© 2026 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig><p>We also investigated the reactivity of F<sup>–</sup> formed during the activation of the C—F bonds in <bold>TFE</bold> under CCE conditions using <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>, which further confirmed that free F<sup>–</sup> is generated in the CCE experiment. In theory, F<sup>–</sup> is the only halide capable of reducing Ag(I) to Ag(0) to form a silver mirror on the inner surface of a glass vial [<xref rid="cssc70593-bib-0038" ref-type="bibr">38</xref>]. This reactivity was tested by collecting 3 mL of the post‐CCE solution immediately upon completion of the abovementioned 12 h CCE experiment and adding 5 mg of silver triflate (AgOTf) to it. The mixture was filtered and the colorless filtrate was collected in a glass vial. The filtrate eventually turned into a metallic gray solution over time, followed by the formation of a silver mirror on the surface of the glass vial (Figure S6), which suggests that F<sup>–</sup> is present in the post‐CCE solution after subjecting <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> and <bold>TFE</bold> to 12 h of CCE in the MeCN electrolyte. A control experiment in which an identical amount of AgOTf was reacted with the same amounts of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> and <bold>TFE</bold> used in the above‐mentioned CCE experiment, but in the absence of CCE, was also performed (Figure S6). No silver mirror was formed on this occasion, confirming that F<sup>–</sup> is produced from <bold>TFE</bold> in response to CCE in the presence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>. An additional control experiment using pure TBAF•3H<sub>2</sub>O in the MeCN electrolyte resulted in the formation of a silver mirror upon reaction with AgOTf.</p><p>We used rinse‐test experiments to further investigate the homogeneous nature of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> while activating the C—F bonds in <bold>TFE</bold> during CCE. The carbon paper working electrode used during electrolysis was removed from the catholyte solution at the end of the CCE procedure and gently rinsed with dry MeCN to remove any loosely bound molecules on the electrode surface, and then reimmersed in freshly prepared MeCN electrolyte with an identical amount of <bold>TFE</bold> but without <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>. No signal corresponding to F<sup>–</sup> was observed by either <sup>19</sup>F NMR spectroscopy or IC when CCE was performed under these electrochemical conditions, from which we conclude that <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> or metallic copper, which may have activated the C—F bonds in <bold>TFE</bold> under CCE conditions, does not adsorb on the surface of the carbon electrode [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]. To test that <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> maintained the homogeneous condition under the electrochemical condition applied in CCE, we performed cyclic voltammetry (CV) at different scan rates in a membrane‐separated H‐cell using the identical electrode setup, as used in the CCE (Figure S7A). The peak current densities showed linearity with the square root of the scan rates (Figure S7B), suggesting a diffusion‐controlled process, as expected for a purely homogeneous system [<xref rid="cssc70593-bib-0039" ref-type="bibr">39</xref>]. Furthermore, the bare carbon paper electrode and the same electrode immersed in 1 mM <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> in MeCN for 15 min, were examined by scanning electron microscopy (SEM), which revealed the absence of even trace amounts of copper on the electrode surface (Figures S8 and S9), suggesting that <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> does not adsorb on the electrode surface. However, a small amount of metallic Cu deposition was observed on the electrode by SEM after CCE at –6 mA for 12 h in the presence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> and <bold>TFE</bold> (Figure S10). Energy‐dispersive X‐ray (EDX) spectroscopy revealed that 2.5 wt% Cu was deposited on the carbon surface (Figures S11 and S12).</p><p>
+<bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> was also subjected to controlled potential electrolysis (CPE) experiments in the presence of <bold>TFE</bold> in the MeCN electrolyte to benchmark <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> stability at potentials more negative than –2.0 V versus Fc/Fc<sup>+</sup>. CPE carried out at –2.1 V versus Fc/Fc<sup>+</sup> led to lower current densities after 1 h; the magnitude of the maximum current density was observed to decrease with increasing negative potential (Figure S13). A metallic Cu deposition was visible on the surface of the electrode, which reveals that <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> is not stable upon prolonged exposure to fixed applied potentials lower than –2.1 V versus Fc/Fc<sup>+</sup> (Figure S14). In addition, the carbon paper electrode exhibited a layer of metallic Cu by SEM following CPE at –2.1 V versus Fc/Fc<sup>+</sup> (Figure S15), with EDX further revealing that 57.9 wt% Cu was deposited (Figure S16). However, no such prominent deposition of metallic Cu was observed over 12 h of CCE with <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> in the presence of <bold>TFE</bold> at an applied cathodic current of –6 mA, which indicates that <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> is stable under homogeneous CCE conditions, as discussed in our previous report [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>].</p><p>We also investigated the byproducts formed from C—F bond‐activated <bold>TFE</bold> in the CCE experiment with <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>. While we anticipated that <bold>DFE</bold> and <bold>MFE</bold> might be formed as side‐products if the –CF<sub>3</sub> group in <bold>TFE</bold> is activated in a stepwise manner, no relatable <sup>19</sup>F NMR signals were observed in the spectrum of the post‐CCE catholyte solutions after 12 h of CCE using <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>. We searched for any ethanol signal in the <sup>1</sup>H NMR spectrum of the post‐CCE solution; however, this was complicated owing to the high concentrations of supporting electrolytes. We also attempted to precipitate most of the electrolyte molecules from the post‐CCE solution by adding excess diethyl ether; however, the <sup>1</sup>H NMR signals for the ether overlap with those of ethanol if present. Our efforts to detect ethanol using gas chromatography–mass spectrometry (GC–MS) were unsuccessful because ethanol elutes with MeCN within the solvent‐delay time. Unfortunately, optimizing the GC–MS solvent‐delay time to enable the detection of ethanol was unsuccessful because the ethanol signal was convoluted by the solvent peak.</p><p>In a similar manner, we examined the defluorination of <bold>DFE</bold> and <bold>MFE</bold>, both at a concentration of 0.86 M, in the presence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> under homogeneous CCE conditions at a current of –6 mA for 12 h. <sup>19</sup>F NMR spectroscopy revealed the formation of free F<sup>–</sup> in each case (Figure <xref rid="cssc70593-fig-0002" ref-type="fig">2B,C</xref>) when the post‐CCE catholytes were analyzed. In addition, a <sup>19</sup>F NMR signal for <bold>TFE</bold> was observed in the spectrum of the post‐CCE catholyte for the <bold>DFE</bold> substrate, which reveals that some F<sup>–</sup> rebinds to the C–H‐activated <bold>DFE</bold> intermediate [<xref rid="cssc70593-bib-0040" ref-type="bibr">40</xref>] likely formed during CCE to generate <bold>TFE</bold> as a side product. Although <bold>DFE</bold> and <bold>MFE</bold> exhibited similar degradation rates (&gt;92%) to those observed for <bold>TFE</bold>, they showed comparatively higher defluorination rates of 19% and 99%, respectively (Figure <xref rid="cssc70593-fig-0002" ref-type="fig">2D</xref>). These data indicate that <bold>TFE</bold> is defluorinated less than <bold>DFE</bold> or <bold>MFE</bold> owing to the stronger C—F bonds of the –CF<sub>3</sub> group in <bold>TFE</bold>. For comparison, <bold>TFE</bold>, <bold>DFE</bold>, and <bold>MFE</bold> were calculated to have C—F bond strengths of 123.8, 118.5, and 112.3 kcal/mol, respectively, using computational techniques (see Experimental Section for computational details). Under the identical CCE condition, a higher %fluoride recovery from <bold>MFE</bold> was observed compared to that from <bold>DFE</bold>. Performing CCE at different concentrations of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> did not influence the %fluoride recovery values (Table S2). We speculate that obtaining higher free F<sup>–</sup> ions from <bold>MFE</bold> is because of the comparatively weaker C—F bond in <bold>MFE</bold> (112.3 kcal/mol) than that in <bold>DFE</bold> (118.5 kcal/mol).</p></sec><sec id="cssc70593-sec-0004"><label>2.2</label><title>Defluorinating PFCAs</title><p>We also explored activating the resilient C—F bonds in various short‐chain PFCAs (Figure <xref rid="cssc70593-fig-0001" ref-type="fig">1E</xref>), including <bold>CF</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>A</bold>, <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold>, <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold>, and <bold>ACF</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>A</bold>. Catholyte solutions containing 1 mM <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> and 36 mM <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold> or <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold> were subjected to homogeneous CCE at a current of –1 mA for 8 h. The headspace of the cathode compartment of the H‐cell was analyzed by GC, with CO<sub>2</sub> clearly evolved during CCE in the presence of these substrates (Figure <xref rid="cssc70593-fig-0003" ref-type="fig">3A</xref>). An exponential decrease in CO<sub>2</sub> formation was observed during the first 4 h of electrolysis, which plateaued to a low near‐baseline value, consistent with complete decarboxylation of <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold> or <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold> during the first 4 h of CCE [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]. Both <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold> and <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold> exhibited similar time‐dependent working electrode potentials (E<sub>WE</sub>) (Figure <xref rid="cssc70593-fig-0003" ref-type="fig">3B</xref>) during CCE; they were also similar to those reported previously for the <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>‐</bold>electrocatalyzed decomposition of PFOA in the MeCN electrolyte under homogeneous CCE conditions [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]. We described a region in the E<sub>WE</sub> vs. time profile in which E<sub>WE</sub> was more positive than –2 V vs. Fc/Fc<sup>+</sup>, which corresponds to the decarboxylation of PFOA, followed by a subsequent E<sub>WE</sub> segment in which the C—F backbone defluorinates [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]. Similarly, the quasiplateau potentials observed for <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold> and <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold> during the last 2 h of CCE are attributable to the defluorination of these substrates. Notably, <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold> exhibited a more negative quasi‐plateau potential over the last 2 h of CCE than <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold> (Figure <xref rid="cssc70593-fig-0003" ref-type="fig">3B</xref>), which indicates that <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold>, which contains an extra –CF<sub>2</sub>‐ group in its backbone, is more challenging to defluorinate.</p><fig position="float" fig-type="FIGURE" id="cssc70593-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>(A) CO<sub>2</sub> concentrations detected in the headspace of the cathodic compartment as functions of time during CCE of <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold> and <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> at –1 mA over 8 h in N<sub>2</sub>‐saturated MeCN as the electrolyte. (B) E<sub>WE</sub> values as functions of time for <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold>, <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold>, and <bold>ACF</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>A</bold> electrolyzed under the same conditions as those in panel (A).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="CSSC-19-e202502358-g008.jpg"><?image-name CSSC-19-e202502358-g008.jpg?><?image-size 27286?><?image-md5 3019b7ab16f60b88aafc30264c0b1102?><?image-image-server-status NEVER_LOAD?><?image-original-height 441?><?image-original-width 239?><?image-scaled-height 441?><?image-scaled-width 239?><?image-cloudpmc-urn urn:cdn:blobs/9441/13091075/3019b7ab16f6/CSSC-19-e202502358-g008.jpg?><?thumb-name CSSC-19-e202502358-g008.gif?><?thumb-size 5270?><?thumb-md5 085b04b0d3cdc254524e33c2f73553e3?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 185?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/9441/13091075/085b04b0d3cd/CSSC-19-e202502358-g008.gif?><permissions><copyright-holder>© 2026 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig><p>We also examined the electrochemical defluorination of <bold>CF</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>A</bold>, in which the CF<sub>3</sub> group is the only fluoroalkyl unit in addition to the terminal carboxyl group. <bold>CF</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>A</bold> (36 mM) was subjected to CCE at –1 mA in the presence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>. Decarboxylation was initially observed, as discussed above for <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold> and <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold>, as indicated by the shift in the <sup>19</sup>F NMR signal of the CF<sub>3</sub> group from –76.9 to –75.1 ppm during CCE (Figure <xref rid="cssc70593-fig-0004" ref-type="fig">4A</xref>). The <sup>19</sup>F NMR signal at –75.1 ppm could be for the decarboxylated species of CF<sub>3</sub>CO<sub>2</sub>
+<sup>–</sup>, such as CF<sub>3</sub>
+<sup>+</sup> or •CF<sub>3</sub> radical, but the detailed identity of those species was challenging to elucidate. <bold>CF</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>A</bold> was degraded by 67.6% and 15.2% of free F<sup>–</sup> ions were recovered after CCE at –1 mA (Figure <xref rid="cssc70593-fig-0004" ref-type="fig">4B</xref>), which are similar values to those obtained for <bold>TFE</bold> under identical electrochemical conditions. The low defluorination percentages recorded for both <bold>CF</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>A</bold> and <bold>TFE</bold> are ascribable to the strong C—F bonds in the CF<sub>3</sub> group. Interestingly, increasing the CCE current from –1 to –6 mA did not increase the defluorination rates of these compounds. Figure S17 shows <sup>19</sup>F NMR spectra of the post‐CCE catholyte solutions of the <bold>CF</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>A</bold> substrate subjected to –6 mA. We also performed CCE at –6 mA for PFOA by using <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>, which did not show the formation of the CF<sub>3</sub>CO<sub>2</sub>
+<sup>–</sup> ion in the <sup>19</sup>F NMR that we observed in our previous study under –3 mA of applied current [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]. These results suggest that a small amount of CF<sub>3</sub>CO<sub>2</sub>
+<sup>–</sup> formed during the PFOA degradation can be further defluorinated in the presence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> by increasing the amount of applied reductive current in CCE.</p><fig position="float" fig-type="FIGURE" id="cssc70593-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>(A) Comparative <sup>19</sup>F NMR spectra recorded before and after CCE at –1 mA in the presence of 36 mM <bold>CF</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>A</bold> and 1 mM <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> in the MeCN electrolyte. (B) Degradation and defluorination rates recorded for <bold>CF</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>A</bold>, <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold>, <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold>, and <bold>ACF</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>A</bold> after 8 h of electrolysis at –1 mA in the presence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> in the MeCN electrolyte. TBAPF<sub>6</sub> was used as the internal standard, and its NMR peaks are marked with asterisks (*).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="CSSC-19-e202502358-g007.jpg"><?image-name CSSC-19-e202502358-g007.jpg?><?image-size 20910?><?image-md5 dbeed4a6eda79b413588bd8035467c6e?><?image-image-server-status NEVER_LOAD?><?image-original-height 433?><?image-original-width 167?><?image-scaled-height 433?><?image-scaled-width 167?><?image-cloudpmc-urn urn:cdn:blobs/9441/13091075/dbeed4a6eda7/CSSC-19-e202502358-g007.jpg?><?thumb-name CSSC-19-e202502358-g007.gif?><?thumb-size 13216?><?thumb-md5 9d5cd24318884be62b8d371728f415eb?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 433?><?thumb-scaled-width 167?><?thumb-cloudpmc-urn urn:cdn:blobs/9441/13091075/9d5cd2431888/CSSC-19-e202502358-g007.gif?><permissions><copyright-holder>© 2026 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig><p>The <sup>19</sup>F NMR data presented in Figures S18 and S19 yielded degradation rates of 28% and 33% for <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold> and <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold>, respectively, following CCE in the presence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> (Figure <xref rid="cssc70593-fig-0004" ref-type="fig">4B</xref>). These results are consistent with the theoretical prediction that PFCAs with longer chains degrade more easily [<xref rid="cssc70593-bib-0005" ref-type="bibr">5</xref>]. Moreover, PFCAs with more than five –CF<sub>2</sub> groups in their PFCA backbones are defluorinated comparatively easily once decarboxylated, as the C—F bonds in the CF<sub>2</sub> groups have relatively low BDEs (∼106 kcal/mol) [<xref rid="cssc70593-bib-0005" ref-type="bibr">5</xref>]. In contrast, shorter PFCAs are more challenging to defluorinate because their –CF<sub>2</sub> groups have stronger C—F bonds (&gt;109 kcal/mol) [<xref rid="cssc70593-bib-0005" ref-type="bibr">5</xref>]. <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold> and <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold> were determined to have the free F<sup>–</sup> recovery rates of 36.2% and 33.7%, respectively, according to IC data for their post‐CCE solutions (Figure <xref rid="cssc70593-fig-0004" ref-type="fig">4B</xref>), as expected for short‐chain PFCAs and in accordance with the rationale discussed above. We also determined that the <bold>ACF</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>A</bold> substrate was degraded by 77% under identical CCE conditions (Figure S20) [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]; this higher degradation is ascribable to the absence of a terminal CF<sub>3</sub> group in the structure of <bold>ACF</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>A</bold>. However, <bold>ACF</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>A</bold> exhibited a fluoride recovery rate of 43%, which is possibly due to fewer CF<sub>2</sub> groups in its structure.</p></sec><sec id="cssc70593-sec-0005"><label>2.3</label><title>Defluorinating Fluorotelomers</title><p>We also investigated the degradation and defluorination of fluorotelomers containing –CH<sub>2</sub> groups between their –CO<sub>2</sub>H and –CF<sub>2</sub> groups, specifically <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> and <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold>. These fluorotelomers are challenging to defluorinate according to C—F BDE calculations for similar fluorotelomers owing to their strong C—F bonds (&gt;109 kcal/mol) [<xref rid="cssc70593-bib-0005" ref-type="bibr">5</xref>]. <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> (Figure <xref rid="cssc70593-fig-0005" ref-type="fig">5A</xref>) and <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> (Figure <xref rid="cssc70593-fig-0005" ref-type="fig">5B</xref>) were degraded by 30% and 10%, respectively, under the CCE conditions used in this study (–1 mA for 8 h) in the presence of the <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> catalyst. Interestingly, <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> was defluorinated by 99%, which indicates that the fragmented <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> molecules were comprehensively mineralized into free F<sup>–</sup> without producing any other side products. Furthermore, <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> was defluorinated by 44% under identical electrochemical conditions, despite being only degraded by 10% (Figure <xref rid="cssc70593-fig-0005" ref-type="fig">5C</xref>). Taken together, these results suggest that <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> activates C—F bonds highly efficiently under homogeneous CCE conditions in the MeCN electrolyte.</p><fig position="float" fig-type="FIGURE" id="cssc70593-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>
+<sup>19</sup>F NMR for catholyte solution collected after performing CCE in the presence of (A) <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> (36 mM) and (B) <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> (36 mM) and <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> (1 mM) over 8 h at –1 mA. (C) Degradation and fluoride recovery rates recorded for <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> and <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> under the identical electrochemical conditions. TBAPF<sub>6</sub> was used as the internal standard, and its NMR peaks are marked with asterisks (*). <sup>19</sup>F NMR peak integration values are listed in Table S1.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="CSSC-19-e202502358-g006.jpg"><?image-name CSSC-19-e202502358-g006.jpg?><?image-size 25909?><?image-md5 754bae9de06bfa5c556596135b44771d?><?image-image-server-status NEVER_LOAD?><?image-original-height 230?><?image-original-width 494?><?image-scaled-height 230?><?image-scaled-width 494?><?image-cloudpmc-urn urn:cdn:blobs/9441/13091075/754bae9de06b/CSSC-19-e202502358-g006.jpg?><?thumb-name CSSC-19-e202502358-g006.gif?><?thumb-size 4134?><?thumb-md5 afcaef96c214fe8432f9878024498509?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 171?><?thumb-cloudpmc-urn urn:cdn:blobs/9441/13091075/afcaef96c214/CSSC-19-e202502358-g006.gif?><permissions><copyright-holder>© 2026 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig></sec><sec id="cssc70593-sec-0006"><label>2.4</label><title>Proposed Mechanism for the Electrochemical Activation of C—F Bonds</title><p>We recorded CV with <bold>TFE</bold> as the substrate to understand how resilient C—F bonds are activated using the homogeneous Cu(I) electrocatalyst because <bold>TFE</bold> contains only a single CF<sub>3</sub> group as its fluorinated alkyl group, which enabled us to explore interactions between <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> and the CF<sub>3</sub> group. The addition of <bold>TFE</bold> to the MeCN electrolyte in the presence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> resulted in current enhancements at potentials more negative than –2 V versus Fc/Fc<sup>+</sup> (Figure <xref rid="cssc70593-fig-0006" ref-type="fig">6</xref>). These catalytic currents continued to increase as the <bold>TFE</bold> concentration was further increased to 64.5 mM in the MeCN electrolyte (Figure S21), at which point the peak current densities began to saturate. The higher catalytic currents at potentials more negative than –2 V versus Fc/Fc<sup>+</sup> are ascribable to proton (H<sup>+</sup>) reduction from <bold>TFE</bold> (p<italic toggle="yes">K</italic>
+<sub>a</sub> = 35.4 in MeCN) [<xref rid="cssc70593-bib-0041" ref-type="bibr">41</xref>], as confirmed by the H<sub>2</sub> detected in the headspace of the catholyte via GC during CCE. However, more than 60% of the catalytic current observed is ascribable to the hydrogen‐evolution reaction (HER) in the presence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> and <bold>TFE</bold>, which overlapped with the background HER current associated with the bare glassy carbon electrode (GCE) in the absence of the Cu(I) catalyst at identical <bold>TFE</bold> concentrations (Figure S22).</p><fig position="float" fig-type="FIGURE" id="cssc70593-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>(A) CVs traces recorded for <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> in N<sub>2</sub>‐saturated 0.1 M TBAClO<sub>4</sub> MeCN solution in the presence of 64.5 mM <bold>TFE</bold> upon repeating CV cycling. Scans 1 and 2 in the figure correspond to the first and second CV scans, respectively, at 0.1 V/s. (B) Second CV sweeps (Scan 2) for the electrolyte described in panel (A) at various scan rates in the 0.1–2.0 V/s range.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="CSSC-19-e202502358-g001.jpg"><?image-name CSSC-19-e202502358-g001.jpg?><?image-size 26821?><?image-md5 37bd53fed7cbc76eee6afd45376f40f0?><?image-image-server-status NEVER_LOAD?><?image-original-height 350?><?image-original-width 211?><?image-scaled-height 350?><?image-scaled-width 211?><?image-cloudpmc-urn urn:cdn:blobs/9441/13091075/37bd53fed7cb/CSSC-19-e202502358-g001.jpg?><?thumb-name CSSC-19-e202502358-g001.gif?><?thumb-size 6172?><?thumb-md5 a783ce490d27283d44b03a9b44c0ceb8?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 166?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/9441/13091075/a783ce490d27/CSSC-19-e202502358-g001.gif?><permissions><copyright-holder>© 2026 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig><p>The addition of a small amount of <bold>TFE</bold> (i.e., 9.2 mM) resulted in an increase in the peak current density at around –1.2 V versus Fc/Fc<sup>+</sup>, where ligand reduction occurs, accompanied by an additional cathodic wave at around –1 V versus Fc/Fc<sup>+</sup>. The peak near –1.2 V versus Fc/Fc<sup>+</sup> shifted by ∼100 mV toward more positive potentials as the <bold>TFE</bold> concentration was increased from 9.3 to 64.5 mM under identical electrochemical conditions (Figure S21A). We analyzed the cathodic peak shift near –1.2 V versus Fc/Fc<sup>+</sup> at various <bold>TFE</bold> concentrations in the MeCN electrolyte and found that the peak potential changed by 61 mV per logarithm of the TFE concentrations (Figure S21B), indicative of an electron‐transfer‐controlled event (theoretically, 58.2 mV/dec at 20°C) in the presence of <bold>TFE</bold> [<xref rid="cssc70593-bib-0042" ref-type="bibr">42</xref>]. Identical electrochemical experiments performed in the absence of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> did not exhibit such additional redox features. We hypothesize that the additional reductive waves at –1.2 V versus Fc/Fc<sup>+</sup> are associated with <bold>TFE</bold> defluorination assisted by <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>. This hypothesis was further evidenced by collecting CV traces for <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> using ethanol instead of <bold>TFE</bold> in the MeCN electrolyte, which did not reveal any such additional cathodic waves between –1 and –2 V versus Fc/Fc<sup>+</sup>, with the exception of the current enhancement ascribable to the HER at potentials more negative than –2 V versus Fc/Fc<sup>+</sup> (Figure S23). The magnitude of the catalytic current observed for the HER promoted by <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> in the presence of ethanol is similar to that observed when an identical amount of <bold>TFE</bold> was used. <bold>TFE</bold> and ethanol are expected to use the HER active sites of the electrocatalyst, considering that ethanol and <bold>TFE</bold> are very weak acids (p<italic toggle="yes">K</italic>
+<sub>a</sub> &gt; 35) in MeCN. Therefore, the additional two reductive waves observed between –1 and –2 V versus Fc/Fc<sup>+</sup> in the presence of <bold>TFE</bold> but not ethanol reveal that the CF<sub>3</sub> group in <bold>TFE</bold> interacts with the active site in <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>.</p><p>Successive CV sweeps recorded for <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> in the presence of <bold>TFE</bold> revealed an additional reduction wave at a potential (E<sub>pc</sub>
+<sup>(2)</sup>) of –1.59 V versus Fc/Fc<sup>+</sup>, along with the previously observed wave (E<sub>pc</sub>
+<sup>(1)</sup>) at –1.2 V versus Fc/Fc<sup>+</sup> (Figure <xref rid="cssc70593-fig-0006" ref-type="fig">6A</xref>). In addition, increasing the CV scan rate enhanced the reductive peak current densities at E<sub>pc</sub>
+<sup>(1)</sup> and E<sub>pc</sub>
+<sup>(2)</sup>, and two oxidative redox waves were observed at E<sub>pa</sub>
+<sup>(1)</sup> and E<sub>pa</sub>
+<sup>(2)</sup> (Figure <xref rid="cssc70593-fig-0006" ref-type="fig">6B</xref>) in the return CV sweep upon completion of the forward scan. We believe that the observed increases in peak current density at E<sub>pc</sub>
+<sup>(1)</sup> and E<sub>pc</sub>
+<sup>(2)</sup> are related to the event responsible for activating the C—F bond <bold>TFE</bold>.</p><p>We propose a plausible mechanism for the <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub>‐promoted defluorination of <bold>TFE</bold> in a nonaqueous electrolyte based on the experimental evidence presented above (Figure <xref rid="cssc70593-fig-0007" ref-type="fig">7</xref>). We assume that <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> remains ionized as <bold>[T2Cu]</bold>
+<sup>
+<bold>+</bold>
+</sup> (<bold>1</bold>) upon dissolution in the electrolyte, and that applying reductive conditions leads to the formation of <bold>2</bold>, in which the electron is delocalized over the triazole ligands [<xref rid="cssc70593-bib-0043" ref-type="bibr">43</xref>]. This intermediate is then involved in C—F bond‐activation events with <bold>TFE</bold> during CCE under reductive conditions. <bold>TFE</bold> binds to the Cu center of <bold>2</bold> through oxidative addition to form organometallic intermediate <bold>3</bold>, which is similar to the intermediate observed during the <bold>[T2Cu]</bold>
+<sup>
+<bold>+</bold>
+</sup>‐promoted activation of the C—Cl bond in CH<sub>2</sub>Cl<sub>2</sub> reported previously by us [<xref rid="cssc70593-bib-0043" ref-type="bibr">43</xref>]. H<sub>2</sub> is generated from <bold>3</bold> via the transfer of another H<sup>+</sup> and e<sup>–</sup> to afford intermediate <bold>4</bold>, which activates a C—F bond in the CF<sub>3</sub> group to form radical intermediate <bold>5</bold>. According to Savéant and coworkers, such a radical is most likely formed via the reductive cleavage of a C—F bond in a nonaqueous solvent [<xref rid="cssc70593-bib-0044" ref-type="bibr">44</xref>]. When 1 equiv. of the 2,2,6,6‐tetramethylpiperidine‐1‐oxyl (TEMPO) radical scavenger was included, free F<sup>–</sup> was not observed in the post‐CCE solution following CCE at –6 mA using <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> and <bold>TFE</bold> in the MeCN electrolyte, which indicates that radical <bold>5</bold> is essential to the overall transformation. We believe that <bold>5</bold> accepts another H<sup>+</sup> and e<sup>–</sup> to form intermediate <bold>6</bold>, which undergoes a first round of defluorination to form Cu<sup>II</sup> species <bold>7</bold>. As post‐CCE analysis of catholyte solutions containing <bold>TFE</bold> as the starting substrate did not show any <bold>DFE</bold> or <bold>MFE</bold> as side‐products, we propose that <bold>7</bold> becomes involved in a subsequent round of C—F activation, followed by 1H<sup>+</sup>/1e<sup>–</sup> addition and F<sup>–</sup> elimination to yield Cu<sup>II</sup> intermediate <bold>8</bold>, which completes this series of reactions and the full <bold>TFE</bold>‐defluorination cycle.</p><fig position="float" fig-type="FIGURE" id="cssc70593-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Proposed mechanism for the <bold>[CuT2]</bold>
+<sup>
+<bold>+</bold>
+</sup>‐promoted electrochemical activation of the C—F bond in <bold>TFE</bold> in the MeCN electrolyte.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="CSSC-19-e202502358-g003.jpg"><?image-name CSSC-19-e202502358-g003.jpg?><?image-size 75819?><?image-md5 67336d1587c723f7634579443b8be8ed?><?image-image-server-status NEVER_LOAD?><?image-original-height 366?><?image-original-width 331?><?image-scaled-height 366?><?image-scaled-width 331?><?image-cloudpmc-urn urn:cdn:blobs/9441/13091075/67336d1587c7/CSSC-19-e202502358-g003.jpg?><?thumb-name CSSC-19-e202502358-g003.gif?><?thumb-size 3716?><?thumb-md5 e4d5ab0bbcb7cea98a66714a83b8b05e?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 111?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/9441/13091075/e4d5ab0bbcb7/CSSC-19-e202502358-g003.gif?><permissions><copyright-holder>© 2026 WILEY‐VCH GmbH</copyright-holder></permissions></graphic></fig></sec></sec><sec id="cssc70593-sec-0007"><label>3</label><title>Conclusions</title><p>We investigated the ambient activation of resilient C—F bonds in fluoromethylalkyls using the <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> molecular electrocatalyst under CCE conditions, with a particular focus on short‐chain PFCAs formed as end products during the mineralization of environmentally persistent PFASs. Free F<sup>–</sup> was recovered in high (99%) yield from <bold>MFE</bold>, whose C—F BDE is 113.1 kcal/mol. In addition, we defluorinated the CF<sub>3</sub> groups in <bold>TFE</bold> and <bold>TFA</bold>, whose C—F BDEs exceed 118.5 kcal/mol. We also investigated the degradation and defluorination of short‐chain PFCAs containing only one or two ‐CF<sub>2</sub>‐ units in their backbones, as well as two fluorotelomers; these compounds are common PFAS contaminants in groundwater. Short‐chain PFCAs exhibited defluorination rates of between 35% and 40%, whereas a fluorotelomer containing only one CF<sub>3</sub> and one CF<sub>2</sub> group as its fluorinated alkyl units was defluorinated by up to 99%. The formation of F<sup>–</sup> was detected using <sup>19</sup>F NMR spectroscopy and IC after bulk electrolysis at a constant reductive current of −6 mA for 12 h. Overall, this study demonstrated the potential of defluorinating challenging fluoromethylalkyl substances using a molecular Cu(I) electrocatalyst in a nonaqueous electrolyte at room temperature. The homogeneous electrochemical activation of C—F bonds using first‐row transition‐metal molecular catalysts is rare; to the best of our knowledge, only one example has been reported [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>]. The electrochemical activities demonstrated by <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> in this study are impressive and are expected to advance molecular electrocatalyst designs aimed at activating strong C—F bonds.</p></sec><sec id="cssc70593-sec-0008"><label>4</label><title>Experimental Section</title><sec id="cssc70593-sec-0009"><label>4.1</label><title>Materials and General Methods</title><p>All the chemicals were purchased from commercially available sources: <bold>TFE</bold> (Acros Organics, 99.8%), <bold>DFE</bold> (Fisher Scientific, 95%), <bold>MFE</bold> (Aladdin, ≥95%), <bold>CF</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>A</bold> (Acros Organics, 99.5%), <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>A</bold> (Acros Organics, 97%), <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>A</bold> (Thermo Scientific, 99%), <bold>ACF</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>A</bold> (Synthonix, 97%), <bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>5</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> (Thermo Scientific, 90%), <bold>C</bold>
+<sub>
+<bold>3</bold>
+</sub>
+<bold>F</bold>
+<sub>
+<bold>7</bold>
+</sub>
+<bold>C</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>H</bold>
+<sub>
+<bold>4</bold>
+</sub>
+<bold>A</bold> (Combi‐Blocks, 97%), <bold>TBAF•3H</bold>
+<sub>
+<bold>2</bold>
+</sub>
+<bold>O</bold> (Thermo Scientific, 99%), <bold>TBAClO</bold>
+<sub>
+<bold>4</bold>
+</sub> (Sigma Aldrich, &gt;99%), and <bold>TBAPF</bold>
+<sub>
+<bold>6</bold>
+</sub> (Sigma Aldrich, &gt;99%). All chemicals were used as supplied, unless noted otherwise. Solvents were purified prior to use by passing them through a column of activated alumina using an MBraun solvent purification system.</p></sec><sec id="cssc70593-sec-0010"><label>4.2</label><title>Synthesis</title><p>Synthesis and detailed characterization data of <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> were published in our previous report [<xref rid="cssc70593-bib-0030" ref-type="bibr">30</xref>].</p></sec><sec id="cssc70593-sec-0011"><label>4.3</label><title>CV</title><p>Electrochemical measurements were performed using a Bio‐Logic VSP potentiostat. CV was carried out using a conventional three‐electrode cell with a glassy carbon (GC, surface area = 0.07 cm<sup>2</sup>) working electrode, a nonaqueous Ag/0.01 M AgNO<sub>3</sub> in MeCN reference electrode, and a Pt‐wire counter electrode. The GC electrode was prepared by polishing on a cloth polishing pad using 5‐μ aluminum oxide polishing slurry, followed by a thorough deionized water rinse [<xref rid="cssc70593-bib-0039" ref-type="bibr">39</xref>]. Cyclic voltammograms (CVs) were recorded by dissolving <bold>[CuT2]ClO</bold>
+<sub>
+<bold>4</bold>
+</sub> to 1 mM concentration with 0.1 M tetrabutylammonium perchlorate (TBAClO<sub>4</sub>) in dry MeCN, unless otherwise noted. Ferrocene was used as an external standard, and all potentials were reported with respect to the ferrocene/ferrocenium couple (Fc/Fc<sup>+</sup>). Herein, the potential values discussed in Fc/Fc<sup>+</sup> can also be referenced to a standard hydrogen electrode (SHE) by adding +0.63 V, as reported by Pavlishchuk and Addison [<xref rid="cssc70593-bib-0045" ref-type="bibr">45</xref>].</p></sec><sec id="cssc70593-sec-0012"><label>4.4</label><title>Controlled‐Current Electrolysis</title><p>CCE experiments were performed in a split H‐cell with a Selemion DSV anion‐exchange membrane between the working and counter cells to preserve the electrogenerated products (Figure S24). GDS 2050 carbon paper (3 cm × 0.5 cm, Fuel Cell Store) working electrode, Pt‐plate counter electrode, and nonaqueous Ag/AgNO<sub>3</sub> (0.01 M) reference electrode in MeCN were used for CCE experiments. The working cell was sealed using an airtight custom Teflon cap with tubing to transfer any gaseous products in the headspace to the gas chromatograph for analysis. Leak tests were performed upon each assembly of the cell to ensure all gaseous products were carried to the gas chromatography.</p></sec><sec id="cssc70593-sec-0013"><label>4.5</label><title>Gas Chromatography (GC)</title><p>The headspace of the H‐cell was monitored using an SRI 8610C chromatograph equipped with FID and TCD detectors. During CCE, the gaseous products in the cathodic chamber were injected into the sample loop of an SRI gas chromatograph equipped with a multiple gas analyzer MG#5 with N<sub>2</sub> gas flow of 20 sccm. The gas chromatograph was equipped with a 0.5 m Hayesep D column, a 2 m Molesieve column, and a TCD detector. N<sub>2</sub> was used as the carrier gas within the system. The gas chromatograph was linearly calibrated with a mixture of calibration standards, CO, H<sub>2</sub>, CO<sub>2</sub>, and N<sub>2</sub> in various ratios for both detectors (Figure S25).</p></sec><sec id="cssc70593-sec-0014"><label>4.6</label><title>Nuclear Magnetic Resonance (NMR) Spectroscopy</title><p>
+<sup>1</sup>H and <sup>19</sup>F NMR spectra were recorded on a Bruker AV400 spectrometer (400 MHz). All <sup>13</sup>C NMR spectra were recorded on a Bruker DMX500 spectrometer (500 MHz). Chemical shifts are reported in ppm and referenced to residual solvent (CD<sub>3</sub>CN) resonance peaks.</p><p>The pre‐ and postelectrolysis solutions were analyzed by <sup>19</sup>F NMR by mixing 400 μL of electrolyte solution, 100 μL of NMR solvent (CD<sub>3</sub>CN), and 100 µL of 0.1 M of tetrabutylammonium hexafluorophosphate (TBAPF<sub>6</sub>) in acetonitrile as the internal standard. The net concentration of the internal standard in the NMR sample is 0.016 M.</p></sec><sec id="cssc70593-sec-0015"><label>4.7</label><title>Ion Chromatography</title><p>IC analysis was carried out on Metrohm equipped with Metrosep A Supp 5 ‐ 150/4.0 column attached with a Metrosep A Supp 5 Guard/4.0. 0.1 M H<sub>2</sub>SO<sub>4</sub> was passed as suppressor regenerant with the standard aqueous eluent supplied from the Metrohm. Four standard solutions of tetrabutylammonium fluoride trihydrate in MeCN were prepared for the calibration of fluoride peaks (Figure S4). To measure the concentration of fluoride ions, the post‐CCE solution was diluted by mixing 0.5 mL of the post‐CCE solution in 1 mL of MeCN.</p></sec><sec id="cssc70593-sec-0016"><label>4.8</label><title>Calculations for %fluoride Recovery Based on IC Data</title><p>The %fluoride recovery was estimated using the following equation</p><p>
+<disp-formula id="cssc70593-disp-0001">
+<label>(1)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block" alttext="percent sign fluoride recovery equals StartFraction left bracket upper F Superscript hyphen Baseline right bracket Over left bracket upper P upper F upper A upper S right bracket Subscript d Baseline times upper N Subscript upper C minus upper F Baseline EndFraction times 100"><mml:mrow><mml:mrow><mml:mo>%</mml:mo><mml:mi>fluoride</mml:mi><mml:mo> </mml:mo><mml:mi>recovery</mml:mi><mml:mo>=</mml:mo><mml:mfrac><mml:mrow><mml:mo>[</mml:mo><mml:msup><mml:mi>F</mml:mi><mml:mo>‐</mml:mo></mml:msup><mml:mo>]</mml:mo></mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mo>[</mml:mo><mml:mi>P</mml:mi><mml:mi>F</mml:mi><mml:mi>A</mml:mi><mml:mi>S</mml:mi><mml:mo>]</mml:mo></mml:mrow><mml:mi>d</mml:mi></mml:msub><mml:mo>×</mml:mo><mml:msub><mml:mi>N</mml:mi><mml:mrow><mml:mi>C</mml:mi><mml:mo>‐</mml:mo><mml:mi>F</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mfrac><mml:mo>×</mml:mo><mml:mn>100</mml:mn></mml:mrow></mml:mrow></mml:math>
+</disp-formula>where [<italic toggle="yes">F</italic>
+<sup>
+<italic toggle="yes">–</italic>
+</sup>] = The concentration of fluoride measured using IC chromatography data (mol/L), [<italic toggle="yes">PFAS</italic>]<sub>
+<italic toggle="yes">d</italic>
+</sub> is the concentration of degraded PFAS (mol/L) calculated based on <sup>19</sup>F NMR data, <italic toggle="yes">N</italic>
+<sub>
+<italic toggle="yes">C—F</italic>
+</sub> = the total number of C—F bonds in the parent PFAS molecule.</p></sec><sec id="cssc70593-sec-0017"><label>4.9</label><title>Gas Chromatography‐Mass Spectrometry (GC–MS)</title><p>The headspace of the H‐cell and the post‐CCE solutions were also analyzed using Agilent Technologies 7890B GC system equipped with a thermal conductivity detector (TCD). Gas analytes were detected by passing through a HP‐Molesieve column (30 m in length, 0.32 mm in diameter, and 25 µm film). The temperature for the detector was set 50°C for the oven. Helium was used as the carrier gas with a flow at 15 mL/min. The gas sample (10 µL) from the headspace of the postelectrolysis cell was injected using an air‐tight syringe.</p></sec><sec id="cssc70593-sec-0018"><label>4.10</label><title>Density Functional Theory (DFT) Calculations</title><p>DFT calculations were carried out with Gaussian 09 (Revision E.01) [<xref rid="cssc70593-bib-0046" ref-type="bibr">46</xref>]. Geometry optimizations were performed at the unrestricted ωB97X‐D<sup>4</sup> level of theory in solution (acetonitrile, <italic toggle="yes">e</italic> = 35.688) using the solvation model based on density (SMD) approach [<xref rid="cssc70593-bib-0047" ref-type="bibr">47</xref>]. The Def2‐SVP basis set was employed for all other atoms (denoted BS1) [<xref rid="cssc70593-bib-0048" ref-type="bibr">48</xref>, <xref rid="cssc70593-bib-0049" ref-type="bibr">49</xref>]. Additional single‐point calculations were performed in solution on all optimized geometries using the Def2‐TZVPP basis set for all atoms (denoted BS2) [<xref rid="cssc70593-bib-0048" ref-type="bibr">48</xref>, <xref rid="cssc70593-bib-0049" ref-type="bibr">49</xref>]. Stability analyses were performed alongside analytical frequency calculations on all stationary points to ensure that geometries correspond to local minima (all positive eigenvalues).</p><p>All computed free energies include zero‐point vibrational energy corrections, thermal corrections, and entropies calculated using standard statistical thermodynamic methods at 298.15 K and a 1 M standard state. The computed Gibbs free energies were corrected using Grimme's quasiharmonic approach for entropic contributions and Head‐Gordon's quasiharmonic approach for enthalpy [<xref rid="cssc70593-bib-0050" ref-type="bibr">50</xref>, <xref rid="cssc70593-bib-0051" ref-type="bibr">51</xref>].</p></sec></sec><sec id="cssc70593-sec-0019"><title>Supporting Information</title><p>Additional supporting information can be found online in the Supporting Information section.</p></sec><sec id="cssc70593-sec-0021"><title>Funding</title><p>This study was supported by National Science Foundation (CHE‐2347912).</p></sec><sec sec-type="COI-statement" id="cssc70593-sec-0022"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material position="float" content-type="local-data" orientation="portrait"><caption><p>Supplementary Material</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CSSC-19-e202502358-s001.pdf" position="float" orientation="portrait"><?suppdata-name CSSC-19-e202502358-s001.pdf?><?suppdata-size 2126508?><?suppdata-md5 5b40f7bd9db81087ed443bd0fe01141a?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:9441/13091075/5b40f7bd9db8/CSSC-19-e202502358-s001.pdf?></media></supplementary-material></sec></body><back><ack id="cssc70593-sec-0020"><title>Acknowledgments</title><p>This work was supported by the National Science Foundation under Grant No. CHE‐2347912. The authors also acknowledge the central NMR and Mass Spectrometry facilities of the Department of Chemistry at the University of Cincinnati.</p></ack><sec sec-type="data-availability" id="cssc70593-sec-0024"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="cssc70593-bibl-0001" content-type="cited-references"><title>References</title><ref id="cssc70593-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cssc70593-cit-0001">
+<string-name name-style="western">
+<given-names>Y.‐G.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q. T.</given-names>
+<surname>Birch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Nadagouda</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. D.</given-names>
+<surname>Dionysiou</surname>
+</string-name>, “<article-title>Advanced Destruction Technologies for PFAS in Soils: Progress and Challenges</article-title>,” <source>Current Opinion in Environmental Science &amp; Health</source>
+<volume>33</volume> (<year>2023</year>): <fpage>100459</fpage>.</mixed-citation></ref><ref id="cssc70593-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cssc70593-cit-0002">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Mahinroosta</surname>
+</string-name> and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Senevirathna</surname>
+</string-name>, “<article-title>A Review of the Emerging Treatment Technologies for PFAS Contaminated Soils</article-title>,” <source>Journal of Environmental Management</source>
+<volume>255</volume> (<year>2020</year>): <fpage>109896</fpage>.<pub-id pub-id-type="pmid">32063301</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jenvman.2019.109896</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cssc70593-cit-0003">
+<string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>Winchell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Ross</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J. M.</given-names>
+<surname>Wells</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Fonoll</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Norton</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. Y.</given-names>
+<surname>Bell</surname>
+</string-name>, “<article-title>Per‐ and Polyfluoroalkyl Substances Thermal Destruction at Water Resource Recovery Facilities: A State of the Science Review</article-title>,” <source>Water Environment Research</source>
+<volume>93</volume> (<year>2021</year>): <fpage>826</fpage>–<lpage>843</lpage>.<pub-id pub-id-type="pmid">33190313</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/wer.1483</pub-id><pub-id pub-id-type="pmcid">PMC8375574</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cssc70593-cit-0004">
+<string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Wanninayake</surname>
+</string-name>, “<article-title>Comparison of Currently Available PFAS Remediation Technologies in Water: A Review</article-title>,” <source>Journal of Environmental Management</source>
+<volume>283</volume> (<year>2021</year>): <fpage>111977</fpage>.<pub-id pub-id-type="pmid">33517051</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jenvman.2021.111977</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cssc70593-cit-0005">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Bentel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xu</surname>
+</string-name>, et al., “<article-title>Defluorination of Per‐ and Polyfluoroalkyl Substances (PFASs) with Hydrated Electrons: Structural Dependence and Implications to PFAS Remediation and Management</article-title>,” <source>Environmental Science &amp; Technology</source>
+<volume>53</volume> (<year>2019</year>): <fpage>3718</fpage>–<lpage>3728</lpage>.<pub-id pub-id-type="pmid">30874441</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.est.8b06648</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cssc70593-cit-0006">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Berg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gschwind</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>König</surname>
+</string-name>, “<article-title>Selective Single C(sp<sup>3</sup>)—F Bond Cleavage in Trifluoromethylarenes: Merging Visible‐Light Catalysis with Lewis Acid Activation</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>139</volume> (<year>2017</year>): <fpage>18444</fpage>–<lpage>18447</lpage>.<pub-id pub-id-type="pmid">29182283</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.7b10755</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cssc70593-cit-0007">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Fuchibe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ohshima</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mitomi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Akiyama</surname>
+</string-name>, “<article-title>Low‐Valent Niobium‐Catalyzed Reduction of α,α,α‐Trifluorotoluenes</article-title>,” <source>Organic Letters</source>
+<volume>9</volume> (<year>2007</year>): <fpage>1497</fpage>–<lpage>1499</lpage>.<pub-id pub-id-type="pmid">17352487</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/ol070249m</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cssc70593-cit-0008">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Stahl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. F. T.</given-names>
+<surname>Klare</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Oestreich</surname>
+</string-name>, “<article-title>Main‐Group Lewis Acids for C‐F Bond Activation</article-title>,” <source>ACS Catalysis</source>
+<volume>3</volume> (<year>2013</year>): <fpage>1578</fpage>–<lpage>1587</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cssc70593-cit-0009">
+<string-name name-style="western">
+<given-names>D. B.</given-names>
+<surname>Vogt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. P.</given-names>
+<surname>Seath</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Jui</surname>
+</string-name>, “<article-title>Selective C‐F Functionalization of Unactivated Trifluoromethylarenes</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>141</volume> (<year>2019</year>): <fpage>13203</fpage>–<lpage>13211</lpage>.<pub-id pub-id-type="pmid">31369264</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.9b06004</pub-id><pub-id pub-id-type="pmcid">PMC6703934</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cssc70593-cit-0010">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name> and <string-name name-style="western">
+<given-names>N. T.</given-names>
+<surname>Jui</surname>
+</string-name>, “<article-title>Catalytic Defluoroalkylation of Trifluoromethylaromatics with Unactivated Alkenes</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>140</volume> (<year>2018</year>): <fpage>163</fpage>–<lpage>166</lpage>.<pub-id pub-id-type="pmid">29256607</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.7b12590</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cssc70593-cit-0011">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hori</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Yamamoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Hayakawa</surname>
+</string-name>, et al., “<article-title>Efficient Decomposition of Environmentally Persistent Perfluorocarboxylic Acids by Use of Persulfate as a Photochemical Oxidant</article-title>,” <source>Environmental Science &amp; Technology</source>
+<volume>39</volume> (<year>2005</year>): <fpage>2383</fpage>–<lpage>2388</lpage>.<pub-id pub-id-type="pmid">15871280</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/es0484754</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cssc70593-cit-0012">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhu</surname>
+</string-name>, “<article-title>Reductive Defluorination of Perfluorooctanoic Acid by Hydrated Electrons in a Sulfite‐Mediated UV Photochemical System</article-title>,” <source>Journal of Hazardous Materials</source>
+<volume>262</volume> (<year>2013</year>): <fpage>332</fpage>–<lpage>338</lpage>.<pub-id pub-id-type="pmid">24056245</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jhazmat.2013.08.059</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cssc70593-cit-0013">
+<string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Rao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Khor</surname>
+</string-name>, et al., “<article-title>Structural Dependence of Reductive Defluorination of Linear PFAS Compounds in a UV/Electrochemical System</article-title>,” <source>Environmental Science &amp; Technology</source>
+<volume>54</volume> (<year>2020</year>): <fpage>10668</fpage>–<lpage>10677</lpage>.<pub-id pub-id-type="pmid">32786552</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.est.0c02773</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cssc70593-cit-0014">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Rao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Khor</surname>
+</string-name>, et al., “<article-title>Potential‐Driven Electron Transfer Lowers the Dissociation Energy of the C‐F Bond and Facilitates Reductive Defluorination of Perfluorooctane Sulfonate (PFOS)</article-title>,” <source>ACS Applied Materials &amp; Interfaces</source>
+<volume>11</volume> (<year>2019</year>): <fpage>33913</fpage>–<lpage>33922</lpage>.<pub-id pub-id-type="pmid">31436952</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsami.9b10449</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cssc70593-cit-0015">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Liu</surname>
+</string-name>, “<article-title>Carbon‐Fluorine Bond Cleavage Mediated by Metalloenzymes</article-title>,” <source>Chemical Society Reviews</source>
+<volume>49</volume> (<year>2020</year>): <fpage>4906</fpage>–<lpage>4925</lpage>.<pub-id pub-id-type="pmid">32510080</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c9cs00740g</pub-id><pub-id pub-id-type="pmcid">PMC7375919</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cssc70593-cit-0016">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ateia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>Skala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Yang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. R.</given-names>
+<surname>Dichtel</surname>
+</string-name>, “<article-title>Product Analysis and Insight into the Mechanochemical Destruction of Anionic PFAS with Potassium Hydroxide</article-title>,” <source>Journal of Hazardous Materials Advances</source>
+<volume>3</volume> (<year>2021</year>): <fpage>100014</fpage>.</mixed-citation></ref><ref id="cssc70593-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cssc70593-cit-0017">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Deng</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Wang</surname>
+</string-name>, “<article-title>Destruction of Perfluorooctane Sulfonate (PFOS) and Perfluorooctanoic Acid (PFOA) by Ball Milling</article-title>,” <source>Environmental Science &amp; Technology</source>
+<volume>47</volume> (<year>2013</year>): <fpage>6471</fpage>–<lpage>6477</lpage>.<pub-id pub-id-type="pmid">23676146</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/es400346n</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cssc70593-cit-0018">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Cagnetta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Huang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yu</surname>
+</string-name>, “<article-title>Mechanochemical Mineralization of Very Persistent Fluorocarbon Surfactants 6: 2 Fluorotelomer Sulfonate (6: 2 FTS) as an Example</article-title>,” <source>Scientific Reports</source>
+<volume>7</volume> (<year>2017</year>): <fpage>17180</fpage>.<pub-id pub-id-type="pmid">29215057</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-017-17515-7</pub-id><pub-id pub-id-type="pmcid">PMC5719435</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cssc70593-cit-0019">
+<string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Sahu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Qanbarzadeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ateia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Torkzadeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Maroli</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. L.</given-names>
+<surname>Cates</surname>
+</string-name>, “<article-title>Rapid Degradation and Mineralization of Perfluorooctanoic Acid by a New Petitjeanite Bi<sub>3</sub>O(OH)(PO<sub>4</sub>)<sub>2</sub> Microparticle Ultraviolet Photocatalyst</article-title>,” <source>Environmental Science &amp; Technology Letters</source>
+<volume>5</volume> (<year>2018</year>): <fpage>533</fpage>–<lpage>538</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cssc70593-cit-0020">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Á.</given-names>
+<surname>Rentería‐Gómez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Day</surname>
+</string-name>, et al., “<article-title>Integrated Photocatalytic Reduction and Oxidation of Perfluorooctanoic Acid by Metal‐Organic Frameworks: Key Insights into the Degradation Mechanisms</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>144</volume> (<year>2022</year>): <fpage>11840</fpage>–<lpage>11850</lpage>.<pub-id pub-id-type="pmid">35732040</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.2c04341</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cssc70593-cit-0021">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Shao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cao</surname>
+</string-name>, “<article-title>Efficient Photocatalytic Decomposition of Perfluorooctanoic Acid by Indium Oxide and Its Mechanism</article-title>,” <source>Environmental Science &amp; Technology</source>
+<volume>46</volume> (<year>2012</year>): <fpage>5528</fpage>–<lpage>5534</lpage>.<pub-id pub-id-type="pmid">22489882</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/es204279u</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cssc70593-cit-0022">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ochiai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Iizuka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nakata</surname>
+</string-name>, et al., “<article-title>Efficient Decomposition of Perfluorocarboxylic Acids in Aqueous Suspensions of a TiO<sub>2</sub> Photocatalyst with Medium‐Pressure Ultraviolet Lamp Irradiation under Atmospheric Pressure</article-title>,” <source>Industrial &amp; Engineering Chemistry Research</source>
+<volume>50</volume> (<year>2011</year>): <fpage>10943</fpage>–<lpage>10947</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cssc70593-cit-0023">
+<string-name name-style="western">
+<given-names>T. X. H.</given-names>
+<surname>Le</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Haflich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Shah</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. P.</given-names>
+<surname>Chaplin</surname>
+</string-name>, “<article-title>Energy‐Efficient Electrochemical Oxidation of Perfluoroalkyl Substances Using a Ti<sub>4</sub>O<sub>7</sub> Reactive Electrochemical Membrane Anode</article-title>,” <source>Environmental Science &amp; Technology Letters</source>
+<volume>6</volume> (<year>2019</year>): <fpage>504</fpage>–<lpage>510</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cssc70593-cit-0024">
+<string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Schaefer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Andaya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Urtiaga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. R.</given-names>
+<surname>McKenzie</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. P.</given-names>
+<surname>Higgins</surname>
+</string-name>, “<article-title>Electrochemical Treatment of Perfluorooctanoic Acid (PFOA) and Perfluorooctane Sulfonic Acid (PFOS) in Groundwater Impacted by Aqueous Film Forming Foams (AFFFs)</article-title>,” <source>Journal of Hazardous Materials</source>
+<volume>295</volume> (<year>2015</year>): <fpage>170</fpage>–<lpage>175</lpage>.<pub-id pub-id-type="pmid">25909497</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jhazmat.2015.04.024</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cssc70593-cit-0025">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhuo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Deng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Huang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yu</surname>
+</string-name>, “<article-title>Efficient Electrochemical Oxidation of Perfluorooctanoate Using a Ti/SnO<sub>2</sub>‐Sb‐Bi Anode</article-title>,” <source>Environmental Science &amp; Technology</source>
+<volume>45</volume> (<year>2011</year>): <fpage>2973</fpage>–<lpage>2979</lpage>.<pub-id pub-id-type="pmid">21361321</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/es1024542</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cssc70593-cit-0026">
+<string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Schaefer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Choyke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>Ferguson</surname>
+</string-name>, et al., “<article-title>Electrochemical Transformations of Perfluoroalkyl Acid (PFAA) Precursors and PFAAs in Groundwater Impacted with Aqueous Film Forming Foams</article-title>,” <source>Environmental Science &amp; Technology</source>
+<volume>52</volume> (<year>2018</year>): <fpage>10689</fpage>–<lpage>10697</lpage>.<pub-id pub-id-type="pmid">30130962</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.est.8b02726</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cssc70593-cit-0027">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Niu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Xu</surname>
+</string-name>, et al., “<article-title>Highly Efficient and Mild Electrochemical Mineralization of Long‐Chain Perfluorocarboxylic Acids (C9‐C10) by Ti/SnO<sub>2</sub>–Sb‐Ce, Ti/SnO<sub>2</sub>–Sb/Ce‐PbO<sub>2</sub>, and Ti/BDD Electrodes</article-title>,” <source>Environmental Science &amp; Technology</source>
+<volume>47</volume> (<year>2013</year>): <fpage>13039</fpage>–<lpage>13046</lpage>.<pub-id pub-id-type="pmid">24164589</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/es4034414</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cssc70593-cit-0028">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yan</surname>
+</string-name>, “<article-title>Photochemical and Electrochemical Strategies for Hydrodefluorination of Fluorinated Organic Compounds</article-title>,” <source>Chemistry – A European Journal</source>
+<volume>28</volume> (<year>2022</year>): <fpage>e202200231</fpage>.<pub-id pub-id-type="pmid">35301767</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/chem.202200231</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cssc70593-cit-0029">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Trang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐S.</given-names>
+<surname>Xue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ateia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. N.</given-names>
+<surname>Houk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. R.</given-names>
+<surname>Dichtel</surname>
+</string-name>, “<article-title>Low‐Temperature Mineralization of Perfluorocarboxylic Acids</article-title>,” <source>Science</source>
+<volume>377</volume> (<year>2022</year>): <fpage>839</fpage>–<lpage>845</lpage>.<pub-id pub-id-type="pmid">35981038</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.abm8868</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cssc70593-cit-0030">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sinha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Chaturvedi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. K.</given-names>
+<surname>Gautam</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, “<article-title>Molecular Cu Electrocatalyst Escalates Ambient Perfluorooctanoic Acid Degradation</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>145</volume> (<year>2023</year>): <fpage>27390</fpage>–<lpage>27396</lpage>.<pub-id pub-id-type="pmid">38064755</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.3c08352</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cssc70593-cit-0031">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.‐Y.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐C.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Meng</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Li</surname>
+</string-name>, “<article-title>Photochemical and Electrochemical Strategies in C‐F Bond Activation and Functionalization</article-title>,” <source>Organic Chemistry Frontiers</source>
+<volume>9</volume> (<year>2022</year>): <fpage>853</fpage>–<lpage>873</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cssc70593-cit-0032">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐G.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐C.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.‐Y.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Guo</surname>
+</string-name>, “<article-title>Review of Recent Advances in C−F Bond Activation of Aliphatic Fluorides</article-title>,” <source>Journal of Fluorine Chemistry</source>
+<volume>179</volume> (<year>2015</year>): <fpage>14</fpage>–<lpage>22</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cssc70593-cit-0033">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Gong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yan</surname>
+</string-name>, “<article-title>Recent Advances in C‐F Bond Activation of Trifluoromethylated Carbonyl Compounds and Derivatives</article-title>,” <source>Organic &amp; Biomolecular Chemistry</source>
+<volume>20</volume> (<year>2022</year>): <fpage>5365</fpage>–<lpage>5376</lpage>.<pub-id pub-id-type="pmid">35781481</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/d2ob00795a</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cssc70593-cit-0034">
+<string-name name-style="western">
+<given-names>M.‐Z.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Goh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Maraswami</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Jia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐S.</given-names>
+<surname>Tian</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.‐P.</given-names>
+<surname>Loh</surname>
+</string-name>, “<article-title>Recent Advances in Alkenyl sp<sup>2</sup> C‐H and C‐F Bond Functionalizations: Scope, Mechanism, and Applications</article-title>,” <source>Chemical Reviews</source>
+<volume>122</volume> (<year>2022</year>): <fpage>17479</fpage>–<lpage>17646</lpage>.<pub-id pub-id-type="pmid">36240299</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.chemrev.2c00032</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cssc70593-cit-0035">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Charvillat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Bernardelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Daumas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Pannecoucke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Ferey</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Besset</surname>
+</string-name>, “<article-title>Hydrogenation of Fluorinated Molecules: An Overview</article-title>,” <source>Chemical Society Reviews</source>
+<volume>50</volume> (<year>2021</year>): <fpage>8178</fpage>–<lpage>8192</lpage>.<pub-id pub-id-type="pmid">34060550</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/d0cs00736f</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cssc70593-cit-0036">
+<string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Monsky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. N.</given-names>
+<surname>Houk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. R.</given-names>
+<surname>Dichtel</surname>
+</string-name>, “<article-title>Low‐Temperature Mineralization of Fluorotelomers with Diverse Polar Head Groups</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>146</volume> (<year>2024</year>): <fpage>17150</fpage>–<lpage>17157</lpage>.<pub-id pub-id-type="pmid">38870114</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.4c03117</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cssc70593-cit-0037">
+<string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>McCarthy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. J.</given-names>
+<surname>Martin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Rountree</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Ullman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Dempsey</surname>
+</string-name>, “<article-title>Electrochemical Reduction of Brønsted Acids by Glassy Carbon in Acetonitrile‐Implications for Electrocatalytic Hydrogen Evolution</article-title>,” <source>Inorganic Chemistry</source>
+<volume>53</volume> (<year>2014</year>): <fpage>8350</fpage>–<lpage>8361</lpage>.<pub-id pub-id-type="pmid">25076140</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/ic500770k</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cssc70593-cit-0038">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Maity</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. K.</given-names>
+<surname>Panda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Lochner</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Saha</surname>
+</string-name>, “<article-title>Fluoride‐Induced Reduction of Ag(I) Cation Leading to Formation of Silver Mirrors and Luminescent Ag‐Nanoparticles</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>137</volume> (<year>2015</year>): <fpage>2812</fpage>–<lpage>2815</lpage>.<pub-id pub-id-type="pmid">25669417</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/ja512020w</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cssc70593-cit-0039">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Elgrishi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Rountree</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>McCarthy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Rountree</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. T.</given-names>
+<surname>Eisenhart</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Dempsey</surname>
+</string-name>, “<article-title>A Practical Beginner's Guide to Cyclic Voltammetry</article-title>,” <source>Journal of Chemical Education</source>
+<volume>95</volume> (<year>2018</year>): <fpage>197</fpage>–<lpage>206</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cssc70593-cit-0040">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Huang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. T.</given-names>
+<surname>Groves</surname>
+</string-name>, “<article-title>Oxidative Aliphatic C‐H Fluorination with Manganese Catalysts and Fluoride Ion</article-title>,” <source>Nature Protocols</source>
+<volume>8</volume> (<year>2013</year>): <fpage>2348</fpage>–<lpage>2354</lpage>.<pub-id pub-id-type="pmid">24177292</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nprot.2013.144</pub-id><pub-id pub-id-type="pmcid">PMC3972251</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cssc70593-cit-0041">
+<string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Clark</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>Cheung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lessio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Carter</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. P.</given-names>
+<surname>Kubiak</surname>
+</string-name>, “<article-title>Kinetic and Mechanistic Effects of Bipyridine (bpy) Substituent, Labile Ligand, and Brønsted Acid on Electrocatalytic CO<sub>2</sub> Reduction by Re(bpy) Complexes</article-title>,” <source>ACS Catalysis</source>
+<volume>8</volume> (<year>2018</year>): <fpage>2021</fpage>–<lpage>2029</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cssc70593-cit-0042">
+<string-name name-style="western">
+<given-names>C. P.</given-names>
+<surname>Andrieux</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. Le</given-names>
+<surname>Gorande</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Saveant</surname>
+</string-name>, “<article-title>Electron Transfer and Bond Breaking. Examples of Passage from a Sequential to a Concerted Mechanism in the Electrochemical Reductive Cleavage of Arylmethyl Halides</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>114</volume> (<year>1992</year>): <fpage>6892</fpage>–<lpage>6904</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cssc70593-cit-0043">
+<string-name name-style="western">
+<given-names>C. K.</given-names>
+<surname>Williams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>McCarver</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lashgari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. D.</given-names>
+<surname>Vogiatzis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jiang</surname>
+</string-name>, “<article-title>Electrocatalytic Dechlorination of Dichloromethane in Water Using a Heterogenized Molecular Copper Complex</article-title>,” <source>Inorganic Chemistry</source>
+<volume>60</volume> (<year>2021</year>): <fpage>4915</fpage>–<lpage>4923</lpage>.<pub-id pub-id-type="pmid">33733752</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.inorgchem.0c03833</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cssc70593-cit-0044">
+<string-name name-style="western">
+<given-names>C. P.</given-names>
+<surname>Andrieux</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Combellas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Kanoufi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐M.</given-names>
+<surname>Savéant</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Thiébault</surname>
+</string-name>, “<article-title>Dynamics of Bond Breaking in Ion Radicals. Mechanisms and Reactivity in the Reductive Cleavage of Carbon−Fluorine Bonds of Fluoromethylarenes</article-title>,” <source>Journal of the American Chemical Society</source>
+<volume>119</volume> (<year>1997</year>): <fpage>9527</fpage>–<lpage>9540</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cssc70593-cit-0045">
+<string-name name-style="western">
+<given-names>V. V.</given-names>
+<surname>Pavlishchuk</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Addison</surname>
+</string-name>, “<article-title>Conversion Constants for Redox Potentials Measured Versus Different Reference Electrodes in Acetonitrile Solutions at 25°C</article-title>,” <source>Inorganica Chimica Acta</source>
+<volume>298</volume> (<year>2000</year>): <fpage>97</fpage>–<lpage>102</lpage>.</mixed-citation></ref><ref id="cssc70593-bib-0046"><label>46</label><mixed-citation publication-type="book" id="cssc70593-cit-0046">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Frisch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. W.</given-names>
+<surname>Trucks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. B.</given-names>
+<surname>Schlegel</surname>
+</string-name>, et al., <source>Gaussian 09, Revision E.01</source> (<publisher-name>Gaussian, Inc</publisher-name>., <year>2009</year>).</mixed-citation></ref><ref id="cssc70593-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="cssc70593-cit-0047">
+<string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Marenich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Cramer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Truhlar</surname>
+</string-name>, “<article-title>Universal Solvation Model Based on Solute Electron Density and on a Continuum Model of the Solvent Defined by the Bulk Dielectric Constant and Atomic Surface Tensions</article-title>,” <source>The Journal of Physical Chemistry B</source>
+<volume>113</volume> (<year>2009</year>): <fpage>6378</fpage>–<lpage>6396</lpage>.<pub-id pub-id-type="pmid">19366259</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jp810292n</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="cssc70593-cit-0048">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Weigend</surname>
+</string-name> and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ahlrichs</surname>
+</string-name>, “<article-title>Balanced Basis Sets of Split Valence, Triple Zeta Valence and Quadruple Zeta Valence Quality for H to Rn: Design and Assessment of Accuracy</article-title>,” <source>Physical Chemistry Chemical Physics</source>
+<volume>7</volume> (<year>2005</year>): <fpage>3297</fpage>.<pub-id pub-id-type="pmid">16240044</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/b508541a</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="cssc70593-cit-0049">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Weigend</surname>
+</string-name>, “<article-title>Accurate Coulomb‐Fitting Basis Sets for H to Rn</article-title>,” <source>Physical Chemistry Chemical Physics</source>
+<volume>8</volume> (<year>2006</year>): <fpage>1057</fpage>.<pub-id pub-id-type="pmid">16633586</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/b515623h</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="cssc70593-cit-0050">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Grimme</surname>
+</string-name>, “<article-title>Supramolecular Binding Thermodynamics by Dispersion‐Corrected Density Functional Theory</article-title>,” <source>Chemistry – A European Journal</source>
+<volume>18</volume> (<year>2012</year>): <fpage>9955</fpage>–<lpage>9964</lpage>.<pub-id pub-id-type="pmid">22782805</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/chem.201200497</pub-id></mixed-citation></ref><ref id="cssc70593-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="cssc70593-cit-0051">
+<string-name name-style="western">
+<given-names>Y.‐P.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Gomes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mallikarjun Sharada</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Bell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Head‐Gordon</surname>
+</string-name>, “<article-title>Improved Force‐Field Parameters for QM/MM Simulations of the Energies of Adsorption for Molecules in Zeolites and a Free Rotor Correction to the Rigid Rotor Harmonic Oscillator Model for Adsorption Enthalpies</article-title>,” <source>The Journal of Physical Chemistry C</source>
+<volume>119</volume> (<year>2015</year>): <fpage>1840</fpage>–<lpage>1850</lpage>.</mixed-citation></ref></ref-list></back></article>

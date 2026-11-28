@@ -1,0 +1,1050 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="EN" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Environ Sci Technol</journal-id><journal-id journal-id-type="iso-abbrev">Environ Sci Technol</journal-id><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-id journal-id-type="nlm-id">0213155</journal-id><journal-id journal-id-type="publisher-id">es</journal-id><journal-title-group><journal-title>Environmental Science &amp; Technology</journal-title></journal-title-group><issn pub-type="ppub">0013-936X</issn><issn pub-type="epub">1520-5851</issn><?publisher_abbrev acs?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>ACS AuthorChoice</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11562725</article-id><article-id pub-id-type="pmcid-ver">PMC11562725.1</article-id><article-id pub-id-type="pmcaid">11562725</article-id><article-id pub-id-type="pmcaiid">11562725</article-id><article-id pub-id-type="pmid">39475534</article-id><article-id pub-id-type="doi">10.1021/acs.est.4c06189</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Perspective</subject></subj-group></article-categories><title-group><article-title>The Global Threat
+from the Irreversible Accumulation
+of Trifluoroacetic Acid (TFA)</article-title></title-group><contrib-group><contrib contrib-type="author" corresp="yes" id="ath1"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-0747-8838</contrib-id><name name-style="western"><surname>Arp</surname><given-names initials="HPH">Hans Peter H.</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref><xref rid="notes-1" ref-type="notes">§</xref></contrib><contrib contrib-type="author" id="ath2"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0001-7766-871X</contrib-id><name name-style="western"><surname>Gredelj</surname><given-names initials="A">Andrea</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="notes-1" ref-type="notes">§</xref></contrib><contrib contrib-type="author" id="ath3"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0003-1997-2750</contrib-id><name name-style="western"><surname>Glüge</surname><given-names initials="J">Juliane</given-names></name><xref rid="aff3" ref-type="aff">#</xref></contrib><contrib contrib-type="author" id="ath4"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-0809-7826</contrib-id><name name-style="western"><surname>Scheringer</surname><given-names initials="M">Martin</given-names></name><xref rid="aff3" ref-type="aff">#</xref><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" id="ath5"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-7035-8660</contrib-id><name name-style="western"><surname>Cousins</surname><given-names initials="IT">Ian T.</given-names></name><xref rid="aff5" ref-type="aff">⊥</xref></contrib><aff id="aff1"><label>†</label><institution>Norwegian
+Geotechnical Institute (NGI)</institution>, 0484, Oslo, <country>Norway</country></aff><aff id="aff2"><label>‡</label>Department
+of Chemistry, <institution>Norwegian University of Science
+and Technology (NTNU)</institution>, 7491, Trondheim, <country>Norway</country></aff><aff id="aff3"><label>#</label>Institute
+of Biogeochemistry and Pollutant Dynamics, <institution>ETH Zürich</institution>, 8092 Zürich, <country>Switzerland</country></aff><aff id="aff4"><label>∥</label>RECETOX, <institution>Masaryk
+University</institution>, 625 00 Brno, <country>Czech
+Republic</country></aff><aff id="aff5"><label>⊥</label>Department
+of Environmental Science, <institution>Stockholm University</institution>, SE-10691 Stockholm, <country>Sweden</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>hans.peter.arp@ngi.no</email>.</corresp></author-notes><pub-date pub-type="epub"><day>30</day><month>10</month><year>2024</year></pub-date><pub-date pub-type="collection"><day>12</day><month>11</month><year>2024</year></pub-date><volume>58</volume><issue>45</issue><issue-id pub-id-type="pmc-issue-id">475023</issue-id><fpage>19925</fpage><lpage>19935</lpage><history><date date-type="received"><day>19</day><month>06</month><year>2024</year></date><date date-type="accepted"><day>14</day><month>10</month><year>2024</year></date><date date-type="rev-recd"><day>13</day><month>10</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>14</day><month>11</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>15</day><month>11</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-02-25 16:25:12.343"><day>25</day><month>02</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© 2024 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2024</copyright-year><copyright-holder>The Authors</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="es4c06189.pdf"><?pdf-name es4c06189.pdf?><?pdf-size 2929703?><?pdf-md5 efe0ce20f5ee1e8241ed24ab562e60ee?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:470e/11562725/efe0ce20f5ee/es4c06189.pdf?></self-uri><abstract><p content-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="ab-tgr1" position="float" orientation="portrait" xlink:href="es4c06189_0003.jpg"><?image-name es4c06189_0003.jpg?><?image-size 72519?><?image-md5 3b7a438548a56e1ae22cfc3495aba15e?><?image-image-server-status NEVER_LOAD?><?image-original-height 426?><?image-original-width 784?><?image-scaled-height 426?><?image-scaled-width 784?><?image-cloudpmc-urn urn:cdn:blobs/470e/11562725/3b7a438548a5/es4c06189_0003.jpg?><?thumb-name es4c06189_0003.gif?><?thumb-size 7724?><?thumb-md5 aaa13473ff46fbf4da693a3fd0ba4192?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 147?><?thumb-cloudpmc-urn urn:cdn:blobs/470e/11562725/aaa13473ff46/es4c06189_0003.gif?></graphic></p><p>Trifluoroacetic acid (TFA) is a persistent and mobile
+substance
+that has been increasing in concentration within diverse environmental
+media, including rain, soils, human serum, plants, plant-based foods,
+and drinking water. Currently, TFA concentrations are orders of magnitude
+higher than those of other per- and polyfluoroalkyl substances (PFAS).
+This accumulation is due to many PFAS having TFA as a transformation
+product, including several fluorinated gases (F-gases), pesticides,
+pharmaceuticals, and industrial chemicals, in addition to direct release
+of industrially produced TFA. Due to TFA’s extreme persistence
+and ongoing emissions, concentrations are increasing irreversibly.
+What remains less clear are the thresholds where irreversible effects
+on local or global scales occur. There are indications from mammalian
+toxicity studies that TFA is toxic to reproduction and that it exhibits
+liver toxicity. Ecotoxicity data are scarce, with most data being
+for aquatic systems; fewer data are available for terrestrial plants,
+where TFA bioaccumulates most readily. Collectively, these trends
+imply that TFA meets the criteria of a planetary boundary threat for
+novel entities because of increasing planetary-scale exposure, where
+potential irreversible disruptive impacts on vital earth system processes
+could occur. The rational response to this is to instigate binding
+actions to reduce the emissions of TFA and its many precursors.</p></abstract><abstract abstract-type="short"><p>Rapidly increasing TFA concentrations,
+coupled with TFA’s
+extreme persistence, mobility and the possibility of irreversible
+impacts, should prompt action to reduce emissions of TFA and its precursors.</p></abstract><kwd-group><kwd>trifluoroacetic acid</kwd><kwd>multigenerational exposure</kwd><kwd>PFAS</kwd><kwd>PMT</kwd><kwd>vPvM</kwd><kwd>environmental monitoring</kwd></kwd-group><funding-group><award-group><funding-source><institution-wrap><institution>European Commission</institution><institution-id institution-id-type="doi">10.13039/100010681</institution-id></institution-wrap></funding-source><award-id>101036756</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>RECETOX Research Infrastructure</institution><institution-id institution-id-type="doi">NA</institution-id></institution-wrap></funding-source><award-id>LM2023069</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>HORIZON EUROPE Food, Bioeconomy, Natural Resources, Agriculture and Environment</institution><institution-id institution-id-type="doi">10.13039/100018701</institution-id></institution-wrap></funding-source><award-id>101112723</award-id></award-group></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>es4c06189</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>es4c06189</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value/></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>Trifluoroacetic acid (TFA) belongs to
+the subclass of per- and
+polyfluoroalkyl substances (PFAS) known as ultrashort-chain perfluoroalkyl
+acids (PFAAs). TFA is by far the most abundant PFAS in the environment.<sup><xref ref-type="bibr" rid="ref1">1</xref>−<xref ref-type="bibr" rid="ref6">6</xref></sup> Neuwald et al. demonstrated that TFA accounted for more than 90%
+of the total PFAS mass (of 46 individual PFAS analyzed) in various
+drinking water sources in Germany.<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> Tian
+et al. observed that concentrations of TFA and perfluoropropionic
+acid (PFPrA) in air, dry-deposition particles, and plant leaves surrounding
+two landfills in China were an order of magnitude higher than those
+of the 21 other PFAS analyzed.<sup><xref ref-type="bibr" rid="ref4">4</xref></sup> Chen et
+al. measured 25 PFAS around two fluorochemical manufacturing plants
+in China, covering 8 different media (air, various water, soil, dust,
+plant leaves, sediment), with TFA concentrations being consistently
+1–2 orders of magnitude higher than those of other PFAS.<sup><xref ref-type="bibr" rid="ref5">5</xref></sup></p><p>An initial wave of scientific interest
+in the environmental fate
+and effects of TFA started around the mid-1990s, due to novel fluorinated
+refrigerants (hydrofluorocarbons (HFCs) and hydrochlorofluorocarbons
+(HCFCs)) being introduced to the market after the ozone-depleting
+chlorofluorocarbons (CFCs) were phased out under the 1987 <italic toggle="yes">Montreal Protocol on Substances that Deplete the Ozone Layer</italic>.<sup><xref ref-type="bibr" rid="ref7">7</xref>−<xref ref-type="bibr" rid="ref12">12</xref></sup> Many of the fluorinated refrigerants are referred to as F-gases
+(encompassing gases with an R–CF<sub>3</sub> moiety, R–CF<sub>2</sub>–R moiety, or inorganic fluorides). When F-gases or
+other fluorinated organic substances contain a C–CF<sub>3</sub> moiety that is resistant to biochemical or photochemical degradation,
+TFA will commonly be a terminal degradation product. In recent years,
+interest in TFA has been re-established due to rapidly increasing
+concentrations observed in remote locations, as well as its ubiquity
+in drinking water sources and human blood.<sup><xref ref-type="bibr" rid="ref2">2</xref>,<xref ref-type="bibr" rid="ref13">13</xref>−<xref ref-type="bibr" rid="ref15">15</xref></sup></p><p>Since the 1990s, it has been suggested that
+hazard-related concerns
+of TFA and other short-chain PFAAs are much lower than those of PFAAs
+with longer perfluoroalkyl chains, which are more bioaccumulative
+and generally more toxic.<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref9">9</xref>,<xref ref-type="bibr" rid="ref16">16</xref>−<xref ref-type="bibr" rid="ref23">23</xref></sup> However, these early reports did not consider TFA’s ubiquitous
+accumulation in the environment, in particular its observed accumulation
+in water resources and bioaccumulation in various plants, including
+crops. Although there are fewer toxicological data compared to long-chain
+PFAAs, we maintain that there are more than sufficient data to conclude
+that TFA poses a risk to humans and the environment and meets the
+criteria of a planetary boundary threat for novel entities.<sup><xref ref-type="bibr" rid="ref24">24</xref>−<xref ref-type="bibr" rid="ref27">27</xref></sup> We will present evidence for this based on TFA’s (1) increasing
+planetary exposure, which is (2) irreversible and increasing due to
+emissions from many sources and could thereby cause (3) long-lasting
+disruptive effects on human health and vital earth system processes.
+Our analysis leads to the conclusion that policy, industry initiatives,
+and innovation actions should be enacted globally to reduce TFA emissions
+as soon as possible to protect future generations from potential irreversible
+effects of TFA accumulation.</p></sec><sec id="sec2"><title>Increasing Planetary Exposure</title><p>A review of the scientific
+literature was conducted to obtain an
+overview of average and maximum concentrations in diverse environmental
+media (see the <xref rid="notes-2" ref-type="notes">Supporting Information (SI)</xref> for a full methodology and collected data). In brief, 43 studies
+reporting on TFA concentrations spanning from the late 1990s to the
+2020s were selected, and monitoring data were analyzed. Collectively,
+these data indicate that TFA exposure is widespread and is increasing.</p><p>Recent median concentrations of TFA in precipitation were measured
+at 0.29 μg/L in the USA,<sup><xref ref-type="bibr" rid="ref28">28</xref></sup> 0.21 μg/L
+in Germany,<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> and 0.70 μg/L in Fuxin,
+China.<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> The median drinking water concentrations
+reported in the recent peer-reviewed literature vary from 0.08 μg/L
+in the USA (Indiana)<sup><xref ref-type="bibr" rid="ref18">18</xref></sup> to 1.5 μg/L
+in Germany,<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> and 0.23 μg/L in samples
+from 19 different countries other than Germany.<sup><xref ref-type="bibr" rid="ref30">30</xref></sup> This has relevance to TFA being included within regulatory
+definitions of “total PFAS”. These median concentrations
+are either similar to or higher than the proposed limits of total
+PFAS in drinking water in the EU draft recast Drinking Water Directive,<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> which places a threshold of 0.5 μg/L for
+total PFAS.<sup><xref ref-type="bibr" rid="ref32">32</xref></sup> A recent report measuring
+TFA in European surface water and groundwater recorded an exceedance
+of the 0.5 μg/L threshold in 79% of the samples, with more than
+98% of the detected mass of total PFAS being TFA.<sup><xref ref-type="bibr" rid="ref32">32</xref></sup> A Swiss study reported detecting TFA in 560 out of 564
+drinking water samples in 2023, with 69% of the concentrations above
+0.5 μg/L, among which were 2 samples with TFA concentrations
+above 9 μg/L and 75 between 1 and 9 μg/L.<sup><xref ref-type="bibr" rid="ref33">33</xref></sup></p><p>If there is TFA contamination in soil or water, short
+and ultrashort
+PFAAs undergo rapid uptake and bioaccumulation in crops and other
+plants, particularly in their aerial compartments.<sup><xref ref-type="bibr" rid="ref34">34</xref>−<xref ref-type="bibr" rid="ref37">37</xref></sup> Chen et al.<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> detected concentrations of up to 3800 mg/kg<sub>dw</sub> of TFA in plants in the vicinity of a fluorochemical industrial
+site in China with an average field bioaccumulation factor of 13,000.
+In general, TFA has been enriching in conifer needles,<sup><xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref38">38</xref></sup> maize,<sup><xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref39">39</xref></sup> leaves of various tree species,<sup><xref ref-type="bibr" rid="ref4">4</xref>,<xref ref-type="bibr" rid="ref5">5</xref></sup> and some wetland species.<sup><xref ref-type="bibr" rid="ref40">40</xref></sup> Consequently,
+high concentrations of TFA in plant-based foods<sup><xref ref-type="bibr" rid="ref41">41</xref></sup> and plant-based beverages such as juice,<sup><xref ref-type="bibr" rid="ref42">42</xref></sup> beer, and tea<sup><xref ref-type="bibr" rid="ref30">30</xref></sup> were reported,
+indicating that the ingestion of plant-based foods and beverages could
+be a substantial route for human (and animal) exposure.</p><p>TFA
+was detected in human blood from China<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> with median concentrations of 8.46 μg/L, similar to the levels
+of long-chain PFAAs, although TFA is not considered bioaccumulative
+according to regulatory criteria (which typically refer to bioaccumulation
+in aquatic species entering the food chain and not to bioaccumulation
+in plants).<sup><xref ref-type="bibr" rid="ref44">44</xref></sup> A similar study in the USA
+reported a median of 6 μg/L and a maximum of 77 μg/L,<sup><xref ref-type="bibr" rid="ref18">18</xref></sup> where TFA alone had a 57% contribution to the
+total mass of 39 detected PFAS in human serum. Thus, the concentrations
+of TFA in nonoccupationally exposed US citizens are similar to the
+concentrations of bioaccumulative legacy long-chain PFAAs (e.g., PFOS,
+PFHxS, PFNA, PFDA) measured in the serum of occupationally exposed
+workers.<sup><xref ref-type="bibr" rid="ref45">45</xref></sup> Because of high uptake, TFA
+reaches levels in human serum that are much higher than its low bioaccumulation
+potential in aquatic species would indicate.</p><p>To demonstrate
+the change in concentrations and trends over the
+years, <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> presents
+a comparison of pre-2010 and post-2010 data (by the reported year
+of sampling, not the year of publication). This cutoff year of 2010
+was chosen because there was a slump of interest in TFA in the peer-reviewed
+literature between the years 2008 to 2012. Prior to this time, research
+on TFA attracted attention in relation to the introduction of F-gases
+around the late 1990s to replace CFCs. In more recent years, TFA has
+attracted increased attention due to it more commonly being included
+and detected during PFAS monitoring campaigns. The first of January
+2010 also coincides with the final deadline for stopping the last
+remaining production of CFCs;<sup><xref ref-type="bibr" rid="ref46">46</xref></sup> even though
+the transition to F-gases occurred much before this time.<sup><xref ref-type="bibr" rid="ref15">15</xref></sup></p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Comparison of TFA concentrations detected in different
+media summarized
+as before 2010 (green) and after 2010 (in red). Reported values of
+maximum concentrations found in the literature review are shown as
+vertical bars and mean values of reported monitoring means and medians
+are shown with overlapping dots. Numbers indicating the number of
+summarized individual data points are shown above the corresponding
+bars. In cases of either green or red bars and dots missing, data
+were not available for the given media and/or time frame. For air
+concentrations before 2010 only two studies were available, one of
+which reported only mean measured concentrations (see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_002.xlsx">Table S1</ext-link> for the full data set and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_001.pdf">Figure S3</ext-link> for air data presented as concentrations
+from individual studies).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr1" position="float" orientation="portrait" xlink:href="es4c06189_0002.jpg"><?image-name es4c06189_0002.jpg?><?image-size 83793?><?image-md5 6120ad67bae0c5ff06e34ff142c5c369?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 965?><?image-original-width 1500?><?image-scaled-height 483?><?image-scaled-width 750?><?image-cloudpmc-urn urn:cdn:blobs/470e/11562725/6120ad67bae0/es4c06189_0002.jpg?><?thumb-name es4c06189_0002.gif?><?thumb-size 6887?><?thumb-md5 2274924b7ef94e5428aeb69aa8c828a6?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 124?><?thumb-cloudpmc-urn urn:cdn:blobs/470e/11562725/2274924b7ef9/es4c06189_0002.gif?></graphic></fig><p>When pre- and post-2010 concentration data are
+available in a specific
+medium (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>),
+an increase in TFA by over an order of magnitude in both maximum and
+mean concentrations in several environmental compartments is evident,
+including for precipitation, rivers and streams, groundwater, drinking
+water, soil, and plants. While atmospheric media were the main focus
+of monitoring studies dated pre-2010 (especially precipitation), more
+data from other media became available after this cutoff year—with
+new media relevant to human exposure (e.g., plant-based beverages,
+crops, indoor and outdoor dust, human serum), ecosystem exposure (e.g.,
+animals such as locusts, autochthonous tree species), as well as other
+media that were rarely measured before (e.g., drinking water). Comprehensive
+figures with concentrations across different media are available in
+the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_001.pdf">SI</ext-link> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_001.pdf">Figures S1–S4</ext-link>).</p><p>More detailed time trends are available at specific locations.
+Urban surface waters around Beijing were sampled in 2002<sup><xref ref-type="bibr" rid="ref47">47</xref></sup> and were resampled in 2012,<sup><xref ref-type="bibr" rid="ref48">48</xref></sup> showing up to a 17-fold increase in TFA concentrations
+over 10 years, while tap water detections went from nondetection to
+0.16 μg/L in 2012.<sup><xref ref-type="bibr" rid="ref48">48</xref></sup> Freeling et
+al. reported an increase in wet deposition in Germany from 22 to 30
+t/year during 1995–1996 to 68 to 98 t/year in 2019.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> Pickard et al. used dated Arctic ice cores to
+show a rapid increase in deposited TFA after the entry-into-force
+of the Montreal Protocol, from nondetection or a few ng/L in segments
+before 1989 to 0.13 and 0.15 μg/L in segments dated 2015 and
+2017, respectively.<sup><xref ref-type="bibr" rid="ref15">15</xref></sup> In 2021, Cahill et
+al. reported a 6-fold increase in TFA in a stream transect in California
+since 1998.<sup><xref ref-type="bibr" rid="ref49">49</xref></sup> Freeling et al. analyzed
+archived leaf samples of different tree species for TFA and observed
+increases by factors of up to 12.5 in TFA concentrations in some species
+from 1989 to 2020.<sup><xref ref-type="bibr" rid="ref50">50</xref></sup> A study in indoor
+and outdoor dust found a 4-fold increase in TFA between 2013 and 2017.<sup><xref ref-type="bibr" rid="ref51">51</xref></sup></p></sec><sec id="sec3"><title>An Irreversible Burden from Multiple Sources of Emissions</title><p>Based on its persistence and high mobility due to lack of sorption,<sup><xref ref-type="bibr" rid="ref13">13</xref>,<xref ref-type="bibr" rid="ref52">52</xref></sup> TFA’s ultimate recipient is the Earth’s hydrosphere.
+As TFA is omnipresent in all water bodies, from groundwater, oceanic
+water, ice cores, drinking water to bottled water,<sup><xref ref-type="bibr" rid="ref1">1</xref>,<xref ref-type="bibr" rid="ref2">2</xref>,<xref ref-type="bibr" rid="ref15">15</xref>,<xref ref-type="bibr" rid="ref30">30</xref>,<xref ref-type="bibr" rid="ref48">48</xref>,<xref ref-type="bibr" rid="ref53">53</xref>−<xref ref-type="bibr" rid="ref55">55</xref></sup> dilution in many ways has already occurred, with the only substantial
+remaining dilution medium being the deep ocean. Similarly, enrichment
+in plants will follow constantly increasing TFA concentrations as
+water and soil concentrations increase. With limited processes for
+elimination from plant tissues because of TFA’s persistence
+(no biotransformation) and its lack of volatility (as it is a strong
+acid in water and fully ionized), constant passive uptake from soil
+pore water via the transpiration stream can be expected for the lifetime
+of the plant as long as there is an input of TFA available. This theory
+is supported by findings for other short- and ultrashort-chain PFAAs<sup><xref ref-type="bibr" rid="ref36">36</xref></sup> and is in agreement with the results by Zhang
+et al.,<sup><xref ref-type="bibr" rid="ref56">56</xref></sup> who did not observe a steady-state
+concentration being reached for TFA in their wheat experiments.</p><p>Exposure of TFA within agricultural and other ecosystems has not
+been assessed to the same extent as it has for other, longer-chain
+PFAAs;<sup><xref ref-type="bibr" rid="ref57">57</xref>−<xref ref-type="bibr" rid="ref62">62</xref></sup> however, it is inevitable that with increasing emissions on the
+global scale, the mean TFA concentrations in humans (serum), animals
+and plants will increase. The only potential environmentally relevant
+pathways of TFA degradation are overtone photodissociation in the
+troposphere and biologically catalyzed conversion processes that convert
+TFA to fluoroform (CF<sub>3</sub>H).<sup><xref ref-type="bibr" rid="ref63">63</xref></sup> This
+is likely negligible in terms of TFA mass loss, as TFA is readily
+scavenged from the atmosphere by wet (and to a lower extent, dry)
+deposition, before it spreads rapidly in the terrestrial hydrosphere.<sup><xref ref-type="bibr" rid="ref12">12</xref>,<xref ref-type="bibr" rid="ref48">48</xref>,<xref ref-type="bibr" rid="ref64">64</xref></sup> Nevertheless, considering the
+high TFA concentrations, even a low conversion of TFA to fluoroform
+may have an observable impact on atmospheric fluoroform concentrations.<sup><xref ref-type="bibr" rid="ref63">63</xref></sup> Methods to remove TFA from water are expensive
+and often inefficient due to TFA’s persistence and mobility.<sup><xref ref-type="bibr" rid="ref53">53</xref>,<xref ref-type="bibr" rid="ref65">65</xref>−<xref ref-type="bibr" rid="ref67">67</xref></sup> In some cases, water purification methods as common
+as ozonation and chlorination are also a source of TFA, depending
+on the presence of TFA-precursors.<sup><xref ref-type="bibr" rid="ref53">53</xref></sup> The
+most effective solution would be reverse osmosis (RO) to upconcentrate
+TFA, followed by some intensive destruction techniques. However, RO
+treatment of water, particularly wastewater, compared to other forms
+of water treatment is expensive,<sup><xref ref-type="bibr" rid="ref68">68</xref>,<xref ref-type="bibr" rid="ref69">69</xref></sup> requires a
+substantial amount of energy<sup><xref ref-type="bibr" rid="ref70">70</xref></sup> and typically
+results in 50% water loss.<sup><xref ref-type="bibr" rid="ref71">71</xref></sup> The necessity
+of RO for water treatment is also in contradiction to Article 7(3)
+of the EU’s Water Framework Directive, which states “Member
+States shall ensure the necessary protection for the bodies of water
+identified with the aim of avoiding deterioration in their quality
+in order to reduce the level of purification treatment required in
+the production of drinking water”.<sup><xref ref-type="bibr" rid="ref72">72</xref></sup> Destructive techniques for concentrated TFA, such as incinerating
+RO concentrates or even biomass containing TFA, may lead to harmful
+byproducts, including fluoroform (a potent greenhouse gas with a GWP
+of 14,800 times that of CO<sub>2</sub> over 100 years).<sup><xref ref-type="bibr" rid="ref63">63</xref>,<xref ref-type="bibr" rid="ref73">73</xref></sup></p><p>We mentioned above that one source of increasing TFA concentrations
+is the increased use of F-gases used as refrigerant chemicals; it
+is worth looking into this in more detail. Refrigerant chemicals have
+a history of being problematic. CFCs were originally introduced as
+“safer”, alternative refrigerants to ammonia, sulfur
+dioxide and methyl chloride, until it was discovered that CFCs were
+volatile enough to reach the stratosphere and release Cl radicals
+that lead to the decomposition of stratospheric ozone, particularly
+over Antarctica.<sup><xref ref-type="bibr" rid="ref74">74</xref>−<xref ref-type="bibr" rid="ref76">76</xref></sup> In this manner, CFCs were a planetary boundary threat
+associated with severe impacts.<sup><xref ref-type="bibr" rid="ref77">77</xref></sup> To protect
+the ozone layer from poorly reversible depletion, the Montreal Protocol<sup><xref ref-type="bibr" rid="ref78">78</xref></sup> required CFCs used in refrigeration and air
+conditioning systems to be substituted with HCFCs and HFCs<sup><xref ref-type="bibr" rid="ref79">79</xref></sup> or natural refrigerants. HCFCs have lower ozone
+depletion potential than CFCs, and HFCs have no ozone depletion potential;
+however, HFCs have a high global warming potential (GWP).<sup><xref ref-type="bibr" rid="ref79">79</xref></sup> Further amendments to the Montreal Protocol
+and the European F-gas Regulation aimed to replace the high-GWP F-gases
+with low-GWP alternatives.<sup><xref ref-type="bibr" rid="ref80">80</xref></sup> Nevertheless,
+the substances proposed as replacements–hydrofluoroolefins
+(HFOs) and even currently applied HFCs–add to the problem because
+many HFOs and HFCs can be either partially (e.g., HFC-134a, HFC-143a,
+HFC-1234ze, HCFO-1233zd) or completely (e.g., HFC-227ea, HFO-1225ye(E),
+HFO-1225ye(Z), u-HCFC-1224yd(Z), and HFO-1234yf) transformed to TFA.<sup><xref ref-type="bibr" rid="ref81">81</xref>,<xref ref-type="bibr" rid="ref82">82</xref></sup> The use of HFO-1234yf was estimated to be responsible for 6900 t/year
+emissions of TFA in 2020 in the EU alone, with a potential increase
+in emissions up to 47,650 t/year by 2050.<sup><xref ref-type="bibr" rid="ref81">81</xref></sup> This shift in F-gases could cause emissions of TFA to increase by
+orders of magnitude in the coming years,<sup><xref ref-type="bibr" rid="ref81">81</xref></sup> along with a corresponding contribution to climate impacts due to
+the formation of more fluoroform from TFA in the troposphere.<sup><xref ref-type="bibr" rid="ref63">63</xref></sup></p><p>Another major source of TFA is direct
+emissions from industrial
+production and processes. For example, TFA is registered under EU’s
+Regulation 1907/2006 on the Registration, Evaluation, Authorisation
+and Restriction of Chemicals (REACH) as manufactured and/or imported
+into the EU in volumes ranging from 100 to 1000 tons per year.<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> Additionally, TFA is used as an intermediate,
+but this usage does not require the registration of production volumes.
+Xie et al. measured TFA in the surrounding environment (surface water,
+groundwater, air, dust, soil) of three fluorochemical plants near
+Jinan, China, that manufacture inorganic fluorine products, TFA and
+fluoride-containing intermediates.<sup><xref ref-type="bibr" rid="ref83">83</xref></sup> Whereas
+Xie et al. reported surface water concentrations up to a maximum of
+2.6 μg/L,<sup><xref ref-type="bibr" rid="ref83">83</xref></sup> concentrations up to
+7500 μg/L were recently reported in surface water of the river
+Arias in the vicinity of a production plant producing TFA and related
+PFAS in Southern France.<sup><xref ref-type="bibr" rid="ref84">84</xref>,<xref ref-type="bibr" rid="ref85">85</xref></sup></p><p>In addition to
+F-gases and direct TFA production,<sup><xref ref-type="bibr" rid="ref83">83</xref>−<xref ref-type="bibr" rid="ref85">85</xref></sup> there are several other
+precursors contributing to the accumulation
+of TFA in the environment, including a variety of groups of chemicals
+containing the C–CF<sub>3</sub> moiety, such as agrochemicals,<sup><xref ref-type="bibr" rid="ref53">53</xref>,<xref ref-type="bibr" rid="ref86">86</xref>−<xref ref-type="bibr" rid="ref88">88</xref></sup> pharmaceuticals,<sup><xref ref-type="bibr" rid="ref53">53</xref></sup> (fluoro)polymers,<sup><xref ref-type="bibr" rid="ref89">89</xref>−<xref ref-type="bibr" rid="ref91">91</xref></sup> and other PFAS.<sup><xref ref-type="bibr" rid="ref13">13</xref>,<xref ref-type="bibr" rid="ref53">53</xref>,<xref ref-type="bibr" rid="ref92">92</xref></sup> TFA and its precursors can be emitted from point sources such as
+the (fluoro)chemical industry,<sup><xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref53">53</xref></sup> wastewater treatment
+plants, landfills,<sup><xref ref-type="bibr" rid="ref4">4</xref>,<xref ref-type="bibr" rid="ref93">93</xref>,<xref ref-type="bibr" rid="ref94">94</xref></sup> and sites with a history of the use of aqueous film-forming foams
+(AFFFs).<sup><xref ref-type="bibr" rid="ref93">93</xref>,<xref ref-type="bibr" rid="ref95">95</xref></sup> The German Environment Agency (Umweltbundesamt,
+UBA) published estimates for TFA emissions from sources in Germany.<sup><xref ref-type="bibr" rid="ref96">96</xref></sup> The available data indicate that refrigerants
+and blowing agents were the largest quantifiable source of TFA with
+emissions at ∼2000 t/year in Germany, followed by pesticides
+at ∼457 t/year (mainly flufenacet, diflufenican, and fluazinam),
+and human pharmaceuticals at ∼29 t/year. Emissions from other
+sources, such as direct production of TFA, biocides, veterinary pharmaceuticals,
+and fluorochemicals in products could not be quantified in that study.<sup><xref ref-type="bibr" rid="ref96">96</xref></sup> There have been speculations about natural sources
+of TFA, but these have been discredited by Joudan et al.,<sup><xref ref-type="bibr" rid="ref97">97</xref></sup> who demonstrated that only increasing anthropogenic
+sources of TFA can explain its exponential increase in recent decades.
+A source of TFA that has been recognized since the 1990s and is garnering
+increasing attention is the transformation products from the thermal
+destruction of fluoropolymers,<sup><xref ref-type="bibr" rid="ref98">98</xref></sup> as well
+as treatment of PFAS by destruction methods.<sup><xref ref-type="bibr" rid="ref53">53</xref>,<xref ref-type="bibr" rid="ref99">99</xref>,<xref ref-type="bibr" rid="ref100">100</xref></sup> TFA formation yields of diverse PFAS destruction
+methods are often unknown and this should therefore be investigated
+when developing new destruction methods for PFAS.<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> TFA has been dubbed a “Substance from Multiple Sources”
+by Nödler and Scheurer,<sup><xref ref-type="bibr" rid="ref101">101</xref></sup> highlighting
+the difficulty in ascertaining the main sources of TFA in monitoring
+studies of water resources.<sup><xref ref-type="bibr" rid="ref14">14</xref>,<xref ref-type="bibr" rid="ref19">19</xref></sup></p></sec><sec id="sec4"><title>Disruptive Effects on Human Health and Earth System Processes</title><p>There may be disruptive effects of TFA on human health or on Earth
+system processes that are currently unknown, similar to how the effects
+of longer-chain PFAAs on human health and CFCs on the ozone layer
+were initially unknown by the broader scientific and regulatory community.
+Overcoming this ignorance is the hardest part of understanding that
+a certain novel entity that is irreversibly increasing in concentrations
+globally may pose a planetary boundary threat.<sup><xref ref-type="bibr" rid="ref25">25</xref></sup> Such effects cannot be fully described or anticipated by
+established paradigms of hazard and risk assessment. However, as those
+paradigms are commonly used in defining regulatory human and ecosystem
+health thresholds for chemicals, this is where we start our analysis
+of TFA potentially causing a disruptive impact on a planetary scale.</p><sec id="sec4.1"><title>Known Health and Environmental Thresholds</title><p>A recent
+review by Dekant and Dekant<sup><xref ref-type="bibr" rid="ref17">17</xref></sup> summarized
+the mammalian toxicity of TFA, referring specifically to human toxicity.
+Most toxicity tests on which human health risk assessments were based
+are rat studies, which found mild liver hypertrophy (increased size
+of the liver) as the lead effect at daily doses of &gt; 1000 mg/kg<sub>bw</sub> in a 90-day feeding study. More human-relevant tests directed
+toward a mechanistic understanding and not only toward filling regulatory
+apical end points should be conducted in the future. Currently, there
+is an intention under EU Regulation 1272/2008 on the Classification,
+Labeling and Packaging of Substances and Mixtures (CLP) to classify
+TFA and its salts under Category 1B: Presumed human reproductive toxicant,
+based on new evidence of embryo-fetal developmental toxicity in rabbits,
+submitted to the European Chemicals Agency (ECHA) by Germany.<sup><xref ref-type="bibr" rid="ref52">52</xref>,<xref ref-type="bibr" rid="ref102">102</xref>,<xref ref-type="bibr" rid="ref103">103</xref></sup> If TFA were to be classified
+as toxic for reproduction, this could have an impact on future threshold
+values in food and drinking water. In 2020, Germany established a
+human-health guideline value for TFA in drinking water at 60 μg/L,
+which is based on a chronic rat toxicity (feeding) study, but emphasized
+that the concentration in drinking water should be kept as low as
+reasonably possible and a value of 10 μg/L should be targeted.<sup><xref ref-type="bibr" rid="ref104">104</xref></sup> In 2023, The Netherlands derived an indicative
+drinking water value for TFA at 2.2 μg/L, based on the potency
+factor relative to perfluorooctanoic acid (PFOA) and its threshold
+for drinking water.<sup><xref ref-type="bibr" rid="ref105">105</xref></sup> Considering that
+the mean and maximum TFA concentrations in German drinking water sources
+were recently measured at 0.9 and 12.4 μg/L,<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> respectively, it is plausible that drinking water concentrations
+in many areas have or will exceed the 2.2 μg/L threshold in
+the near future.</p><p>Under the EU’s CLP Regulation, TFA is
+classified as harmful to aquatic life with long-lasting effects (H412).<sup><xref ref-type="bibr" rid="ref106">106</xref></sup> Under REACH, the toxicological threshold for
+the general population (Derived No Effect Level, DNEL) is derived
+only for the oral route and set to 0.042 mg/kg<sub>bw</sub>/day, while
+for other routes of exposure, no hazard has been assumed and concluded.
+The threshold for the oral route was derived based on the observed
+effects from a 90-day rat-feeding study.<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> Human toxicokinetic evaluation of TFA showed rapid oral absorption,
+submission to enterohepatic circulation, and body distribution via
+blood, which included passing through the placenta barrier. The main
+excretion routes are considered to be via urine and bile.<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> Although TFA is not bioaccumulative according
+to regulatory criteria referring to aquatic organisms,<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> internal concentrations may increase due to
+continuous accumulation in exposure media, such as drinking water
+and plant-based food and beverages.</p><p>Contrary to the most recent
+human toxicological review,<sup><xref ref-type="bibr" rid="ref17">17</xref></sup> a similar
+recent review is not available for
+(eco)toxicity data. We conducted a search of the USEPA ECOTOX database<sup><xref ref-type="bibr" rid="ref107">107</xref></sup> and ECHA registration dossiers<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> and found that most efforts toward the determination of
+(eco)toxicity of TFA are from the 1990s. Algae are considered the
+most sensitive trophic level, with <italic toggle="yes">S. capricornutum</italic> the most sensitive species and 120 μg/L the lowest determined
+No-Observed Effect Concentration (NOEC), which was determined for
+the TFA sodium salt (Solvay data, ECOTOX database extracted for TFA/NaTFA
+and reported in Berends et al.<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref107">107</xref></sup>). Selected ecotoxicity
+end points (acute and chronic) for other organisms are reported in
+Table S2 of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_002.xlsx">Supporting Information</ext-link>,
+with listed ecotoxicological thresholds and their abbreviations. Overall,
+most of the testing was performed for acute toxicity with only a few
+studies investigating the chronic toxicity of TFA.</p><p>Predicted
+no-effect concentrations (PNECs) are concentration thresholds
+commonly derived in environmental risk assessment that should be protective
+of the whole ecosystem. They are based on ecotoxicity data and extrapolation
+factors based on data abundance, test duration (acute/chronic), and
+data quality/uncertainty.<sup><xref ref-type="bibr" rid="ref108">108</xref></sup> For TFA, the
+lowest PNEC of 0.12 μg/L was derived by Xie et al.<sup><xref ref-type="bibr" rid="ref83">83</xref></sup> and was based on algae that were previously
+shown as the most sensitive trophic level. The PNEC of 0.12 μg/L
+was derived from a NOEC of 120 μg/L by using an uncertainty
+factor of 1000, chosen because of the scarcity of (eco)toxicity data
+in the peer-reviewed literature and because extrapolation to the marine
+environment requires extra precaution (typically by a factor of 10
+compared to freshwater). The ECHA REACH dossier reports a freshwater
+PNEC of 560 μg/L and a marine water PNEC of 56 μg/L, both
+based on the algal study reporting the 72 h ErC10 (EC10 based on growth
+rate) of 5600 μg/L.<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> Almost all
+surface water median and/or mean concentrations from peer-reviewed
+studies reported as post-2010 already exceed the precautionary PNEC
+of 0.12 μg/L as derived by Xie et al.<sup><xref ref-type="bibr" rid="ref83">83</xref></sup> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_002.xlsx">Table S1</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_001.pdf">Figure S2</ext-link>), while the NOEC of 120 μg/L and ECHA’s PNEC
+of 560 μg/L are exceeded by some recently detected maximum freshwater/surface
+water values.<sup><xref ref-type="bibr" rid="ref84">84</xref>,<xref ref-type="bibr" rid="ref85">85</xref></sup></p><p>Among terrestrial organisms
+(ecotoxicity studies), only crop plants
+were tested for TFA toxicity in the REACH dossier. The EC50 was 4.7
+mg/kg soil dry weight, and a long-term NOEC was 0.83 mg/kg soil dry
+weight. It was mostly the plant shoot growth that was affected.<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> Further testing of TFA plant toxicity is needed,
+due to the scarcity of plant toxicity studies with sufficiently high
+internal plant concentrations, and for including other vascular plants
+than crops.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> However, the long-term NOEC
+determined in crops<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> is already similar
+to soil TFA background concentrations and is several orders of magnitude
+lower than TFA soil concentrations in contamination hotspots (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_001.pdf">Figure S4</ext-link>).<sup><xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref39">39</xref></sup></p><p>Given the persistence of
+TFA, exposure to TFA should be considered
+chronic and lifelong for all species. However, chronic studies are
+still relatively scarce, with chronic data from standardized tests
+being limited in time of exposure to, for example, 35 days in fish,
+21 days in <italic toggle="yes">Daphnia</italic>, 90 days in rats, or 36 days in
+crop plants<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> (Table S2, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_002.xlsx">SI</ext-link>), which are insufficient in their extrapolation to potential
+impacts from lifetime exposure to TFA. Hence, none of the current
+studies considered actual long-term exposure to TFA, which would be
+more relevant given its ubiquitous and increasing presence over long
+time scales.</p><p>In contrast to the analysis above, other authors<sup><xref ref-type="bibr" rid="ref109">109</xref>,<xref ref-type="bibr" rid="ref110">110</xref></sup> recently concluded the risk of TFA to humans and the environment
+is <italic toggle="yes">de minimis</italic> (i.e., negligible) based on examples
+like a projected concentration of TFA in the ocean of 0.2 μg/L
+by 2100 compared to the NOEC in the algae <italic toggle="yes">R. subcapitata</italic> of 2500 μg/L,<sup><xref ref-type="bibr" rid="ref109">109</xref>,<xref ref-type="bibr" rid="ref110">110</xref></sup> as well as the median human
+serum levels of 8.46 μg/L in the serum of staff of Nankai University
+being 4 orders of magnitude below effect doses in rats. However, we
+disagree that these are sufficient data to conclude negligible risk,
+considering that the conclusion ignores terrestrial environments,
+assumes that the lowest measured environmental effect levels are known
+despite the lack of long-term chronic exposure data for other species,
+and does not consider diverse human exposure pathways in the context
+of increasing TFA concentration in diet and potential unknown adverse
+effects, such as on embryo development. Given the persistence and
+accumulation of TFA, there could be other, unknown environmental and
+health impacts for which the current science is ignorant.</p></sec><sec id="sec4.2"><title>Unknown Environmental and Health Impacts</title><p>As TFA is
+accumulating in diverse ecosystems, researchers should focus on nontraditional
+exposure and impact pathways that affect biogeochemical processes.
+Despite the extremely high plant uptake of TFA, controlled uptake
+experiments have rarely been performed and reported for TFA. Zhang
+et al.<sup><xref ref-type="bibr" rid="ref56">56</xref></sup> performed a set of hydroponic
+experiments with TFA and other ultrashort and short PFCAs. Here, the
+root uptake was exceptionally high for TFA when compared to other
+PFCAs, e.g., the root concentration factor of TFA was &gt;1600 L/kg,<sup><xref ref-type="bibr" rid="ref56">56</xref></sup> 2 orders of magnitude higher than usually determined
+for PFCAs with 3–5 perfluorinated carbons in similar experiments.<sup><xref ref-type="bibr" rid="ref111">111</xref>−<xref ref-type="bibr" rid="ref113">113</xref></sup> Chen et al.<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> found a similar pattern
+for chain length dependence across PFCAs and the field-based soil-water
+distribution coefficients (<italic toggle="yes">K</italic><sub>d</sub>). They determined <italic toggle="yes">K</italic><sub>d</sub> values that were higher than expected for
+TFA (and PFPrA), demonstrating the opposite to the commonly observed
+trend of <italic toggle="yes">K</italic><sub>d</sub> decreasing as the perfluoroalkyl
+chain length decreases from 11 to 3 perfluorinated carbons for PFCAs
+and PFSAs.<sup><xref ref-type="bibr" rid="ref114">114</xref>−<xref ref-type="bibr" rid="ref117">117</xref></sup> This indicates that the interface partitioning of TFA and interactions
+with soils and plants need to be further researched and accounted
+for in assessing its environmental fate and behavior properties, particularly
+its (bio)accumulation potential. Such research needs to be extended
+to agricultural systems, such as the transfer from crops containing
+elevated levels of TFA to livestock (meat and milk) and human diets,
+as well as a transfer of TFA from plants through diverse food webs,
+similar to previous research on other PFAS.<sup><xref ref-type="bibr" rid="ref58">58</xref>−<xref ref-type="bibr" rid="ref61">61</xref></sup></p><p>Direct effects of TFA on
+soil quality were only recently investigated.<sup><xref ref-type="bibr" rid="ref118">118</xref></sup> Effects on the soil pH, microbial respiration, bacterial
+abundance and litter decomposition were reported, the latter being
+affected at concentrations similar to current TFA concentrations in
+soil for contamination hotspots as described in Chen et al.<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> (0.0013–2.4 mg/kg<sub>dw</sub>). Effects
+other than litter decomposition were statistically significant only
+at high TFA concentrations (≥10 mg/kg) which could be a result
+of acidity-related effects, as the pH significantly decreased at concentrations
+of 10 mg/kg and higher (TFA in the acid form was directly used in
+the testing).<sup><xref ref-type="bibr" rid="ref118">118</xref></sup> Bott and Standley observed
+the incorporation of TFA into cells by microbial communities in freshwater
+surface sediments<sup><xref ref-type="bibr" rid="ref119">119</xref></sup> after also demonstrating
+TFA incorporation in biomolecules such as proteins in aquatic organisms
+spanning a range of trophic levels.<sup><xref ref-type="bibr" rid="ref11">11</xref></sup> Concentrations
+that were used in these ∼1.5 to 2.5-year experiments overlap
+with those currently observed in waters worldwide, ranging from 2.2
+to 43 μg/L (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_002.xlsx">Table S1</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_001.pdf">Figure S2</ext-link>, <xref rid="notes-2" ref-type="notes">SI</xref>), and
+resulted in significant cell incorporation of TFA.<sup><xref ref-type="bibr" rid="ref119">119</xref></sup> It was also indicated that at elevated concentrations,
+the presence of TFA in the atmosphere may influence aerosols and cloud
+formation, boosting the formation of atmospheric clusters involved
+in new aerosol particle formation.<sup><xref ref-type="bibr" rid="ref120">120</xref>,<xref ref-type="bibr" rid="ref121">121</xref></sup> As concentrations
+of TFA will likely increase by at least an order of magnitude in the
+coming decade, further investigations of TFA on biogeochemical processes
+are warranted.</p></sec></sec><sec id="sec5"><title>Environmental Implications</title><p>Based on the evidence presented
+above, the increasing accumulation
+of TFA can be considered to meet the three conditions of a planetary
+boundary threat<sup><xref ref-type="bibr" rid="ref122">122</xref>,<xref ref-type="bibr" rid="ref123">123</xref></sup> for novel entities as defined
+by Persson et al.:<sup><xref ref-type="bibr" rid="ref25">25</xref></sup> “<italic toggle="yes">Condition
+1 (C1) – the pollution has a disruptive effect on a vital earth
+system process of which we are ignorant; Condition 2 (C2) –
+the disruptive effect is not discovered until the associated impacts
+are, or inevitably will be, manifested at a global scale; and Condition
+3 (C3) the impacts are poorly reversible because the level of pollution
+in the global environment cannot be readily reduced</italic>...”
+Condition 1 (C1) is fulfilled based on the many thresholds that could
+be exceeded of which we are ignorant; including surface water concentrations<sup><xref ref-type="bibr" rid="ref84">84</xref>,<xref ref-type="bibr" rid="ref85">85</xref></sup> that exceed<sup><xref ref-type="bibr" rid="ref83">83</xref></sup> ECHA’s PNEC of 560
+μg/L; soil concentrations that exceed the lowest established
+NOEC (0.83 mg/kg soil);<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> and, indications
+of human toxicity that have led to precautionary thresholds in drinking
+water.<sup><xref ref-type="bibr" rid="ref104">104</xref></sup> The existence of such health
+advisory and regulatory values has been used as the basis for establishing
+C1 in relation to four PFAAs in a previous study.<sup><xref ref-type="bibr" rid="ref27">27</xref></sup> The possibility of other long-term disruptive effects,
+which may be already occurring but of which we are ignorant, further
+supports the C1 being fulfilled, particularly considering the absence
+of studies of TFA exposure in agricultural systems and diverse food
+webs. Condition 2 (C2) is fulfilled as TFA is already present globally
+in all environmental media, such as its ongoing bioaccumulation in
+vascular plants, the accumulation in arctic regions, its ubiquity
+in groundwater, and the global occurrence of industrial sites that
+are TFA hotspots where impacts are most likely; therefore, when impacts
+are discovered, they would be global. Since effects are realized globally
+and will be irreversible for the foreseeable future, condition 3 (C3)
+is fulfilled due to TFA’s extreme persistence and mobility
+coupled with emissions from multiple sources.</p><p>Although, currently,
+TFA does not have as well-established health
+advisories or regulatory limits as other PFAA,<sup><xref ref-type="bibr" rid="ref27">27</xref></sup> it is likely that new advisories/limits will be introduced
+in the coming years when more research on the impacts of TFA emerges.
+With the projected exponential increase in TFA concentrations in the
+environment,<sup><xref ref-type="bibr" rid="ref81">81</xref></sup> food and in humans, the
+question is not if TFA can exceed a planetary boundary, but which
+irreversible health or Earth system impacts would be first observed
+at a planetary scale, and where thresholds of TFA emissions should
+be set to limit the severity of such impacts.</p><p>The potential
+long-term, irreversible impacts from the rapidly
+increasing emissions of TFA from anthropogenic sources should be used
+as a rationale to start immediately discussing policy, industry, and
+innovation actions toward the phase-out of high-volume substances
+that lead to increasing TFA accumulation. Obvious places to start
+would be to limit the direct production of TFA, and more importantly,
+of TFA-precursors, such as HFOs (like HFO-1234yf) and pesticides such
+as flufenacet.<sup><xref ref-type="bibr" rid="ref13">13</xref>,<xref ref-type="bibr" rid="ref53">53</xref>,<xref ref-type="bibr" rid="ref96">96</xref></sup> Other pharmaceuticals, veterinary products and industrial chemicals
+that release TFA via transformation processes<sup><xref ref-type="bibr" rid="ref7">7</xref></sup> should also be considered for phase-out or substitutions, following
+the principles of safe-and-sustainable by design<sup><xref ref-type="bibr" rid="ref124">124</xref></sup> and essential use<sup><xref ref-type="bibr" rid="ref125">125</xref></sup> to avoid
+regrettable substitution<sup><xref ref-type="bibr" rid="ref126">126</xref></sup> to more hazardous
+substances. As discussions and policy mechanisms to phase out the
+sources of TFA could take some time, the rational response to the
+global threat posed by accumulating TFA is to act swiftly before 
+irreversible impacts are manifested at a global scale to humans and
+the environment. Transitioning away from TFA and its precursors is
+the most effective way of safeguarding future generations from this
+planetary boundary threat.</p></sec></body><back><notes id="notes-2" notes-type="si"><title>Supporting Information Available</title><p>The Supporting Information
+is available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/10.1021/acs.est.4c06189?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acs.est.4c06189</ext-link>.<list id="silist" list-type="simple"><list-item><p>The monitoring data collection and methodology (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_001.pdf">PDF</ext-link>)</p></list-item><list-item><p>A full set
+of collected monitoring data with individual
+graphics and an overview of selected ecotoxicity values referred to
+in this study(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c06189/suppl_file/es4c06189_si_002.xlsx">XLSX</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="es4c06189_si_001.pdf" position="float" orientation="portrait"><?suppdata-name es4c06189_si_001.pdf?><?suppdata-size 442064?><?suppdata-md5 133583c445432bb96d7b45697d2d990a?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:470e/11562725/133583c44543/es4c06189_si_001.pdf?><caption><p>es4c06189_si_001.pdf</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="sifile2" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="es4c06189_si_002.xlsx" position="float" orientation="portrait"><?suppdata-name es4c06189_si_002.xlsx?><?suppdata-size 51300?><?suppdata-md5 3eb1b4efd97c4a012f8712017555d4cf?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.spreadsheetml.sheet?><?suppdata-cloudpmc-urn urn:app:470e/11562725/3eb1b4efd97c/es4c06189_si_002.xlsx?><caption><p>es4c06189_si_002.xlsx</p></caption></media></supplementary-material></sec><notes notes-type="" id="notes-1"><title>Author Contributions</title><p><sup>§</sup> H.P.H.A and A.G. contributed equally to this paper.</p></notes><notes notes-type="COI-statement" id="NOTES-d14e871-autogenerated"><p>The authors declare no
+competing financial interest.</p></notes><bio id="BIO-d14e841-autogenerated" rid="ath1"><p><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="es4c06189_0001.jpg"><?image-name es4c06189_0001.jpg?><?image-size 192748?><?image-md5 949c48cc2c11237023fdaa49a6ec39ab?><?image-image-server-status NEVER_LOAD?><?image-original-height 650?><?image-original-width 525?><?image-scaled-height 650?><?image-scaled-width 525?><?image-cloudpmc-urn urn:cdn:blobs/470e/11562725/949c48cc2c11/es4c06189_0001.jpg?><?thumb-name es4c06189_0001.gif?><?thumb-size 23876?><?thumb-md5 8ebd5e046ed674e641de5e96e9c82156?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 124?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/470e/11562725/8ebd5e046ed6/es4c06189_0001.gif?></graphic></p><p>Hans Peter H. Arp, NGI, is an environmental chemist interested
+in how fundamental aspects of physical chemistry can be utilized as
+applied tools for understanding and preventing pollution exposure.
+His projects focus on designing solutions through policy mechanisms,
+chemical properties, interdisciplinary collaboration, and sustainable
+technologies to enable the circular economy and help create a zero-pollution
+society. He holds a PhD from ETH Zürich (2008) and a professorship
+at the Norwegian University of Science and Technology (since 2018).
+He is an Associate Editor for the journal <italic toggle="yes">Environmental Science:
+Processes and Impacts</italic> (since 2024).</p></bio><ack><title>Acknowledgments</title><p>Funding is acknowledged under the European
+Union’s
+Horizon 2020 research and innovation program project ZeroPM, under
+grant agreement No 101036756, and the Horizon Europe project ARAGORN
+under grant agreement 101112723. M. Scheringer acknowledges financial
+support by the RECETOX Research Infrastructure (LM2023069) financed
+by the Ministry of Education, Youth and Sports of the Czech Republic.
+Gabriel
+Salierno, Gretta Goldenman, Rainer Lohmann, and Cora Young are thanked
+for providing comments on a preprint version.</p></ack><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Janda</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Nödler</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Brauch</surname><given-names>H. J.</given-names></name>; <name name-style="western"><surname>Zwiener</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Lange</surname><given-names>F. T.</given-names></name>
+<article-title>Robust
+Trace Analysis of Polar (C2-C8) Perfluorinated Carboxylic Acids by
+Liquid Chromatography-Tandem Mass Spectrometry: Method Development
+and Application to Surface Water, Groundwater and Drinking Water</article-title>. <source>Environmental Science and Pollution Research</source>
+<year>2019</year>, <volume>26</volume> (<issue>8</issue>), <fpage>7326</fpage>–<lpage>7336</lpage>. <pub-id pub-id-type="doi">10.1007/s11356-018-1731-x</pub-id>.<pub-id pub-id-type="pmid">29557039</pub-id>
+</mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Neuwald</surname><given-names>I. J.</given-names></name>; <name name-style="western"><surname>Hübner</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Wiegand</surname><given-names>H. L.</given-names></name>; <name name-style="western"><surname>Valkov</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Borchers</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Nödler</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Scheurer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Hale</surname><given-names>S. E.</given-names></name>; <name name-style="western"><surname>Arp</surname><given-names>H. P. H.</given-names></name>; <name name-style="western"><surname>Zahn</surname><given-names>D.</given-names></name>
+<article-title>Ultra-Short-Chain PFASs in the Sources of German Drinking
+Water: Prevalent, Overlooked, Difficult to Remove, and Unregulated</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2022</year>, <volume>56</volume>, <fpage>6380</fpage><pub-id pub-id-type="doi">10.1021/acs.est.1c07949</pub-id>.<pub-id pub-id-type="pmid">35507024</pub-id>
+</mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="journal" id="cit3"><name name-style="western"><surname>Liang</surname><given-names>S. H.</given-names></name>; <name name-style="western"><surname>Steimling</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Chang</surname><given-names>M.</given-names></name>
+<article-title>Analysis of Ultrashort-Chain and
+Short-Chain (C1 to C4) per- and Polyfluorinated Substances in Potable
+and Non-Potable Waters</article-title>. <source>Journal of Chromatography
+Open</source>
+<year>2023</year>, <volume>4</volume>, <fpage>100098</fpage><pub-id pub-id-type="doi">10.1016/j.jcoa.2023.100098</pub-id>.</mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Tian</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Chang</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Yuan</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>H.</given-names></name>
+<article-title>Occurrence and Phase Distribution of Neutral and Ionizable
+Per- and Polyfluoroalkyl Substances (PFASs) in the Atmosphere and
+Plant Leaves around Landfills: A Case Study in Tianjin, China</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2018</year>, <volume>52</volume> (<issue>3</issue>), <fpage>1301</fpage>–<lpage>1310</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.7b05385</pub-id>.<pub-id pub-id-type="pmid">29309135</pub-id>
+</mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Ren</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Alder</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Kannan</surname><given-names>K.</given-names></name>
+<article-title>Multimedia
+Distribution and Transfer of Per- and Polyfluoroalkyl Substances (PFASs)
+Surrounding Two Fluorochemical Manufacturing Facilities in Fuxin,
+China</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2018</year>, <volume>52</volume> (<issue>15</issue>), <fpage>8263</fpage>–<lpage>8271</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.8b00544</pub-id>.<pub-id pub-id-type="pmid">29947229</pub-id>
+</mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Fang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Tian</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>H.</given-names></name>
+<article-title>Distribution and Dry Deposition of
+Alternative and Legacy Perfluoroalkyl and Polyfluoroalkyl Substances
+in the Air above the Bohai and Yellow Seas, China</article-title>. <source>Atmos. Environ.</source>
+<year>2018</year>, <volume>192</volume>, <fpage>128</fpage>–<lpage>135</lpage>. <pub-id pub-id-type="doi">10.1016/j.atmosenv.2018.08.052</pub-id>.</mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Jordan</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Frank</surname><given-names>H.</given-names></name>
+<article-title>Trifluoroacetate in
+the Environment. Evidence for Sources Other than
+HFC/HCFCs</article-title>. <source>Environ. Sci. Technol.</source>
+<year>1999</year>, <volume>33</volume> (<issue>4</issue>), <fpage>522</fpage>–<lpage>527</lpage>. <pub-id pub-id-type="doi">10.1021/es980674y</pub-id>.</mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Berends</surname><given-names>A. G.</given-names></name>; <name name-style="western"><surname>Boutonnet</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>De Rooij</surname><given-names>C. G.</given-names></name>; <name name-style="western"><surname>Thompson</surname><given-names>R. S.</given-names></name>
+<article-title>Toxicity of Trifluoroacetate
+to Aquatic Organisms</article-title>. <source>Environ. Toxicol. Chem.</source>
+<year>1999</year>, <volume>18</volume> (<issue>5</issue>), <fpage>1053</fpage>–<lpage>1059</lpage>. <pub-id pub-id-type="doi">10.1002/etc.5620180533</pub-id>.</mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Boutonnet</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Bingham</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Calamari</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Rooij</surname><given-names>C. de</given-names></name>; <name name-style="western"><surname>Franklin</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Kawano</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Libre</surname><given-names>J.-M.</given-names></name>; <name name-style="western"><surname>McCul-loch</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Malinverno</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Odom</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Rusch</surname><given-names>G. M.</given-names></name>; <name name-style="western"><surname>Smythe</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Sobolev</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Thompson</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Tiedje</surname><given-names>J. M.</given-names></name>
+<article-title>Environmental Risk
+Assessment of Trifluoroacetic Acid</article-title>. <source>Human and
+Ecological Risk Assessment: An International Journal</source>
+<year>1999</year>, <volume>5</volume> (<issue>1</issue>), <fpage>59</fpage>–<lpage>124</lpage>. <pub-id pub-id-type="doi">10.1080/10807039991289644</pub-id>.</mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Likens</surname><given-names>G. E.</given-names></name>; <name name-style="western"><surname>Tartowski</surname><given-names>S. L.</given-names></name>; <name name-style="western"><surname>Berger</surname><given-names>T. W.</given-names></name>; <name name-style="western"><surname>Richey</surname><given-names>D. G.</given-names></name>; <name name-style="western"><surname>Driscoll</surname><given-names>C. T.</given-names></name>; <name name-style="western"><surname>Frank</surname><given-names>H. G.</given-names></name>; <name name-style="western"><surname>Klein</surname><given-names>A.</given-names></name>
+<article-title>Transport and Fate of Trifluoroacetate
+in Upland Forest and Wetland Ecosystems</article-title>. <source>Proc.
+Natl. Acad. Sci. U.S.A.</source>
+<year>1997</year>, <volume>94</volume> (<issue>9</issue>), <fpage>4499</fpage>–<lpage>4503</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.94.9.4499</pub-id>.<pub-id pub-id-type="pmid">9114018</pub-id>
+<pub-id pub-id-type="pmcid">PMC20751</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Standley</surname><given-names>L. J.</given-names></name>; <name name-style="western"><surname>Bott</surname><given-names>T. L.</given-names></name>
+<article-title>Trifluoroacetate,
+an Atmospheric Breakdown Product
+of Hydrofluorocarbon Refrigerants: Biomolecular Fate in Aquatic Organisms</article-title>. <source>Environ. Sci. Technol.</source>
+<year>1998</year>, <volume>32</volume> (<issue>4</issue>), <fpage>469</fpage>–<lpage>475</lpage>. <pub-id pub-id-type="doi">10.1021/es970161b</pub-id>.<pub-id pub-id-type="pmid">9528707</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Wujcik</surname><given-names>C. E.</given-names></name>; <name name-style="western"><surname>Cahill</surname><given-names>T. M.</given-names></name>; <name name-style="western"><surname>Seiber</surname><given-names>J. N.</given-names></name>
+<article-title>Determination
+of Trifluoroacetic
+Acid in 1996–1997 Precipitation and Surface Waters in California
+and Nevada</article-title>. <source>Environ. Sci. Technol.</source>
+<year>1999</year>, <volume>33</volume> (<issue>10</issue>), <fpage>1747</fpage>–<lpage>1751</lpage>. <pub-id pub-id-type="doi">10.1021/es980697c</pub-id>.</mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Freeling</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Björnsdotter</surname><given-names>M. K.</given-names></name>
+<article-title>Assessing
+the Environmental Occurrence
+of the Anthropogenic Contaminant Trifluoroacetic Acid (TFA)</article-title>. <source>Current Opinion in Green and Sustainable Chemistry</source>
+<year>2023</year>, <volume>41</volume>, <elocation-id>100807</elocation-id><pub-id pub-id-type="doi">10.1016/j.cogsc.2023.100807</pub-id>.</mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Zhang</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Liang</surname><given-names>Y.</given-names></name>
+<article-title>The Wide Presence of
+Fluorinated Compounds in Common Chemical Products
+and the Environment: A Review</article-title>. <source>Environmental
+Science and Pollution Research</source>
+<year>2023</year>, <volume>30</volume> (<issue>50</issue>), <fpage>108393</fpage>–<lpage>108410</lpage>. <pub-id pub-id-type="doi">10.1007/s11356-023-30033-6</pub-id>.<pub-id pub-id-type="pmid">37775629</pub-id>
+</mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><person-group person-group-type="allauthors"><name name-style="western"><surname>Pickard</surname><given-names>H. M.</given-names></name>; <name name-style="western"><surname>Criscitiello</surname><given-names>A. S.</given-names></name>; <name name-style="western"><surname>Persaud</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Spencer</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Muir</surname><given-names>D.
+C. G.</given-names></name>; <name name-style="western"><surname>Lehnherr</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Sharp</surname><given-names>M.
+J.</given-names></name>; <name name-style="western"><surname>De Silva</surname><given-names>A. O.</given-names></name>; <name name-style="western"><surname>Young</surname><given-names>C. J.</given-names></name></person-group><article-title>Ice Core Record
+of Persistent Short-Chain Fluorinated Alkyl Acids: Evidence of the
+Impact From Global Environmental Regulations</article-title>. <source>Geophys. Res. Lett.</source><year>2020</year>, <volume>47</volume> ( (<issue>10</issue>), ). <pub-id pub-id-type="doi">10.1029/2020GL087535</pub-id>.</mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Brunn</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Arnold</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Körner</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Rippen</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Steinhäuser</surname><given-names>K.
+G.</given-names></name>; <name name-style="western"><surname>Valentin</surname><given-names>I.</given-names></name>
+<article-title>PFAS: Forever
+Chemicals—Persistent, Bioaccumulative
+and Mobile. Reviewing the Status and the Need for Their Phase out
+and Remediation of Contaminated Sites</article-title>. <source>Environmental
+Sciences Europe</source>
+<year>2023</year>, <volume>35</volume> (<issue>1</issue>), <fpage>20</fpage><pub-id pub-id-type="doi">10.1186/s12302-023-00721-8</pub-id>.</mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Dekant</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Dekant</surname><given-names>R.</given-names></name>
+<article-title>Mammalian Toxicity of Trifluoroacetate
+and Assessment
+of Human Health Risks Due to Environmental Exposures</article-title>. <source>Arch. Toxicol.</source>
+<year>2023</year>, <volume>97</volume> (<issue>4</issue>), <fpage>1069</fpage>–<lpage>1077</lpage>. <pub-id pub-id-type="doi">10.1007/s00204-023-03454-y</pub-id>.<pub-id pub-id-type="pmid">36800005</pub-id>
+</mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Zheng</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Eick</surname><given-names>S. M.</given-names></name>; <name name-style="western"><surname>Salamova</surname><given-names>A.</given-names></name>
+<article-title>Elevated Levels
+of Ultrashort- and
+Short-Chain Perfluoroalkyl Acids in US Homes and People</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2023</year>, <volume>57</volume> (<issue>42</issue>), <fpage>15782</fpage>–<lpage>15793</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.2c06715</pub-id>.<pub-id pub-id-type="pmid">37818968</pub-id>
+<pub-id pub-id-type="pmcid">PMC10603771</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Solomon</surname><given-names>K. R.</given-names></name>; <name name-style="western"><surname>Velders</surname><given-names>G. J. M.</given-names></name>; <name name-style="western"><surname>Wilson</surname><given-names>S. R.</given-names></name>; <name name-style="western"><surname>Madronich</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Longstreth</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Aucamp</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Bornman</surname><given-names>J. F.</given-names></name>
+<article-title>Sources,
+Fates,
+Toxicity, and Risks of Trifluoroacetic Acid and Its Salts: Relevance
+to Substances Regulated under the Montreal and Kyoto Protocols</article-title>. <source>Journal of Toxicology and Environmental Health - Part B: Critical
+Reviews</source>
+<year>2016</year>, <volume>19</volume> (<issue>7</issue>), <fpage>289</fpage>–<lpage>304</lpage>. <pub-id pub-id-type="doi">10.1080/10937404.2016.1175981</pub-id>.<pub-id pub-id-type="pmid">27351319</pub-id>
+</mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Garavagno</surname><given-names>M. d. l. A.</given-names></name>; <name name-style="western"><surname>Holland</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Khan</surname><given-names>M. A. H.</given-names></name>; <name name-style="western"><surname>Orr-Ewing</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Shallcross</surname><given-names>D. E.</given-names></name>
+<article-title>Trifluoroacetic Acid: Toxicity, Sources, Sinks and
+Future Prospects</article-title>. <source>Sustainability</source>
+<year>2024</year>, <volume>16</volume> (<issue>6</issue>), <fpage>2382</fpage><pub-id pub-id-type="doi">10.3390/su16062382</pub-id>.</mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Hanson</surname><given-names>M. L.</given-names></name>; <name name-style="western"><surname>Solomon</surname><given-names>K. R.</given-names></name>
+<article-title>Haloacetic Acids
+in the Aquatic Environment. Part I:
+Macrophyte Toxicity</article-title>. <source>Environ. Pollut.</source>
+<year>2004</year>, <volume>130</volume> (<issue>3</issue>), <fpage>371</fpage>–<lpage>383</lpage>. <pub-id pub-id-type="doi">10.1016/j.envpol.2003.12.016</pub-id>.<pub-id pub-id-type="pmid">15182970</pub-id>
+</mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Kwiatkowski</surname><given-names>C. F.</given-names></name>; <name name-style="western"><surname>Andrews</surname><given-names>D. Q.</given-names></name>; <name name-style="western"><surname>Birnbaum</surname><given-names>L. S.</given-names></name>; <name name-style="western"><surname>Bruton</surname><given-names>T. A.</given-names></name>; <name name-style="western"><surname>DeWitt</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Knappe</surname><given-names>D. R. U.</given-names></name>; <name name-style="western"><surname>Maffini</surname><given-names>M. V.</given-names></name>; <name name-style="western"><surname>Miller</surname><given-names>M. F.</given-names></name>; <name name-style="western"><surname>Pelch</surname><given-names>K. E.</given-names></name>; <name name-style="western"><surname>Reade</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Soehl</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Trier</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Venier</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Wagner</surname><given-names>C. C.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Blum</surname><given-names>A.</given-names></name>
+<article-title>Response to “Comment
+on Scientific Basis for Managing PFAS as a Chemical Class.</article-title>. <source>Environ. Sci. Technol. Lett.</source>
+<year>2021</year>, <volume>8</volume> (<issue>2</issue>), <fpage>195</fpage>–<lpage>197</lpage>. <pub-id pub-id-type="doi">10.1021/acs.estlett.1c00049</pub-id>.<pub-id pub-id-type="pmcid">PMC8297807</pub-id><pub-id pub-id-type="pmid">34307722</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Singh</surname><given-names>R. R.</given-names></name>; <name name-style="western"><surname>Papanastasiou</surname><given-names>D. K.</given-names></name>
+<article-title>Comment
+on “Scientific Basis for Managing PFAS
+as a Chemical Class.</article-title>. <source>Environmental Science
+and Technology Letters</source>
+<year>2021</year>, <volume>8</volume> (<issue>2</issue>), <fpage>192</fpage>–<lpage>194</lpage>. <pub-id pub-id-type="doi">10.1021/acs.estlett.0c00765</pub-id>.<pub-id pub-id-type="pmcid">PMC8297807</pub-id><pub-id pub-id-type="pmid">34307722</pub-id></mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Arp</surname><given-names>H. P. H.</given-names></name>; <name name-style="western"><surname>Kühnel</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Rummel</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>MacLeod</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Potthoff</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Reichelt</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Rojo-Nieto</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Schmitt-Jansen</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Sonnenberg</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Toorman</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Jahnke</surname><given-names>A.</given-names></name>
+<article-title>Weathering
+Plastics as a Planetary Boundary Threat: Exposure, Fate, and Hazards</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2021</year>, <volume>55</volume> (<issue>11</issue>), <fpage>7246</fpage>–<lpage>7255</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.1c01512</pub-id>.<pub-id pub-id-type="pmid">33973471</pub-id>
+</mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>Persson</surname><given-names>L. M.</given-names></name>; <name name-style="western"><surname>Breitholtz</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Cousins</surname><given-names>I. T.</given-names></name>; <name name-style="western"><surname>De Wit</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>MacLeod</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>McLachlan</surname><given-names>M. S.</given-names></name>
+<article-title>Confronting
+Unknown Planetary Boundary Threats from
+Chemical Pollution</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2013</year>, <volume>47</volume> (<issue>22</issue>), <fpage>12619</fpage>–<lpage>12622</lpage>. <pub-id pub-id-type="doi">10.1021/es402501c</pub-id>.<pub-id pub-id-type="pmid">23980998</pub-id>
+</mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="journal" id="cit26"><name name-style="western"><surname>MacLeod</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Breitholtz</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Cousins</surname><given-names>I. T.</given-names></name>; <name name-style="western"><surname>De Wit</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Persson</surname><given-names>L. M.</given-names></name>; <name name-style="western"><surname>Rudén</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>McLachlan</surname><given-names>M. S.</given-names></name>
+<article-title>Identifying Chemicals That Are Planetary
+Boundary Threats</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2014</year>, <volume>48</volume> (<issue>19</issue>), <fpage>11057</fpage>–<lpage>11063</lpage>. <pub-id pub-id-type="doi">10.1021/es501893m</pub-id>.<pub-id pub-id-type="pmid">25181298</pub-id>
+</mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="journal" id="cit27"><name name-style="western"><surname>Cousins</surname><given-names>I.
+T.</given-names></name>; <name name-style="western"><surname>Johansson</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Salter</surname><given-names>M. E.</given-names></name>; <name name-style="western"><surname>Sha</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Scheringer</surname><given-names>M.</given-names></name>
+<article-title>Outside the
+Safe Operating Space of a New Planetary Boundary for Per- and Polyfluoroalkyl
+Substances (PFAS)</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2022</year>, <volume>56</volume> (<issue>16</issue>), <fpage>11172</fpage>–<lpage>11179</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.2c02765</pub-id>.<pub-id pub-id-type="pmid">35916421</pub-id>
+<pub-id pub-id-type="pmcid">PMC9387091</pub-id></mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="journal" id="cit28"><name name-style="western"><surname>Pike</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Edmiston</surname><given-names>P. L.</given-names></name>; <name name-style="western"><surname>Morrison</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Faust</surname><given-names>J. A.</given-names></name>
+<article-title>Correlation Analysis
+of Perfluoroalkyl Substances in Regional U.S. Precipitation Events</article-title>. <source>Water Res.</source>
+<year>2021</year>, <volume>190</volume>, <elocation-id>116685</elocation-id><pub-id pub-id-type="doi">10.1016/j.watres.2020.116685</pub-id>.<pub-id pub-id-type="pmid">33279752</pub-id>
+</mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>Freeling</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Behringer</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Heydel</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Scheurer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ternes</surname><given-names>T. A.</given-names></name>; <name name-style="western"><surname>Nödler</surname><given-names>K.</given-names></name>
+<article-title>Trifluoroacetate in Precipitation:
+Deriving a Benchmark
+Data Set</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2020</year>, <volume>54</volume> (<issue>18</issue>), <fpage>11210</fpage>–<lpage>11219</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.0c02910</pub-id>.<pub-id pub-id-type="pmid">32806887</pub-id>
+</mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Scheurer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Nödler</surname><given-names>K.</given-names></name>
+<article-title>Ultrashort-Chain Perfluoroalkyl Substance Trifluoroacetate
+(TFA) in Beer and Tea – An Unintended Aqueous Extraction</article-title>. <source>Food Chem.</source>
+<year>2021</year>, <volume>351</volume>, <elocation-id>129304</elocation-id><pub-id pub-id-type="doi">10.1016/j.foodchem.2021.129304</pub-id>.<pub-id pub-id-type="pmid">33657499</pub-id>
+</mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="weblink" id="cit31"><person-group><collab>The European Parliament and the Council
+of the European Union</collab></person-group>. <source>Directive (EU)
+2020/2184 of the European
+Parliament and of the Council of 16 December 2020 on the Quality of
+Water Intended for Human Consumption (Recast) (Text with EEA Relevance)</source>; <publisher-name>EU</publisher-name>, <year>2020</year>; pp <fpage>1</fpage>–<lpage>62</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://eur-lex.europa.eu/eli/dir/2020/2184/oj">https://eur-lex.europa.eu/eli/dir/2020/2184/oj</uri> (accessed 2024–05–22).</mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="weblink" id="cit32"><person-group person-group-type="allauthors"><collab>GLOBAL 2000</collab>; <collab>Friends of the Earth Austria</collab>; <collab>Pesticide Action Network
+Europe (PAN Europe)</collab>; <collab>Generations Futures</collab></person-group>. <source>TFA in Water, Dirty PFAS Legacy Under the
+Radar</source>; <year>2024</year>; pp <fpage>1</fpage>–<lpage>23</lpage><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.pan-europe.info/resources/reports/2024/05/tfa-water-dirty-pfas-legacy-under-radar">https://www.pan-europe.info/resources/reports/2024/05/tfa-water-dirty-pfas-legacy-under-radar</uri> (accessed 2024–05–31).</mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="weblink" id="cit33"><person-group person-group-type="allauthors"><name name-style="western"><surname>Meier</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Brodmann</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Weber</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Moschet</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Gelmi</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Lacour</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Steinmann</surname><given-names>J.</given-names></name></person-group>. <source>TRINKWASSERQUALITÄT BEZÜGLICH
+DER PFAS-RÜCKSTÄNDE</source>, <year>2024</year>; pp <fpage>6</fpage><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.aquaetgas.ch/wasser/trinkwasser/20240228_ag3_trinkwasserqualit%C3%A4t-bez%C3%BCglich-der-pfas-r%C3%BCckst%C3%A4nde/">https://www.aquaetgas.ch/wasser/trinkwasser/20240228_ag3_trinkwasserqualit%C3%A4t-bez%C3%BCglich-der-pfas-r%C3%BCckst%C3%A4nde/</uri> (accessed 2024–08–20).</mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Wang</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Rhodes</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Ge</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>H.</given-names></name>
+<article-title>Uptake and
+Accumulation of Per- and Polyfluoroalkyl Substances in Plants</article-title>. <source>Chemosphere</source>
+<year>2020</year>, <volume>261</volume>, <elocation-id>127584</elocation-id><pub-id pub-id-type="doi">10.1016/j.chemosphere.2020.127584</pub-id>.<pub-id pub-id-type="pmid">32717507</pub-id>
+</mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Ghisi</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Vamerali</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Manzetti</surname><given-names>S.</given-names></name>
+<article-title>Accumulation
+of Perfluorinated Alkyl
+Substances (PFAS) in Agricultural Plants: A Review</article-title>. <source>Environ. Res.</source>
+<year>2019</year>, <volume>169</volume>, <fpage>326</fpage>–<lpage>341</lpage>. <pub-id pub-id-type="doi">10.1016/j.envres.2018.10.023</pub-id>.<pub-id pub-id-type="pmid">30502744</pub-id>
+</mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>Gredelj</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Polesel</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Trapp</surname><given-names>S.</given-names></name>
+<article-title>Model-Based Analysis
+of the Uptake
+of Perfluoroalkyl Acids (PFAAs) from Soil into Plants</article-title>. <source>Chemosphere</source>
+<year>2020</year>, <volume>244</volume>, <elocation-id>125534</elocation-id><pub-id pub-id-type="doi">10.1016/j.chemosphere.2019.125534</pub-id>.<pub-id pub-id-type="pmid">32050335</pub-id>
+</mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="journal" id="cit37"><name name-style="western"><surname>Lesmeister</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Lange</surname><given-names>F. T.</given-names></name>; <name name-style="western"><surname>Breuer</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Biegel-Engler</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Giese</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Scheurer</surname><given-names>M.</given-names></name>
+<article-title>Extending the Knowledge
+about PFAS
+Bioaccumulation Factors for Agricultural Plants – A Review</article-title>. <source>Sci. Total Environ.</source>
+<year>2021</year>, <volume>766</volume>, <elocation-id>142640</elocation-id><pub-id pub-id-type="doi">10.1016/j.scitotenv.2020.142640</pub-id>.<pub-id pub-id-type="pmid">33077210</pub-id>
+</mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="journal" id="cit38"><name name-style="western"><surname>Scott</surname><given-names>B. F.</given-names></name>; <name name-style="western"><surname>Spencer</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Martin</surname><given-names>J. W.</given-names></name>; <name name-style="western"><surname>Barra</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Bootsma</surname><given-names>H. A.</given-names></name>; <name name-style="western"><surname>Jones</surname><given-names>K. C.</given-names></name>; <name name-style="western"><surname>Johnston</surname><given-names>A. E.</given-names></name>; <name name-style="western"><surname>Muir</surname><given-names>D. C. G.</given-names></name>
+<article-title>Comparison of
+Haloacetic Acids in the Environment of the Northern and Southern Hemispheres</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2005</year>, <volume>39</volume> (<issue>22</issue>), <fpage>8664</fpage>–<lpage>8670</lpage>. <pub-id pub-id-type="doi">10.1021/es050118l</pub-id>.<pub-id pub-id-type="pmid">16323760</pub-id>
+</mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Lan</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>J. Y.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Ren</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Fang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Jin</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Hua</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Alder</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>H.</given-names></name>
+<article-title>Novel and
+Legacy Per- and Polyfluoroalkyl Substances
+(PFASs) in a Farmland Environment: Soil Distribution and Biomonitoring
+with Plant Leaves and Locusts</article-title>. <source>Environ. Pollut.</source>
+<year>2020</year>, <volume>263</volume>, <elocation-id>114487</elocation-id><pub-id pub-id-type="doi">10.1016/j.envpol.2020.114487</pub-id>.<pub-id pub-id-type="pmid">32259741</pub-id>
+</mixed-citation></ref><ref id="ref40"><mixed-citation publication-type="journal" id="cit40"><name name-style="western"><surname>Cahill</surname><given-names>T. M.</given-names></name>; <name name-style="western"><surname>Thomas</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Schwarzbach</surname><given-names>S. E.</given-names></name>; <name name-style="western"><surname>Seiber</surname><given-names>J. N.</given-names></name>
+<article-title>Accumulation of
+Trifluoroacetate in Seasonal Wetlands in California</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2001</year>, <volume>35</volume> (<issue>5</issue>), <fpage>820</fpage>–<lpage>825</lpage>. <pub-id pub-id-type="doi">10.1021/es0013982</pub-id>.<pub-id pub-id-type="pmid">11351522</pub-id>
+</mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="weblink" id="cit41"><person-group><collab>EU Reference Laboratories for Residues
+of Pesticides</collab></person-group>. <source>EURL-SRM-Residue Findings
+Report</source>, <year>2017</year>; pp <fpage>1</fpage>–<lpage>10</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.eurl-pesticides.eu/userfiles/file/eurlsrm/eurlsrm_residue-observation_tfa-dfa.pdf">https://www.eurl-pesticides.eu/userfiles/file/eurlsrm/eurlsrm_residue-observation_tfa-dfa.pdf</uri> (accessed 2023–12–08).</mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="weblink" id="cit42"><person-group person-group-type="allauthors"><name name-style="western"><surname>van Hees</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Karlsson</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Bucuricova</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Olsman</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yeung</surname><given-names>L.</given-names></name></person-group>. <source>Trifluoroacetic Acid (TFA) and Trifluoromethane
+Sulphonic Acid (TFMS) in Juice and Fruit/Vegetable Purees</source>, <year>2024</year>; pp <fpage>1</fpage>–<lpage>8</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://cdnmedia.eurofins.com/european-east/media/uxcnaa2c/eurofins_tfa_tfms_juice_24_final.pdf">https://cdnmedia.eurofins.com/european-east/media/uxcnaa2c/eurofins_tfa_tfms_juice_24_final.pdf</uri> (accessed 2024–08–27).</mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Duan</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Meng</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Y.</given-names></name>
+<article-title>Distribution of Novel
+and Legacy Per-/Polyfluoroalkyl Substances in Serum and Its Associations
+with Two Glycemic Biomarkers among Chinese Adult Men and Women with
+Normal Blood Glucose Levels</article-title>. <source>Environ. Int.</source>
+<year>2020</year>, <volume>134</volume>, <elocation-id>105295</elocation-id><pub-id pub-id-type="doi">10.1016/j.envint.2019.105295</pub-id>.<pub-id pub-id-type="pmid">31726357</pub-id>
+</mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="journal" id="cit44"><name name-style="western"><surname>Arnot</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Gobas</surname><given-names>F. A.</given-names></name>
+<article-title>A Review of Bioconcentration
+Factor (BCF) and Bioaccumulation
+Factor (BAF) Assessments for Organic Chemicals in Aquatic Organisms</article-title>. <source>Environmental Reviews</source>
+<year>2006</year>, <volume>14</volume> (<issue>4</issue>), <fpage>257</fpage>–<lpage>297</lpage>. <pub-id pub-id-type="doi">10.1139/a06-005</pub-id>.</mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="journal" id="cit45"><name name-style="western"><surname>Lucas</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Gaines</surname><given-names>L. G. T.</given-names></name>; <name name-style="western"><surname>Paris-Davila</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Nylander-French</surname><given-names>L. A.</given-names></name>
+<article-title>Occupational
+Exposure and Serum Levels of Per- and Polyfluoroalkyl Substances (PFAS):
+A Review</article-title>. <source>American Journal of Industrial Medicine</source>
+<year>2023</year>, <volume>66</volume> (<issue>5</issue>), <fpage>379</fpage>–<lpage>392</lpage>. <pub-id pub-id-type="doi">10.1002/ajim.23454</pub-id>.<pub-id pub-id-type="pmid">36573587</pub-id>
+</mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Woodcock</surname><given-names>A.</given-names></name>
+<article-title>The Montreal
+Protocol: Getting over the Finishing Line?</article-title>. <source>Lancet.</source>
+<year>2009</year>, <volume>373</volume> (<issue>9665</issue>), <fpage>705</fpage>–<lpage>706</lpage>. <pub-id pub-id-type="doi">10.1016/S0140-6736(09)60418-9</pub-id>.<pub-id pub-id-type="pmid">19249618</pub-id>
+</mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Zhang</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Hu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Ye</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Zeng</surname><given-names>Z.</given-names></name>
+<article-title>Monitoring of Trifluoroacetic Acid Concentration in
+Environmental
+Waters in China</article-title>. <source>Water Res.</source>
+<year>2005</year>, <volume>39</volume> (<issue>7</issue>), <fpage>1331</fpage>–<lpage>1339</lpage>. <pub-id pub-id-type="doi">10.1016/j.watres.2004.12.043</pub-id>.<pub-id pub-id-type="pmid">15862332</pub-id>
+</mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="journal" id="cit48"><name name-style="western"><surname>Zhai</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Hu</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Guo</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Hu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>J.</given-names></name>
+<article-title>A 17-Fold
+Increase of Trifluoroacetic Acid in Landscape
+Waters of Beijing, China during the Last Decade</article-title>. <source>Chemosphere</source>
+<year>2015</year>, <volume>129</volume>, <fpage>110</fpage>–<lpage>117</lpage>. <pub-id pub-id-type="doi">10.1016/j.chemosphere.2014.09.033</pub-id>.<pub-id pub-id-type="pmid">25262947</pub-id>
+</mixed-citation></ref><ref id="ref49"><mixed-citation publication-type="journal" id="cit49"><name name-style="western"><surname>Cahill</surname><given-names>T. M.</given-names></name>
+<article-title>Increases
+in Trifluoroacetate Concentrations in Surface Waters over Two Decades</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2022</year>, <volume>56</volume> (<issue>13</issue>), <fpage>9428</fpage>–<lpage>9434</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.2c01826</pub-id>.<pub-id pub-id-type="pmid">35736541</pub-id>
+<pub-id pub-id-type="pmcid">PMC9261931</pub-id></mixed-citation></ref><ref id="ref50"><mixed-citation publication-type="journal" id="cit50"><name name-style="western"><surname>Freeling</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Scheurer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Koschorreck</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Hoffmann</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Ternes</surname><given-names>T. A.</given-names></name>; <name name-style="western"><surname>Nödler</surname><given-names>K.</given-names></name>
+<article-title>Levels and
+Temporal Trends of Trifluoroacetate (TFA)
+in Archived Plants: Evidence for Increasing Emissions of Gaseous TFA
+Precursors over the Last Decades</article-title>. <source>Environ. Sci.
+Technol. Lett.</source>
+<year>2022</year>, <volume>9</volume> (<issue>5</issue>), <fpage>400</fpage>–<lpage>405</lpage>. <pub-id pub-id-type="doi">10.1021/acs.estlett.2c00164</pub-id>.</mixed-citation></ref><ref id="ref51"><mixed-citation publication-type="journal" id="cit51"><name name-style="western"><surname>Wang</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>H.</given-names></name>
+<article-title>Per- and Polyfluoroalkyl
+Substances in Outdoor and Indoor Dust from Mainland China: Contributions
+of Unknown Precursors and Implications for Human Exposure</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2022</year>, <volume>56</volume> (<issue>10</issue>), <fpage>6036</fpage>–<lpage>6045</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.0c08242</pub-id>.<pub-id pub-id-type="pmid">33769795</pub-id>
+</mixed-citation></ref><ref id="ref52"><mixed-citation publication-type="weblink" id="cit52"><person-group><collab>European Chemicals Agency (ECHA)</collab></person-group>. <source>ECHA Registration Dossier for Trifluoroacetic
+Acid</source>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://echa.europa.eu/de/registration-dossier/-/registered-dossier/5203/7/1">https://echa.europa.eu/de/registration-dossier/-/registered-dossier/5203/7/1</uri> (accessed <year>2023</year>–12–15).</mixed-citation></ref><ref id="ref53"><mixed-citation publication-type="journal" id="cit53"><name name-style="western"><surname>Scheurer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Nödler</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Freeling</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Janda</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Happel</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Riegel</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Müller</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Storck</surname><given-names>F. R.</given-names></name>; <name name-style="western"><surname>Fleig</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Lange</surname><given-names>F. T.</given-names></name>; <name name-style="western"><surname>Brunsch</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Brauch</surname><given-names>H. J.</given-names></name>
+<article-title>Small, Mobile, Persistent:
+Trifluoroacetate in the Water Cycle – Overlooked Sources, Pathways,
+and Consequences for Drinking Water Supply</article-title>. <source>Water Res.</source>
+<year>2017</year>, <volume>126</volume>, <fpage>460</fpage>–<lpage>471</lpage>. <pub-id pub-id-type="doi">10.1016/j.watres.2017.09.045</pub-id>.<pub-id pub-id-type="pmid">28992593</pub-id>
+</mixed-citation></ref><ref id="ref54"><mixed-citation publication-type="journal" id="cit54"><name name-style="western"><surname>Scott</surname><given-names>B. F.</given-names></name>; <name name-style="western"><surname>Macdonald</surname><given-names>R. W.</given-names></name>; <name name-style="western"><surname>Kannan</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Fisk</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Witter</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Yamashita</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Durham</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Spencer</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Muir</surname><given-names>D. C. G.</given-names></name>
+<article-title>Trifluoroacetate
+Profiles in the Arctic, Atlantic, and Pacific Oceans</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2005</year>, <volume>39</volume> (<issue>17</issue>), <fpage>6555</fpage>–<lpage>6560</lpage>. <pub-id pub-id-type="doi">10.1021/es047975u</pub-id>.<pub-id pub-id-type="pmid">16190212</pub-id>
+</mixed-citation></ref><ref id="ref55"><mixed-citation publication-type="journal" id="cit55"><name name-style="western"><surname>Frank</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Christoph</surname><given-names>E. H.</given-names></name>; <name name-style="western"><surname>Holm-Hansen</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Bullister</surname><given-names>J. L.</given-names></name>
+<article-title>Trifluoroacetate
+in Ocean Waters</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2002</year>, <volume>36</volume> (<issue>1</issue>), <fpage>12</fpage>–<lpage>15</lpage>. <pub-id pub-id-type="doi">10.1021/es0101532</pub-id>.<pub-id pub-id-type="pmid">11811478</pub-id>
+</mixed-citation></ref><ref id="ref56"><mixed-citation publication-type="journal" id="cit56"><name name-style="western"><surname>Zhang</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Alder</surname><given-names>A. C.</given-names></name>
+<article-title>Uptake
+Mechanisms of Perfluoroalkyl Acids with Different
+Carbon Chain Lengths (C2-C8) by Wheat (Triticum Acstivnm L.)</article-title>. <source>Sci. Total Environ.</source>
+<year>2019</year>, <volume>654</volume>, <fpage>19</fpage>–<lpage>27</lpage>. <pub-id pub-id-type="doi">10.1016/j.scitotenv.2018.10.443</pub-id>.<pub-id pub-id-type="pmid">30428410</pub-id>
+</mixed-citation></ref><ref id="ref57"><mixed-citation publication-type="journal" id="cit57"><name name-style="western"><surname>Costello</surname><given-names>M. C. S.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>L. S.</given-names></name>
+<article-title>Sources, Fate, and
+Plant Uptake in Agricultural Systems
+of Per- and Polyfluoroalkyl Substances</article-title>. <source>Curr.
+Pollut Rep</source>
+<year>2024</year>, <volume>10</volume>, <fpage>799</fpage>–<lpage>819</lpage>. <pub-id pub-id-type="doi">10.1007/s40726-020-00168-y</pub-id>.</mixed-citation></ref><ref id="ref58"><mixed-citation publication-type="journal" id="cit58"><name name-style="western"><surname>Munoz</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Mercier</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Duy</surname><given-names>S. V.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Sauvé</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Houde</surname><given-names>M.</given-names></name>
+<article-title>Bioaccumulation and Trophic Magnification of Emerging and Legacy
+Per- and Polyfluoroalkyl Substances (PFAS) in a St. Lawrence River
+Food Web</article-title>. <source>Environ. Pollut.</source>
+<year>2022</year>, <volume>309</volume>, <elocation-id>119739</elocation-id><pub-id pub-id-type="doi">10.1016/j.envpol.2022.119739</pub-id>.<pub-id pub-id-type="pmid">35817301</pub-id>
+</mixed-citation></ref><ref id="ref59"><mixed-citation publication-type="journal" id="cit59"><name name-style="western"><surname>Haukås</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Berger</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Hop</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Gulliksen</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Gabrielsen</surname><given-names>G. W.</given-names></name>
+<article-title>Bioaccumulation of Per- and Polyfluorinated
+Alkyl Substances
+(PFAS) in Selected Species from the Barents Sea Food Web</article-title>. <source>Environ. Pollut.</source>
+<year>2007</year>, <volume>148</volume> (<issue>1</issue>), <fpage>360</fpage>–<lpage>371</lpage>. <pub-id pub-id-type="doi">10.1016/j.envpol.2006.09.021</pub-id>.<pub-id pub-id-type="pmid">17258363</pub-id>
+</mixed-citation></ref><ref id="ref60"><mixed-citation publication-type="journal" id="cit60"><name name-style="western"><surname>Drew</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Hagen</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Champness</surname><given-names>D.</given-names></name>
+<article-title>Accumulation
+of PFAS by Livestock
+– Determination of Transfer Factors from Water to Serum for
+Cattle and Sheep in Australia</article-title>. <source>Food Additives
+&amp; Contaminants: Part A</source>
+<year>2021</year>, <volume>38</volume> (<issue>11</issue>), <fpage>1897</fpage>–<lpage>1913</lpage>. <pub-id pub-id-type="doi">10.1080/19440049.2021.1942562</pub-id>.<pub-id pub-id-type="pmid">34323170</pub-id></mixed-citation></ref><ref id="ref61"><mixed-citation publication-type="journal" id="cit61"><name name-style="western"><surname>Ghisi</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Vamerali</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Manzetti</surname><given-names>S.</given-names></name>
+<article-title>Accumulation
+of Perfluorinated Alkyl
+Substances (PFAS) in Agricultural Plants: A Review</article-title>. <source>Environ. Res.</source>
+<year>2019</year>, <volume>169</volume>, <fpage>326</fpage>–<lpage>341</lpage>. <pub-id pub-id-type="doi">10.1016/j.envres.2018.10.023</pub-id>.<pub-id pub-id-type="pmid">30502744</pub-id>
+</mixed-citation></ref><ref id="ref62"><mixed-citation publication-type="journal" id="cit62"><name name-style="western"><surname>Mikkonen</surname><given-names>A. T.</given-names></name>; <name name-style="western"><surname>Martin</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Upton</surname><given-names>R. N.</given-names></name>; <name name-style="western"><surname>Moenning</surname><given-names>J.-L.</given-names></name>; <name name-style="western"><surname>Numata</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Roberts</surname><given-names>M. S.</given-names></name>; <name name-style="western"><surname>Mackenzie</surname><given-names>L.</given-names></name>
+<article-title>Dynamic Exposure
+and Body Burden Models for Per- and Polyfluoroalkyl Substances (PFAS)
+Enable Management of Food Safety Risks in Cattle</article-title>. <source>Environ. Int.</source>
+<year>2023</year>, <volume>180</volume>, <elocation-id>108218</elocation-id><pub-id pub-id-type="doi">10.1016/j.envint.2023.108218</pub-id>.<pub-id pub-id-type="pmid">37820422</pub-id>
+</mixed-citation></ref><ref id="ref63"><mixed-citation publication-type="journal" id="cit63"><name name-style="western"><surname>Salierno</surname><given-names>G.</given-names></name>
+<article-title>On the Chemical
+Pathways Influencing the Effective Global Warming Potential of Commercial
+Hydrofluoroolefin Gases</article-title>. <source>ChemSusChem</source>
+<year>2024</year>, <fpage>1</fpage>–<lpage>20</lpage>. <pub-id pub-id-type="doi">10.1002/cssc.202400280</pub-id>.<pub-id pub-id-type="pmid">38576083</pub-id></mixed-citation></ref><ref id="ref64"><mixed-citation publication-type="journal" id="cit64"><name name-style="western"><surname>Russell</surname><given-names>M. H.</given-names></name>; <name name-style="western"><surname>Hoogeweg</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Webster</surname><given-names>E. M.</given-names></name>; <name name-style="western"><surname>Ellis</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Waterland</surname><given-names>R. L.</given-names></name>; <name name-style="western"><surname>Hoke</surname><given-names>R. A.</given-names></name>
+<article-title>TFA from HFO-1234yf:
+Accumulation and Aquatic Risk
+in Terminal Water Bodies</article-title>. <source>Environ. Toxicol.
+Chem.</source>
+<year>2012</year>, <volume>31</volume> (<issue>9</issue>), <fpage>1957</fpage>–<lpage>1965</lpage>. <pub-id pub-id-type="doi">10.1002/etc.1925</pub-id>.<pub-id pub-id-type="pmid">22730026</pub-id>
+</mixed-citation></ref><ref id="ref65"><mixed-citation publication-type="weblink" id="cit65"><person-group person-group-type="allauthors"><name name-style="western"><surname>Arp</surname><given-names>H. P. H.</given-names></name>; <name name-style="western"><surname>Hale</surname><given-names>S. E.</given-names></name>; <name name-style="western"><surname>Borchers</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Valkov</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Wiegand</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Zahn</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Neuwald</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Nödler</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Scheurer</surname><given-names>M.</given-names></name></person-group><source>A Prioritization Framework for PMT/VPvM
+Substances under REACH for Registrants, Regulators, Researchers and
+the Water Sector</source>, UBA TEXTE 22/2023. <person-group person-group-type="editor"><name name-style="western"><surname>Neumann</surname><given-names>M.</given-names></name>, <name name-style="western"><surname>Schliebner</surname><given-names>I.</given-names></name></person-group> Eds.; <publisher-name>German
+Environment Agency (UBA)</publisher-name>: <publisher-loc>Dessau-Roßlau,
+Germany</publisher-loc>, pp <fpage>1</fpage>–<lpage>238</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.umweltbundesamt.de/publikationen/a-prioritization-framework-for-pmtvpvm-substances">https://www.umweltbundesamt.de/publikationen/a-prioritization-framework-for-pmtvpvm-substances</uri> (accessed 2024–06–03).</mixed-citation></ref><ref id="ref66"><mixed-citation publication-type="journal" id="cit66"><name name-style="western"><surname>Hale</surname><given-names>S. E.</given-names></name>; <name name-style="western"><surname>Neumann</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Schliebner</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Schulze</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Averbeck</surname><given-names>F. S.</given-names></name>; <name name-style="western"><surname>Castell-Exner</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Collard</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Drmač</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Hartmann</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Hofman-Caris</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Hollender</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>de Jonge</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kullick</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Lennquist</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Letzel</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Nödler</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Pawlowski</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Reineke</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Rorije</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Scheurer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Sigmund</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Timmer</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Trier</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Verbruggen</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Arp</surname><given-names>H. P. H.</given-names></name>
+<article-title>Getting in Control of Persistent, Mobile and Toxic
+(PMT) and Very Persistent and Very Mobile (VPvM) Substances to Protect
+Water Resources: Strategies from Diverse Perspectives</article-title>. <source>Environ. Sci. Eur.</source>
+<year>2022</year>, <volume>34</volume> (<issue>1</issue>), <fpage>22</fpage><pub-id pub-id-type="doi">10.1186/s12302-022-00604-4</pub-id>.</mixed-citation></ref><ref id="ref67"><mixed-citation publication-type="journal" id="cit67"><name name-style="western"><surname>Zhou</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Saeidi</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Wick</surname><given-names>L. Y.</given-names></name>; <name name-style="western"><surname>Xie</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Kopinke</surname><given-names>F. D.</given-names></name>; <name name-style="western"><surname>Georgi</surname><given-names>A.</given-names></name>
+<article-title>Efficient Removal of Trifluoroacetic
+Acid from Water
+Using Surface-Modified Activated Carbon and Electro-Assisted Desorption</article-title>. <source>J. Hazard Mater.</source>
+<year>2022</year>, <volume>436</volume>, <elocation-id>129051</elocation-id><pub-id pub-id-type="doi">10.1016/j.jhazmat.2022.129051</pub-id>.<pub-id pub-id-type="pmid">35580494</pub-id>
+</mixed-citation></ref><ref id="ref68"><mixed-citation publication-type="journal" id="cit68"><name name-style="western"><surname>Zhang</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Luo</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Hu</surname><given-names>H.</given-names></name>
+<article-title>Application
+of Disk Tube Reverse Osmosis in Wastewater Treatment: A Review</article-title>. <source>Science of The Total Environment</source>
+<year>2021</year>, <volume>792</volume>, <elocation-id>148291</elocation-id><pub-id pub-id-type="doi">10.1016/j.scitotenv.2021.148291</pub-id>.<pub-id pub-id-type="pmid">34146802</pub-id>
+</mixed-citation></ref><ref id="ref69"><mixed-citation publication-type="journal" id="cit69"><name name-style="western"><surname>Bartholomew</surname><given-names>T. V.</given-names></name>; <name name-style="western"><surname>Siefert</surname><given-names>N. S.</given-names></name>; <name name-style="western"><surname>Mauter</surname><given-names>M. S.</given-names></name>
+<article-title>Cost Optimization
+of Osmotically
+Assisted Reverse Osmosis</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2018</year>, <volume>52</volume> (<issue>20</issue>), <fpage>11813</fpage>–<lpage>11821</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.8b02771</pub-id>.<pub-id pub-id-type="pmid">30226376</pub-id>
+</mixed-citation></ref><ref id="ref70"><mixed-citation publication-type="journal" id="cit70"><name name-style="western"><surname>Kim</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Park</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>D. R.</given-names></name>; <name name-style="western"><surname>Hong</surname><given-names>S.</given-names></name>
+<article-title>A Comprehensive Review
+of Energy Consumption of Seawater Reverse Osmosis Desalination Plants</article-title>. <source>Appl. Energy</source>
+<year>2019</year>, <volume>254</volume>, <elocation-id>113652</elocation-id><pub-id pub-id-type="doi">10.1016/j.apenergy.2019.113652</pub-id>.</mixed-citation></ref><ref id="ref71"><mixed-citation publication-type="journal" id="cit71"><name name-style="western"><surname>Elimelech</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Phillip</surname><given-names>W. A.</given-names></name>
+<article-title>The Future of Seawater
+Desalination: Energy, Technology,
+and the Environment</article-title>. <source>Science (1979)</source>
+<year>2011</year>, <volume>333</volume> (<issue>6043</issue>), <fpage>712</fpage>–<lpage>717</lpage>. <pub-id pub-id-type="doi">10.1126/science.1200488</pub-id>.<pub-id pub-id-type="pmid">21817042</pub-id></mixed-citation></ref><ref id="ref72"><mixed-citation publication-type="weblink" id="cit72"><person-group><collab>European Parliament and the Council</collab></person-group>. <source>Directive 2000/60/EC of the European Parliament and of
+the Council of 23 October 2000 Establishing a Framework for Community
+Action in the Field of Water Policy</source>; <year>2000</year>; pp <fpage>1</fpage>–<lpage>73</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://eur-lex.europa.eu/eli/dir/2000/60/oj">https://eur-lex.europa.eu/eli/dir/2000/60/oj</uri> (accessed 2024–08–20).</mixed-citation></ref><ref id="ref73"><mixed-citation publication-type="journal" id="cit73"><name name-style="western"><surname>Austin</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Purohit</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Thomsen</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Pinkard</surname><given-names>B. R.</given-names></name>; <name name-style="western"><surname>Strathmann</surname><given-names>T. J.</given-names></name>; <name name-style="western"><surname>Novosselov</surname><given-names>I. V.</given-names></name>
+<article-title>Hydrothermal Destruction and Defluorination of Trifluoroacetic
+Acid (TFA)</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2024</year>, <volume>58</volume> (<issue>18</issue>), <fpage>8076</fpage>–<lpage>8085</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.3c09404</pub-id>.<pub-id pub-id-type="pmid">38661729</pub-id>
+</mixed-citation></ref><ref id="ref74"><mixed-citation publication-type="weblink" id="cit74"><person-group><collab>ATMOsphere</collab></person-group>. <article-title>The Rising
+Threat of HFOs and TFA to Health and the Environment</article-title>.; <year>2022</year>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://issuu.com/shecco/docs/2022_atmo_hfo_tfa_report">https://issuu.com/shecco/docs/2022_atmo_hfo_tfa_report</uri> (accessed 2023–12–06).</mixed-citation></ref><ref id="ref75"><mixed-citation publication-type="journal" id="cit75"><name name-style="western"><surname>Molina</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Rowland</surname><given-names>F. S.</given-names></name>
+<article-title>Stratospheric Sink for Chlorofluoromethanes: Chlorine
+Atom-Catalysed Destruction of Ozone</article-title>. <source>Nature</source>
+<year>1974</year>, <volume>249</volume> (<issue>5460</issue>), <fpage>810</fpage>–<lpage>812</lpage>. <pub-id pub-id-type="doi">10.1038/249810a0</pub-id>.</mixed-citation></ref><ref id="ref76"><mixed-citation publication-type="journal" id="cit76"><name name-style="western"><surname>Farman</surname><given-names>J.
+C.</given-names></name>; <name name-style="western"><surname>Gardiner</surname><given-names>B. G.</given-names></name>; <name name-style="western"><surname>Shanklin</surname><given-names>J. D.</given-names></name>
+<article-title>Large Losses of Total Ozone in Antarctica
+Reveal Seasonal ClOx/NOx Interaction</article-title>. <source>Nature</source>
+<year>1985</year>, <volume>315</volume> (<issue>6016</issue>), <fpage>207</fpage>–<lpage>210</lpage>. <pub-id pub-id-type="doi">10.1038/315207a0</pub-id>.</mixed-citation></ref><ref id="ref77"><mixed-citation publication-type="journal" id="cit77"><name name-style="western"><surname>Allen</surname><given-names>M.</given-names></name>
+<article-title>Planetary
+Boundaries: Tangible Targets Are Critical</article-title>. <source>Nat.
+Clim Chang</source>
+<year>2009</year>, <volume>1</volume> (<issue>910</issue>), <fpage>114</fpage>–<lpage>115</lpage>. <pub-id pub-id-type="doi">10.1038/climate.2009.95</pub-id>.</mixed-citation></ref><ref id="ref78"><mixed-citation publication-type="weblink" id="cit78"><person-group><collab>Ozone Secretariat</collab></person-group>. <source>Handbook
+for the Montreal Protocol on Substances That Deplete the Ozone Layer</source>, <edition>14</edition>th ed.; <year>2020</year>; pp <fpage>1</fpage>–<lpage>960</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://ozone.unep.org/sites/default/files/Handbooks/MP-Handbook-2020-English.pdf">https://ozone.unep.org/sites/default/files/Handbooks/MP-Handbook-2020-English.pdf</uri> (accessed 2024–10–13).</mixed-citation></ref><ref id="ref79"><mixed-citation publication-type="book" id="cit79"><person-group person-group-type="allauthors"><name name-style="western"><surname>Falkner</surname><given-names>R.</given-names></name></person-group><article-title>The Business of
+Ozone Layer Protection: Corporate Power in Regime Evolution</article-title>. In <source>The Business of Global Environmental Governance. Global
+environmental accord: strategies for sustainability and institutional
+innovation</source>; <person-group person-group-type="editor"><name name-style="western"><surname>Levy</surname><given-names>D. L.</given-names></name>, <name name-style="western"><surname>Newell</surname><given-names>P. J.</given-names></name></person-group>, Eds.; <publisher-name>MIT Press</publisher-name>: <publisher-loc>Cambridge, MA</publisher-loc>, <year>2005</year>; pp <fpage>105</fpage>–<lpage>134</lpage>.</mixed-citation></ref><ref id="ref80"><mixed-citation publication-type="weblink" id="cit80"><source>Regulation (EU) No 517/2014
+of the European Parliament and of the
+Council of 16 April 2014 on Fluorinated Greenhouse Gases and Repealing
+Regulation (EC) No 842/2006</source>; <publisher-name>European Parliament,
+Council of the European Union</publisher-name>, <year>2014</year>;
+pp <fpage>195</fpage>–<lpage>230</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://eur-lex.europa.eu/legal-content/en/ALL/?uri=CELEX:32014R0517">https://eur-lex.europa.eu/legal-content/en/ALL/?uri=CELEX:32014R0517</uri> (accessed 2023–12–06).</mixed-citation></ref><ref id="ref81"><mixed-citation publication-type="weblink" id="cit81"><person-group person-group-type="allauthors"><name name-style="western"><surname>Behringer</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Heydel</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Gschrey</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Osterheld</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Schwarz</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Warncke</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Freeling</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Nödler</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Wasser</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Henne</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Reimann Empa</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Blepp</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Jörß</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Ludig</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Rüdenauer</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Gartiser</surname><given-names>S.</given-names></name></person-group><source>Persistent Degradation Products of Halogenated
+Refrigerants and Blowing Agents in the Environment: Type, Environmental
+Concentrations, and Fate with Particular Regard to New Halogenated
+Substitutes with Low Global Warming Potential</source>; UBA TEXTE
+73/2021, <year>2021</year>; pp <fpage>1</fpage>–<lpage>259</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.umweltbundesamt.de/sites/default/files/medien/5750/publikationen/2021-05-06_texte_73-2021_persistent_degradation_products.pdf">https://www.umweltbundesamt.de/sites/default/files/medien/5750/publikationen/2021-05-06_texte_73-2021_persistent_degradation_products.pdf</uri> (accessed 2023–12–06).</mixed-citation></ref><ref id="ref82"><mixed-citation publication-type="journal" id="cit82"><name name-style="western"><surname>Holland</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Khan</surname><given-names>M. A. H.</given-names></name>; <name name-style="western"><surname>Driscoll</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Chhantyal-Pun</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Derwent</surname><given-names>R. G.</given-names></name>; <name name-style="western"><surname>Taatjes</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Orr-Ewing</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Percival</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Shallcross</surname><given-names>D. E.</given-names></name>
+<article-title>Investigation of the Production of
+Trifluoroacetic Acid from Two Halocarbons, HFC-134a and HFO-1234yf
+and Its Fates Using a Global Three-Dimensional Chemical Transport
+Model</article-title>. <source>ACS Earth Space Chem.</source>
+<year>2021</year>, <volume>5</volume> (<issue>4</issue>), <fpage>849</fpage>–<lpage>857</lpage>. <pub-id pub-id-type="doi">10.1021/acsearthspacechem.0c00355</pub-id>.</mixed-citation></ref><ref id="ref83"><mixed-citation publication-type="journal" id="cit83"><name name-style="western"><surname>Xie</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Cui</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhai</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>J.</given-names></name>
+<article-title>Distribution Characteristics of Trifluoroacetic
+Acid in the Environments Surrounding Fluorochemical Production Plants
+in Jinan, China</article-title>. <source>Environmental Science and Pollution
+Research</source>
+<year>2020</year>, <volume>27</volume> (<issue>1</issue>), <fpage>983</fpage>–<lpage>991</lpage>. <pub-id pub-id-type="doi">10.1007/s11356-019-06689-4</pub-id>.<pub-id pub-id-type="pmid">31820231</pub-id>
+</mixed-citation></ref><ref id="ref84"><mixed-citation publication-type="weblink" id="cit84"><person-group person-group-type="allauthors"><name name-style="western"><surname>Horel</surname><given-names>S.</given-names></name></person-group>. <article-title>Record
+Levels
+of “forever Chemicals” Found in One French Village’s
+Water</article-title>. <source>Le Monde</source>. Paris February 7, <year>2024</year>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.lemonde.fr/en/les-decodeurs/article/2024/02/07/record-levels-of-forever-chemicals-found-in-one-french-village-s-water-supply_6502237_8.html">https://www.lemonde.fr/en/les-decodeurs/article/2024/02/07/record-levels-of-forever-chemicals-found-in-one-french-village-s-water-supply_6502237_8.html</uri> (accessed 2024–05–31).</mixed-citation></ref><ref id="ref85"><mixed-citation publication-type="weblink" id="cit85"><person-group><collab>Générations Futures</collab></person-group>. <source>PFAS Contamination Des Eaux Par Des “Polluants Éternels”
+à Salindres</source>, <year>2024</year>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.generations-futures.fr/wp-content/uploads/2024/02/rapport-salindres-pfas.pdf">https://www.generations-futures.fr/wp-content/uploads/2024/02/rapport-salindres-pfas.pdf</uri> (accessed 2024–08–27).</mixed-citation></ref><ref id="ref86"><mixed-citation publication-type="journal" id="cit86"><name name-style="western"><surname>Ellis</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Mabury</surname><given-names>S. A.</given-names></name>
+<article-title>The Aqueous Photolysis of TFM and Related Trifluoromethylphenols.
+An Alternate Source of Trifluoroacetic Acid in the Environment</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2000</year>, <volume>34</volume> (<issue>4</issue>), <fpage>632</fpage>–<lpage>637</lpage>. <pub-id pub-id-type="doi">10.1021/es990422c</pub-id>.</mixed-citation></ref><ref id="ref87"><mixed-citation publication-type="journal" id="cit87"><article-title>Peer Review of the Pesticide Risk
+Assessment of the Active Substance Flurtamone</article-title>. <source>EFSA Journal</source>
+<year>2016</year>, <volume>14</volume> (<issue>6</issue>), <fpage>e04498</fpage><pub-id pub-id-type="doi">10.2903/j.efsa.2016.4498</pub-id>.<pub-id pub-id-type="pmcid">PMC7009922</pub-id><pub-id pub-id-type="pmid">32625641</pub-id></mixed-citation></ref><ref id="ref88"><mixed-citation publication-type="journal" id="cit88"><article-title>Reasoned Opinion on
+the Setting of
+MRLs for Saflufenacil in Various Crops, Considering the Risk Related
+to the Metabolite Trifluoroacetic Acid (TFA)</article-title>. <source>EFSA Journal</source>
+<year>2014</year>, <volume>12</volume> (<issue>2</issue>), <fpage>3585</fpage><pub-id pub-id-type="doi">10.2903/j.efsa.2014.3585</pub-id>.</mixed-citation></ref><ref id="ref89"><mixed-citation publication-type="journal" id="cit89"><name name-style="western"><surname>Joudan</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Gauthier</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Mabury</surname><given-names>S. A.</given-names></name>; <name name-style="western"><surname>Young</surname><given-names>C. J.</given-names></name>
+<article-title>Aqueous
+Leaching
+of Ultrashort-Chain PFAS from (Fluoro)Polymers: Targeted and Nontargeted
+Analysis</article-title>. <source>Environ. Sci. Technol. Lett.</source>
+<year>2024</year>, <volume>11</volume> (<issue>3</issue>), <fpage>237</fpage>–<lpage>242</lpage>. <pub-id pub-id-type="doi">10.1021/acs.estlett.3c00797</pub-id>.</mixed-citation></ref><ref id="ref90"><mixed-citation publication-type="journal" id="cit90"><name name-style="western"><surname>Cui</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Guo</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhai</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>J.</given-names></name>
+<article-title>The Contribution of Fluoropolymer
+Thermolysis to Trifluoroacetic Acid (TFA) in Environmental Media</article-title>. <source>Chemosphere</source>
+<year>2019</year>, <volume>222</volume>, <fpage>637</fpage>–<lpage>644</lpage>. <pub-id pub-id-type="doi">10.1016/j.chemosphere.2019.01.174</pub-id>.<pub-id pub-id-type="pmid">30731384</pub-id>
+</mixed-citation></ref><ref id="ref91"><mixed-citation publication-type="journal" id="cit91"><name name-style="western"><surname>Martin</surname><given-names>J. W.</given-names></name>; <name name-style="western"><surname>Franklin</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Hanson</surname><given-names>M. L.</given-names></name>; <name name-style="western"><surname>Solomon</surname><given-names>K. R.</given-names></name>; <name name-style="western"><surname>Mabury</surname><given-names>S. A.</given-names></name>; <name name-style="western"><surname>Ellis</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Scott</surname><given-names>B. F.</given-names></name>; <name name-style="western"><surname>Muir</surname><given-names>D. C. G.</given-names></name>
+<article-title>Detection of
+Chlorodifluoroacetic Acid in Precipitation: A Possible Product of
+Fluorocarbon Degradation</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2000</year>, <volume>34</volume> (<issue>2</issue>), <fpage>274</fpage>–<lpage>281</lpage>. <pub-id pub-id-type="doi">10.1021/es990935j</pub-id>.</mixed-citation></ref><ref id="ref92"><mixed-citation publication-type="journal" id="cit92"><name name-style="western"><surname>Sun</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Cui</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Guo</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhai</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Zuo</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>J.</given-names></name>
+<article-title>Fluorochemicals
+Biodegradation as a Potential Source of Trifluoroacetic Acid (TFA)
+to the Environment</article-title>. <source>Chemosphere</source>
+<year>2020</year>, <volume>254</volume>, <elocation-id>126894</elocation-id><pub-id pub-id-type="doi">10.1016/j.chemosphere.2020.126894</pub-id>.<pub-id pub-id-type="pmid">32957292</pub-id>
+</mixed-citation></ref><ref id="ref93"><mixed-citation publication-type="journal" id="cit93"><name name-style="western"><surname>Björnsdotter</surname><given-names>M.
+K.</given-names></name>; <name name-style="western"><surname>Yeung</surname><given-names>L. W. Y.</given-names></name>; <name name-style="western"><surname>Kärrman</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Jogsten</surname><given-names>I. E.</given-names></name>
+<article-title>Ultra-Short-Chain
+Perfluoroalkyl Acids Including Trifluoromethane Sulfonic Acid in Water
+Connected to Known and Suspected Point Sources in Sweden</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2019</year>, <volume>53</volume> (<issue>19</issue>), <fpage>11093</fpage>–<lpage>11101</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.9b02211</pub-id>.<pub-id pub-id-type="pmid">31496234</pub-id>
+</mixed-citation></ref><ref id="ref94"><mixed-citation publication-type="journal" id="cit94"><name name-style="western"><surname>Wang</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Chang</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Tian</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>H.</given-names></name>
+<article-title>Per- and Polyfluoroalkyl
+Substances and the Contribution of Unknown Precursors and Short-Chain
+(C2–C3) Perfluoroalkyl Carboxylic Acids at Solid Waste Disposal
+Facilities</article-title>. <source>Sci. Total Environ.</source>
+<year>2020</year>, <volume>705</volume>, <elocation-id>135832</elocation-id><pub-id pub-id-type="doi">10.1016/j.scitotenv.2019.135832</pub-id>.<pub-id pub-id-type="pmid">31831231</pub-id>
+</mixed-citation></ref><ref id="ref95"><mixed-citation publication-type="journal" id="cit95"><name name-style="western"><surname>Tsou</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Antell</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Duan</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Olivares</surname><given-names>C. I.</given-names></name>; <name name-style="western"><surname>Yi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Alvarez-Cohen</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Sedlak</surname><given-names>D. L.</given-names></name>
+<article-title>Improved Total Oxidizable Precursor
+Assay for Quantifying Polyfluorinated Compounds Amenable to Oxidative
+Conversion to Perfluoroalkyl Carboxylic Acids</article-title>. <source>ACS ES&amp;T Water</source>
+<year>2023</year>, <volume>3</volume> (<issue>9</issue>), <fpage>2996</fpage>–<lpage>3003</lpage>. <pub-id pub-id-type="doi">10.1021/acsestwater.3c00224</pub-id>.</mixed-citation></ref><ref id="ref96"><mixed-citation publication-type="weblink" id="cit96"><person-group person-group-type="allauthors"><name name-style="western"><surname>Adlunger</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Anke</surname><given-names>J.
+M.</given-names></name>; <name name-style="western"><surname>Bachem</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Banning</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Biegel-Engler</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Blondzik</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Braun</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Eckhardt</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Gildemeister</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Hilliges</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Hoffmann</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Jentzsch</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Klitzke</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kuckelkorn</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Martens</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Müller</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Pickl</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Pirntke</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Rechenberg</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Sättler</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Schmidt</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Speichert</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Warnke</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Wehner</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wischer</surname><given-names>R.</given-names></name></person-group><source>Reducing the Input of Chemicals into
+Waters: Trifluoroacetate (TFA) as a Persistent and Mobile Substance
+with Many Sources</source>; <publisher-loc>Dessau-Roßlau, Germany</publisher-loc>, <year>2022</year>; pp <fpage>1</fpage>–<lpage>52</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.umweltbundesamt.de/en/publikationen/reducing-the-input-of-chemicals-into-waters">https://www.umweltbundesamt.de/en/publikationen/reducing-the-input-of-chemicals-into-waters</uri> (accessed 2024–06–03).</mixed-citation></ref><ref id="ref97"><mixed-citation publication-type="journal" id="cit97"><name name-style="western"><surname>Joudan</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>De Silva</surname><given-names>A. O.</given-names></name>; <name name-style="western"><surname>Young</surname><given-names>C. J.</given-names></name>
+<article-title>Insufficient Evidence for the Existence
+of Natural Trifluoroacetic Acid</article-title>. <source>Environ. Sci.
+Process Impacts</source>
+<year>2021</year>, <volume>23</volume> (<issue>11</issue>), <fpage>1641</fpage>–<lpage>1649</lpage>. <pub-id pub-id-type="doi">10.1039/D1EM00306B</pub-id>.<pub-id pub-id-type="pmid">34693963</pub-id>
+</mixed-citation></ref><ref id="ref98"><mixed-citation publication-type="journal" id="cit98"><name name-style="western"><surname>Ellis</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Mabury</surname><given-names>S. A.</given-names></name>; <name name-style="western"><surname>Martin</surname><given-names>J. W.</given-names></name>; <name name-style="western"><surname>Muir</surname><given-names>D. C. G.</given-names></name>
+<article-title>Thermolysis of
+Fluoropolymers as a Potential Source of Halogenated Organic Acids
+in the Environment</article-title>. <source>Nature</source>
+<year>2001</year>, <volume>412</volume> (<issue>6844</issue>), <fpage>321</fpage>–<lpage>324</lpage>. <pub-id pub-id-type="doi">10.1038/35085548</pub-id>.<pub-id pub-id-type="pmid">11460160</pub-id>
+</mixed-citation></ref><ref id="ref99"><mixed-citation publication-type="journal" id="cit99"><name name-style="western"><surname>Duchesne</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Brown</surname><given-names>J. K.</given-names></name>; <name name-style="western"><surname>Patch</surname><given-names>D. J.</given-names></name>; <name name-style="western"><surname>Major</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Weber</surname><given-names>K. P.</given-names></name>; <name name-style="western"><surname>Gerhard</surname><given-names>J. I.</given-names></name>
+<article-title>Remediation of PFAS-Contaminated
+Soil and Granular
+Activated Carbon by Smoldering Combustion</article-title>. <source>Environ.
+Sci. Technol.</source>
+<year>2020</year>, <volume>54</volume> (<issue>19</issue>), <fpage>12631</fpage>–<lpage>12640</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.0c03058</pub-id>.<pub-id pub-id-type="pmid">32822535</pub-id>
+</mixed-citation></ref><ref id="ref100"><mixed-citation publication-type="journal" id="cit100"><name name-style="western"><surname>Trang</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Xue</surname><given-names>X.-S.</given-names></name>; <name name-style="western"><surname>Ateia</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Houk</surname><given-names>K. N.</given-names></name>; <name name-style="western"><surname>Dichtel</surname><given-names>W. R.</given-names></name>
+<article-title>Low-Temperature Mineralization of
+Perfluorocarboxylic Acids</article-title>. <source>Science (1979)</source>
+<year>2022</year>, <volume>377</volume> (<issue>6608</issue>), <fpage>839</fpage>–<lpage>845</lpage>. <pub-id pub-id-type="doi">10.1126/science.abm8868</pub-id>.<pub-id pub-id-type="pmid">35981038</pub-id></mixed-citation></ref><ref id="ref101"><mixed-citation publication-type="journal" id="cit101"><name name-style="western"><surname>Nödler</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Scheurer</surname><given-names>M.</given-names></name>
+<article-title>Substances from Multiple Sources
+(SMS): The Presence of Multiple Primary and Secondary Sources of Persistent
+and Mobile Organic Contaminants Is an Upcoming Challenge for the Drinking
+Water Sector and Regulatory Frameworks</article-title>. <source>Environ.
+Sci. Technol.</source>
+<year>2019</year>, <volume>53</volume> (<issue>19</issue>), <fpage>11061</fpage>–<lpage>11062</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.9b05168</pub-id>.<pub-id pub-id-type="pmid">31503461</pub-id>
+</mixed-citation></ref><ref id="ref102"><mixed-citation publication-type="weblink" id="cit102"><person-group><collab>ECHA</collab></person-group>. <source>Registry of CLH intentions
+until outcome - Trifluoroacetic acid</source>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://echa.europa.eu/de/registry-of-clh-intentions-until-outcome/-/dislist/details/0b0236e188e6e587">https://echa.europa.eu/de/registry-of-clh-intentions-until-outcome/-/dislist/details/0b0236e188e6e587</uri> (accessed <year>2024</year>–05–15).</mixed-citation></ref><ref id="ref103"><mixed-citation publication-type="weblink" id="cit103"><person-group><collab>ECHA</collab></person-group>. <source>Registry of CLH intentions
+until outcome - sodium trifluoroacetate and other inorganic salts
+of trifluoroacetic acid</source>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://echa.europa.eu/registry-of-clh-intentions-until-outcome/-/dislist/details/0b0236e188e8d4b8">https://echa.europa.eu/registry-of-clh-intentions-until-outcome/-/dislist/details/0b0236e188e8d4b8</uri> (accessed <year>2024</year>–08–12).</mixed-citation></ref><ref id="ref104"><mixed-citation publication-type="weblink" id="cit104"><person-group><collab>Umweltbundesamt (UBA)</collab></person-group>. <source>Ableitung
+Eines Gesundheitlichen Leitwertes Für Trifluoressigsäure
+(TFA)</source>; <year>2020</year>; pp <fpage>1</fpage>–<lpage>6</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.umweltbundesamt.de/sites/default/files/medien/421/dokumente/ableitung_eines_gesundheitlichen_leitwertes_fuer_trifluoressigsaeure_fuer_uba-homepage.pdf">https://www.umweltbundesamt.de/sites/default/files/medien/421/dokumente/ableitung_eines_gesundheitlichen_leitwertes_fuer_trifluoressigsaeure_fuer_uba-homepage.pdf</uri> (accessed 2023–12–20).</mixed-citation></ref><ref id="ref105"><mixed-citation publication-type="weblink" id="cit105"><person-group><collab>RIVM</collab></person-group>. <source>RIVM-VSP Advies 14434A02
+– Drinkwaterrichtwaarde Voor Trifluorazijnzuur</source>; <year>2023</year>; pp <fpage>1</fpage>–<lpage>47</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.rivm.nl/documenten/bijlage-bij-rivm-brief-aan-ilt-indicatieve-drinkwaterrichtwaarde-trifluorazijnzuur-tfa">https://www.rivm.nl/documenten/bijlage-bij-rivm-brief-aan-ilt-indicatieve-drinkwaterrichtwaarde-trifluorazijnzuur-tfa</uri> (accessed 2024–08–30).</mixed-citation></ref><ref id="ref106"><mixed-citation publication-type="undeclared" id="cit106"><person-group><collab>CLP</collab></person-group>. <source>Harmonised classification
+- Annex VI of Regulation (EC) No 1272/2008 (CLP Regulation) - Trifluoroacetic
+acid</source>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://echa.europa.eu/de/information-on-chemicals/cl-inventory-database/-/discli/details/47316">https://echa.europa.eu/de/information-on-chemicals/cl-inventory-database/-/discli/details/47316</uri> (accessed <year>2023</year>–12–19).</mixed-citation></ref><ref id="ref107"><mixed-citation publication-type="undeclared" id="cit107"><person-group><collab>U.S. EPA</collab></person-group>. <source>USEPA ECOTOX database</source>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://cfpub.epa.gov/ecotox/">https://cfpub.epa.gov/ecotox/</uri> (accessed <year>2023</year>–12–15).</mixed-citation></ref><ref id="ref108"><mixed-citation publication-type="weblink" id="cit108"><person-group><collab>European Chemicals Bureau</collab></person-group>. <source>Technical Guidance Document on Risk Assessment, Part II</source>; <publisher-loc>Ispra, Italy</publisher-loc>, <year>2023</year>; pp <fpage>1</fpage>–<lpage>337</lpage>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://echa.europa.eu/documents/10162/987906/tgdpart2_2ed_en.pdf/138b7b71-a069-428e-9036-62f4300b752f">https://echa.europa.eu/documents/10162/987906/tgdpart2_2ed_en.pdf/138b7b71-a069-428e-9036-62f4300b752f</uri> (accessed 2024–05–14).</mixed-citation></ref><ref id="ref109"><mixed-citation publication-type="journal" id="cit109"><name name-style="western"><surname>Hanson</surname><given-names>M. L.</given-names></name>; <name name-style="western"><surname>Madronich</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Solomon</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Sulbaek
+Andersen</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Wallington</surname><given-names>T. J.</given-names></name>
+<article-title>Trifluoroacetic Acid in the Environment:
+Consensus, Gaps, and Next Steps</article-title>. <source>Environ. Toxicol.
+Chem.</source>
+<year>2024</year>, <volume>43</volume> (<issue>10</issue>), <fpage>2091</fpage>–<lpage>2093</lpage>. <pub-id pub-id-type="doi">10.1002/etc.5963</pub-id>.<pub-id pub-id-type="pmid">39078279</pub-id>
+</mixed-citation></ref><ref id="ref110"><mixed-citation publication-type="journal" id="cit110"><name name-style="western"><surname>Madronich</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Sulzberger</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Longstreth</surname><given-names>J. D.</given-names></name>; <name name-style="western"><surname>Schikowski</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Andersen</surname><given-names>M. P. S.</given-names></name>; <name name-style="western"><surname>Solomon</surname><given-names>K. R.</given-names></name>; <name name-style="western"><surname>Wilson</surname><given-names>S. R.</given-names></name>
+<article-title>Changes
+in Tropospheric Air Quality Related to the Protection of Stratospheric
+Ozone in a Changing Climate</article-title>. <source>Photochemical &amp;
+Photobiological Sciences</source>
+<year>2023</year>, <volume>22</volume> (<issue>5</issue>), <fpage>1129</fpage>–<lpage>1176</lpage>. <pub-id pub-id-type="doi">10.1007/s43630-023-00369-6</pub-id>.<pub-id pub-id-type="pmid">37310641</pub-id>
+<pub-id pub-id-type="pmcid">PMC10262938</pub-id></mixed-citation></ref><ref id="ref111"><mixed-citation publication-type="journal" id="cit111"><name name-style="western"><surname>Felizeter</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>McLachlan</surname><given-names>M. S.</given-names></name>; <name name-style="western"><surname>De Voogt</surname><given-names>P.</given-names></name>
+<article-title>Root Uptake and Translocation
+of Perfluorinated Alkyl Acids by Three Hydroponically Grown Crops</article-title>. <source>J. Agric. Food Chem.</source>
+<year>2014</year>, <volume>62</volume> (<issue>15</issue>), <fpage>3334</fpage>–<lpage>3342</lpage>. <pub-id pub-id-type="doi">10.1021/jf500674j</pub-id>.<pub-id pub-id-type="pmid">24646206</pub-id>
+</mixed-citation></ref><ref id="ref112"><mixed-citation publication-type="journal" id="cit112"><name name-style="western"><surname>Felizeter</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>McLachlan</surname><given-names>M. S.</given-names></name>; <name name-style="western"><surname>De Voogt</surname><given-names>P.</given-names></name>
+<article-title>Uptake of Perfluorinated
+Alkyl Acids by Hydroponically Grown Lettuce (Lactuca Sativa)</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2012</year>, <volume>46</volume> (<issue>21</issue>), <fpage>11735</fpage>–<lpage>11743</lpage>. <pub-id pub-id-type="doi">10.1021/es302398u</pub-id>.<pub-id pub-id-type="pmid">23043263</pub-id>
+</mixed-citation></ref><ref id="ref113"><mixed-citation publication-type="journal" id="cit113"><name name-style="western"><surname>Gredelj</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Nicoletto</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Polesello</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Ferrario</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Valsecchi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Lava</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Barausse</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Zanon</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Palmeri</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Guidolin</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Bonato</surname><given-names>M.</given-names></name>
+<article-title>Uptake and
+Translocation of Perfluoroalkyl Acids (PFAAs) in Hydroponically Grown
+Red Chicory (Cichorium Intybus L.): Growth and Developmental Toxicity,
+Comparison with Growth in Soil and Bioavailability Implications</article-title>. <source>Science of The Total Environment</source>
+<year>2020</year>, <volume>720</volume>, <elocation-id>137333</elocation-id><pub-id pub-id-type="doi">10.1016/j.scitotenv.2020.137333</pub-id>.<pub-id pub-id-type="pmid">32146391</pub-id>
+</mixed-citation></ref><ref id="ref114"><mixed-citation publication-type="journal" id="cit114"><name name-style="western"><surname>Hubert</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Arp</surname><given-names>H. P. H.</given-names></name>; <name name-style="western"><surname>Hansen</surname><given-names>M. C.</given-names></name>; <name name-style="western"><surname>Castro</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Meyn</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Asimakopoulos</surname><given-names>A. G.</given-names></name>; <name name-style="western"><surname>Hale</surname><given-names>S. E.</given-names></name>
+<article-title>Influence of Grain
+Size, Organic Carbon and Organic Matter Residue Content on the Sorption
+of per- and Polyfluoroalkyl Substances in Aqueous Film Forming Foam
+Contaminated Soils - Implications for Remediation Using Soil Washing</article-title>. <source>Science of The Total Environment</source>
+<year>2023</year>, <volume>875</volume>, <elocation-id>162668</elocation-id><pub-id pub-id-type="doi">10.1016/j.scitotenv.2023.162668</pub-id>.<pub-id pub-id-type="pmid">36894086</pub-id>
+</mixed-citation></ref><ref id="ref115"><mixed-citation publication-type="journal" id="cit115"><name name-style="western"><surname>Nguyen</surname><given-names>T. M. H.</given-names></name>; <name name-style="western"><surname>Bräunig</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Thompson</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Thompson</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Kabiri</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Navarro</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Kookana</surname><given-names>R. S.</given-names></name>; <name name-style="western"><surname>Grimison</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Barnes</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Higgins</surname><given-names>C. P.</given-names></name>; <name name-style="western"><surname>Mclaughlin</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Mueller</surname><given-names>J. F.</given-names></name>
+<article-title>Influences of Chemical Properties,
+Soil Properties,
+and Solution PH on Soil-Water Partitioning Coefficients of Per- And
+Polyfluoroalkyl Substances (PFASs)</article-title>. <source>Environ.
+Sci. Technol.</source>
+<year>2020</year>, <volume>54</volume> (<issue>24</issue>), <fpage>15883</fpage>–<lpage>15892</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.0c05705</pub-id>.<pub-id pub-id-type="pmid">33249833</pub-id>
+</mixed-citation></ref><ref id="ref116"><mixed-citation publication-type="journal" id="cit116"><name name-style="western"><surname>McLachlan</surname><given-names>M. S.</given-names></name>; <name name-style="western"><surname>Felizeter</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Klein</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kotthoff</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>De Voogt</surname><given-names>P.</given-names></name>
+<article-title>Fate of a Perfluoroalkyl Acid Mixture in an Agricultural
+Soil Studied in Lysimeters</article-title>. <source>Chemosphere</source>
+<year>2019</year>, <volume>223</volume>, <fpage>180</fpage>–<lpage>187</lpage>. <pub-id pub-id-type="doi">10.1016/j.chemosphere.2019.02.012</pub-id>.<pub-id pub-id-type="pmid">30776763</pub-id>
+</mixed-citation></ref><ref id="ref117"><mixed-citation publication-type="journal" id="cit117"><name name-style="western"><surname>Gredelj</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Nicoletto</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Valsecchi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Ferrario</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Polesello</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Lava</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Zanon</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Barausse</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Palmeri</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Guidolin</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Bonato</surname><given-names>M.</given-names></name>
+<article-title>Uptake and
+Translocation of Perfluoroalkyl Acids (PFAA) in Red Chicory (Cichorium
+Intybus L.) under Various Treatments with Pre-Contaminated Soil and
+Irrigation Water</article-title>. <source>Science of The Total Environment</source>
+<year>2020</year>, <volume>708</volume>, <elocation-id>134766</elocation-id><pub-id pub-id-type="doi">10.1016/j.scitotenv.2019.134766</pub-id>.<pub-id pub-id-type="pmid">31791778</pub-id>
+</mixed-citation></ref><ref id="ref118"><mixed-citation publication-type="journal" id="cit118"><name name-style="western"><surname>Xu</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Alizray</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Lammel</surname><given-names>D. R.</given-names></name>; <name name-style="western"><surname>Riedel</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Rillig</surname><given-names>M. C.</given-names></name>
+<article-title>Concentration-Dependent
+Response of Soil Parameters and Functions to Trifluoroacetic Acid</article-title>. <source>Eur. J. Soil Sci.</source>
+<year>2022</year>, <volume>73</volume> (<issue>4</issue>), <elocation-id>e13266</elocation-id><pub-id pub-id-type="doi">10.1111/ejss.13266</pub-id>.</mixed-citation></ref><ref id="ref119"><mixed-citation publication-type="journal" id="cit119"><name name-style="western"><surname>Bott</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Standley</surname><given-names>L. J.</given-names></name>
+<article-title>Incorporation of
+Trifluoroacetate,
+a Hydrofluorocarbon Decomposition Byproduct, by Freshwater Benthic
+Microbial Communities</article-title>. <source>Water Res.</source>
+<year>1999</year>, <volume>33</volume> (<issue>6</issue>), <fpage>1538</fpage>–<lpage>1544</lpage>. <pub-id pub-id-type="doi">10.1016/S0043-1354(98)00359-5</pub-id>.</mixed-citation></ref><ref id="ref120"><mixed-citation publication-type="journal" id="cit120"><name name-style="western"><surname>Lu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Ning</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Kurtén</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Vehkamäki</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>L.</given-names></name>
+<article-title>Atmospheric
+Sulfuric Acid-Dimethylamine Nucleation Enhanced by Trifluoroacetic
+Acid</article-title>. <source>Geophys. Res. Lett.</source>
+<year>2020</year>, <volume>47</volume> (<issue>2</issue>), <elocation-id>e2019GL085627</elocation-id><pub-id pub-id-type="doi">10.1029/2019GL085627</pub-id>.</mixed-citation></ref><ref id="ref121"><mixed-citation publication-type="journal" id="cit121"><name name-style="western"><surname>Liu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Tu</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>X.</given-names></name>
+<article-title>Influence
+of Atmospheric Conditions on the Role of Trifluoroacetic Acid in Atmospheric
+Sulfuric Acid-Dimethylamine Nucleation</article-title>. <source>Atmos
+Chem. Phys.</source>
+<year>2021</year>, <volume>21</volume> (<issue>8</issue>), <fpage>6221</fpage>–<lpage>6230</lpage>. <pub-id pub-id-type="doi">10.5194/acp-21-6221-2021</pub-id>.</mixed-citation></ref><ref id="ref122"><mixed-citation publication-type="journal" id="cit122"><name name-style="western"><surname>Rockström</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Steffen</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Noone</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Persson</surname><given-names>Å.</given-names></name>; <name name-style="western"><surname>Chapin</surname><given-names>F. S.</given-names></name>; <name name-style="western"><surname>Lambin</surname><given-names>E. F.</given-names></name>; <name name-style="western"><surname>Lenton</surname><given-names>T. M.</given-names></name>; <name name-style="western"><surname>Scheffer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Folke</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Schellnhuber</surname><given-names>H. J.</given-names></name>; <name name-style="western"><surname>Nykvist</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>de Wit</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Hughes</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>van der
+Leeuw</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Rodhe</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Sörlin</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Snyder</surname><given-names>P. K.</given-names></name>; <name name-style="western"><surname>Costanza</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Svedin</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Falkenmark</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Karlberg</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Corell</surname><given-names>R. W.</given-names></name>; <name name-style="western"><surname>Fabry</surname><given-names>V. J.</given-names></name>; <name name-style="western"><surname>Hansen</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Walker</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Liverman</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Richardson</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Crutzen</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Foley</surname><given-names>J. A.</given-names></name>
+<article-title>A Safe Operating Space for Humanity</article-title>. <source>Nature</source>
+<year>2009</year>, <volume>461</volume> (<issue>7263</issue>), <fpage>472</fpage>–<lpage>475</lpage>. <pub-id pub-id-type="doi">10.1038/461472a</pub-id>.<pub-id pub-id-type="pmid">19779433</pub-id>
+</mixed-citation></ref><ref id="ref123"><mixed-citation publication-type="journal" id="cit123"><name name-style="western"><surname>Steffen</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Richardson</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Rockström</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Cornell</surname><given-names>S. E.</given-names></name>; <name name-style="western"><surname>Fetzer</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Bennett</surname><given-names>E. M.</given-names></name>; <name name-style="western"><surname>Biggs</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Carpenter</surname><given-names>S. R.</given-names></name>; <name name-style="western"><surname>De Vries</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>De Wit</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Folke</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Gerten</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Heinke</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Mace</surname><given-names>G. M.</given-names></name>; <name name-style="western"><surname>Persson</surname><given-names>L. M.</given-names></name>; <name name-style="western"><surname>Ramanathan</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Reyers</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Sörlin</surname><given-names>S.</given-names></name>
+<article-title>Planetary
+Boundaries: Guiding Human Development on a Changing Planet</article-title>. <source>Science (1979)</source>
+<year>2015</year>, <volume>347</volume> (<issue>6223</issue>), <elocation-id>1259855</elocation-id><pub-id pub-id-type="doi">10.1126/science.1259855</pub-id>.<pub-id pub-id-type="pmid">25592418</pub-id></mixed-citation></ref><ref id="ref124"><mixed-citation publication-type="report" id="cit124"><person-group person-group-type="allauthors"><name name-style="western"><surname>Caldeira</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Farcal</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Garmendia Aguirre</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Mancini</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Tosches</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Amelio</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Rasmussen</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Rauscher</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Riego Sintes</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Sala</surname><given-names>S.</given-names></name></person-group><source>Safe and Sustainable by Design Chemicals
+and Materials - Framework for the Definition of Criteria and Evaluation
+Procedure for Chemicals and Materials</source>; <publisher-name>Publications
+Office of the European Union</publisher-name>, <year>2022</year>;
+pp <fpage>1</fpage>–<lpage>124</lpage>. <pub-id pub-id-type="doi">10.2760/487955</pub-id>.</mixed-citation></ref><ref id="ref125"><mixed-citation publication-type="journal" id="cit125"><name name-style="western"><surname>Roy</surname><given-names>M. A.</given-names></name>; <name name-style="western"><surname>Cousins</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Harriman</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Scheringer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Tickner</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Z.</given-names></name>
+<article-title>Combined Application
+of the Essential-Use
+and Functional Substitution Concepts: Accelerating Safer Alternatives</article-title>. <source>Environ. Sci. Technol.</source>
+<year>2022</year>, <volume>56</volume> (<issue>14</issue>), <fpage>9842</fpage>–<lpage>9846</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.2c03819</pub-id>.<pub-id pub-id-type="pmid">35767679</pub-id>
+</mixed-citation></ref><ref id="ref126"><mixed-citation publication-type="journal" id="cit126"><name name-style="western"><surname>Chirsir</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Palm</surname><given-names>E. H.</given-names></name>; <name name-style="western"><surname>Baskaran</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Schymanski</surname><given-names>E. L.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Wolf</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Hale</surname><given-names>S. E.</given-names></name>; <name name-style="western"><surname>Arp</surname><given-names>H. P. H.</given-names></name>
+<article-title>Grouping
+Strategies for Assessing and Managing Persistent and Mobile Substances</article-title>. <source>Environ. Sci. Eur.</source>
+<year>2024</year>, <volume>36</volume> (<issue>1</issue>), <fpage>102</fpage><pub-id pub-id-type="doi">10.1186/s12302-024-00919-4</pub-id>.<pub-id pub-id-type="pmid">38784824</pub-id>
+<pub-id pub-id-type="pmcid">PMC11108893</pub-id></mixed-citation></ref></ref-list></back></article>
