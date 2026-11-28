@@ -26,7 +26,7 @@ CATS = [
 ]
 
 SOURCES = {
- "review": {"label": "本项目综述 TFA_三氟乙酸研究综述.md", "url": "https://github.com/leonaluo88/tfa-degradation-research", "type": "web"},
+ "review": {"label": "本项目综述 TFA_三氟乙酸研究综述.md", "url": "https://github.com/leonaluo88/for-tfa-research-learning", "type": "web"},
  "quan2026": {"label": "吴可安, 贾晓卿, 卿飞瑶, 权恒道. 三氟乙酸的污染现状、趋势分析及对策. 精细化工 2026, 43(3): 474–485", "url": "https://pure.bit.edu.cn/zh/publications/三氟乙酸的污染现状趋势分析及对策", "type": "web"},
  "arp2024": {"label": "Arp et al. 2024, Environ. Sci. Technol.", "url": "https://doi.org/10.1021/acs.est.4c06189", "type": "web"},
  "ohagan2008": {"label": "O'Hagan 2008, Chem. Soc. Rev. 37:308", "url": "https://doi.org/10.1039/b711844a", "type": "web"},
