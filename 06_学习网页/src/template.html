@@ -119,7 +119,7 @@ textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:8
 /* 其他视图 */
 .wrap{max-width:1180px;margin:0 auto;padding:16px max(2vw,12px) 80px}
 .tip{display:flex;gap:10px;align-items:center;background:color-mix(in srgb,var(--teal) 9%,var(--card));border:1px solid color-mix(in srgb,var(--teal) 30%,var(--line));border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:12px}
-.tip button{margin-left:auto;min-height:28px;padding:2px 10px;font-size:12px}
+.tip button{margin-left:auto;flex:none;white-space:nowrap;min-height:28px;padding:2px 10px;font-size:12px}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
 .filters select{border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:38px;background:var(--card)}
 #mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px}
@@ -169,9 +169,14 @@ kbd{font-family:"JetBrains Mono",monospace;font-size:11px;border:1px solid var(-
 .seg button{border:0;border-radius:0;min-height:32px;font-size:13px;padding:2px 12px}
 .seg button.on{background:var(--teal);color:#fff}
 .cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:8px 0 10px}
-.catc{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;padding:8px 12px;background:var(--card);cursor:pointer;text-align:left;min-height:auto}
+.catc{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;padding:8px 12px;background:var(--card);text-align:left}
+.catc .gt{cursor:pointer;border:0;background:transparent;padding:0;min-height:auto;text-align:left;display:block;width:100%}
 .catc.on{outline:2px solid var(--c);outline-offset:1px}
-.catc b{display:block;font-size:15px}.catc span{font-size:12.5px;color:var(--mute)}
+.catc b{display:block;font-size:15px}.catc>span{font-size:12.5px;color:var(--mute)}
+.clus{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.clus button{min-height:28px;padding:1px 10px;font-size:12.5px;border-radius:999px;border-color:color-mix(in srgb,var(--c) 45%,var(--line))}
+.clus button.on{background:var(--c);color:#fff;border-color:var(--c)}
+.plist tr.sgrp th{background:var(--soft);font-size:13.5px;font-weight:600}
 .cathead{font-size:12px;font-weight:600;color:var(--mute);margin:12px 4px 6px;display:flex;align-items:center;gap:6px}
 .cathead:first-child{margin-top:0}
 .plist tr.grp th{background:transparent;border-bottom:2px solid var(--c);color:var(--ink);font-size:15px;padding-top:16px}
@@ -213,7 +218,7 @@ window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$
   <p class="small" style="margin:0 0 8px">箭头从前置指向后续；实线表示必须先学，虚线表示只用到其中一个概念。点一个知识点，亮出它的全部前置和后续；金色描边表示已勾选掌握。</p>
   <div class="cats" id="cats"></div>
   <div class="maptools"><input id="ptsearch" list="ptlist" placeholder="搜索知识点，回车定位" aria-label="搜索知识点"><datalist id="ptlist"></datalist>
-   <span class="small">着色：</span><span class="seg"><button data-color="mod">按模块</button><button data-color="cat">按大类</button></span></div>
+   <span class="small">着色：</span><span class="seg"><button data-color="mod">按模块</button><button data-color="cat">按大类</button><button data-color="cluster">按能力簇</button></span></div>
   <div class="legend" id="legend"></div>
   <div id="mapgrid">
    <div id="topobox"><div class="ctrl"><button id="zin">放大</button><button id="zout">缩小</button><button id="zfit">看全图</button></div><!--__SVG__--></div>
@@ -256,6 +261,7 @@ const Qm=Object.fromEntries(D.questions.map(q=>[q.id,q]));
 const Lm=Object.fromEntries(D.lessons.map(l=>[l.id,l]));
 const Mm=Object.fromEntries(D.modules.map(m=>[m.id,m]));
 const Cm=Object.fromEntries(D.cats.map(c=>[c.id,c]));
+const Km=Object.fromEntries(D.clusters.map(c=>[c.id,c]));
 const blank=()=>({mq:{},sd:{},pc:{},time:{},ans:{},hint:{},tips:{},timerOpen:false,units:{},paused:false,cur:'L0',curStep:0,colorBy:'mod'});
 let S=blank();
 try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(blank(),JSON.parse(r))}catch(e){}
@@ -412,10 +418,11 @@ function initMap(){
  $('#ptsearch').addEventListener('keydown',e=>{if(e.key!=='Enter')return;const v=e.target.value.trim();const m=v.match(/^#(\d+)/);let p=m?D.points.find(x=>x.no===+m[1]):D.points.find(x=>x.title.includes(v)||x.full.includes(v));if(p)location.hash='pt-'+p.id;else toast('没有找到这个知识点')});
  document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('[data-color]');if(!b)return;S.colorBy=b.dataset.color;save();paintColors();renderLegend()});
 }
-let catFilter=null;
-function paintColors(){svg.querySelectorAll('g.node').forEach(n=>{const p=P[n.dataset.id];const c=S.colorBy==='cat'?Cm[p.cat].color:n.dataset.fill;const sh=n.querySelector('polygon,path');if(sh)sh.setAttribute('fill',c);n.classList.toggle('dim',!!catFilter&&p.cat!==catFilter)});
+let catFilter=null;// {t:'cat'|'cluster', id}
+const inFilter=p=>!catFilter||(catFilter.t==='cat'?p.cat===catFilter.id:p.cluster===catFilter.id);
+function paintColors(){svg.querySelectorAll('g.node').forEach(n=>{const p=P[n.dataset.id];const c=S.colorBy==='cat'?Cm[p.cat].color:S.colorBy==='cluster'?Km[p.cluster].color:n.dataset.fill;const sh=n.querySelector('polygon,path');if(sh)sh.setAttribute('fill',c);n.classList.toggle('dim',!inFilter(p))});
  $$('.seg button').forEach(b=>b.classList.toggle('on',b.dataset.color===S.colorBy))}
-function renderLegend(){$('#legend').innerHTML=S.colorBy==='cat'?D.cats.map(c=>`<span><span class="dot" style="background:${c.color}"></span>${esc(c.name)}</span>`).join(''):D.modules.map(m=>`<span><span class="dot" style="background:${m.color}"></span>${esc(m.name)}</span>`).join('')}
+function renderLegend(){$('#legend').innerHTML=S.colorBy==='cluster'?D.clusters.map(c=>`<span><span class="dot" style="background:${c.color}"></span>${esc(c.name)}</span>`).join(''):S.colorBy==='cat'?D.cats.map(c=>`<span><span class="dot" style="background:${c.color}"></span>${esc(c.name)}</span>`).join(''):D.modules.map(m=>`<span><span class="dot" style="background:${m.color}"></span>${esc(m.name)}</span>`).join('')}
 function centerOn(id){const n=svg.querySelector('#n_'+CSS.escape(id));if(!n)return;const r=n.getBoundingClientRect(),s=svg.getBoundingClientRect();if(!s.width)return;
  const k=Math.max(vb[2]/s.width,vb[3]/s.height),ox=(s.width-vb[2]/k)/2,oy=(s.height-vb[3]/k)/2;const ux=vb[0]+(r.left+r.width/2-s.left-ox)*k,uy=vb[1]+(r.top+r.height/2-s.top-oy)*k;
  const w=Math.min(vb0[2],vb0[2]*0.55),h=w*(s.height/s.width);vb=[ux-w/2,uy-h/2,w,h];svg.setAttribute('viewBox',vb.join(' '))}
@@ -432,7 +439,7 @@ function selectPt(id){
  const where=(p.where||[]).map(([l,i])=>`<a href="#lesson-${l}-${i}">${D.lesson_label[l]} 第 ${i+1} 步</a>`);
  const together=[...new Set((p.where||[]).flatMap(([l,i])=>Lm[l].steps[i].points).filter(x=>x!==id))];
  const jump=(p.where||[]).length?`<button class="pri jump" onclick="location.hash='lesson-${p.where[0][0]}-${p.where[0][1]}'">去课堂学这个知识点</button>`:'<p class="small">这个知识点的课堂下一批生成。</p>';
- $('#panel').innerHTML=`<div class="small"><span class="dot" style="display:inline-block;background:${Cm[p.cat].color}"></span> ${esc(Cm[p.cat].name)} · #${p.no} · ${esc(Mm[p.module].name)}</div><h3 style="font-size:18px;margin:4px 0 8px">${esc(p.title)}</h3><p style="margin:0 0 8px">${esc(p.full)}</p>
+ $('#panel').innerHTML=`<div class="small"><span class="dot" style="display:inline-block;background:${Cm[p.cat].color}"></span> ${esc(Cm[p.cat].name)} › ${esc(Km[p.cluster].name)} · #${p.no} · ${esc(Mm[p.module].name)}</div><h3 style="font-size:18px;margin:4px 0 8px">${esc(p.title)}</h3><p style="margin:0 0 8px">${esc(p.full)}</p>
  <p style="margin:0 0 8px"><b>掌握标准：</b>${esc(p.mastery)}</p>
  <p style="margin:0 0 8px"><b>直接前置：</b>${p.pre.length?p.pre.map(e=>ptag(e.id)+(e.kind==='soft'?'<span class="small">（只用到：'+esc(e.why||'部分概念')+'）</span>':'')).join('、'):'无'}</p>
  <p style="margin:0 0 8px"><b>在课堂里：</b>${where.length?where.join('、'):'<span class="small">下一批生成</span>'}</p>
@@ -445,14 +452,16 @@ document.addEventListener('change',e=>{const c=e.target.closest('[data-pc]');if(
 
 function renderPlist(){
  const row=p=>`<tr><td><input type="checkbox" data-pc="${p.id}" ${S.pc[p.id]?'checked':''} aria-label="掌握 ${esc(p.title)}"></td><td class="nw mono">${p.no}</td><td class="nw"><span class="dot" style="display:inline-block;background:${Mm[p.module].color}"></span> ${esc(Mm[p.module].name)}</td><td><a href="#pt-${p.id}" class="ptlink">${esc(p.title)}</a><div class="small">${esc(p.full)}</div></td><td class="nw">${p.pre.map(e=>P[e.id].no).join(', ')||'—'}</td><td class="nw">${(p.where||[]).length?`<a href="#lesson-${p.where[0][0]}-${p.where[0][1]}">${D.lesson_label[p.where[0][0]]}</a>`:'<span class="small">待生成</span>'}</td></tr>`;
- $('#plistbox').innerHTML=`<table class="plist"><tr><th>掌握</th><th>编号</th><th>模块</th><th>知识点</th><th>前置</th><th>课堂</th></tr>${D.cats.filter(c=>!catFilter||c.id===catFilter).map(c=>`<tr class="grp" style="--c:${c.color}"><th colspan="6">${esc(c.name)}　<span class="small">${esc(c.desc)}</span></th></tr>`+D.points.filter(p=>p.cat===c.id).map(row).join('')).join('')}</table>`}
-function renderCats(){$('#cats').innerHTML=D.cats.map(c=>{const ps=D.points.filter(p=>p.cat===c.id);const m=ps.filter(p=>S.pc[p.id]).length;return `<button class="catc ${catFilter===c.id?'on':''}" style="--c:${c.color}" data-cat="${c.id}"><b>${esc(c.name)} · ${ps.length} 个</b><span>${esc(c.desc)}${m?`（已掌握 ${m}）`:''}</span></button>`}).join('')}
+ $('#plistbox').innerHTML=`<table class="plist"><tr><th>掌握</th><th>编号</th><th>模块</th><th>知识点</th><th>前置</th><th>课堂</th></tr>${D.cats.map(c=>{const ks=D.clusters.filter(k=>k.cat===c.id).map(k=>{const ps=D.points.filter(p=>p.cluster===k.id&&inFilter(p));return ps.length?`<tr class="sgrp"><th colspan="6"><span class="dot" style="display:inline-block;background:${k.color}"></span> ${esc(k.name)}　<span class="small">${esc(k.desc)}</span></th></tr>`+ps.map(row).join(''):''}).join('');return ks?`<tr class="grp" style="--c:${c.color}"><th colspan="6">${esc(c.name)}　<span class="small">${esc(c.desc)}</span></th></tr>`+ks:''}).join('')}</table>`}
+function renderCats(){$('#cats').innerHTML=D.cats.map(c=>{const ps=D.points.filter(p=>p.cat===c.id);const m=ps.filter(p=>S.pc[p.id]).length;
+ const cl=D.clusters.filter(k=>k.cat===c.id).map(k=>{const n=D.points.filter(p=>p.cluster===k.id).length;return `<button style="--c:${k.color}" class="${catFilter&&catFilter.t==='cluster'&&catFilter.id===k.id?'on':''}" data-clu="${k.id}" title="${esc(k.desc)}">${esc(k.name)} · ${n}</button>`}).join('');
+ return `<div class="catc ${catFilter&&catFilter.t==='cat'&&catFilter.id===c.id?'on':''}" style="--c:${c.color}"><button class="gt" data-cat="${c.id}"><b>${esc(c.name)} · ${ps.length} 个${m?`（已掌握 ${m}）`:''}</b><span class="small">${esc(c.desc)}</span></button><div class="clus">${cl}</div></div>`}).join('')}
 function renderMapStatic(){
  renderLegend();renderCats();
  $('#story').innerHTML=D.storyline.map(s=>`<li><b>${esc(Mm[s.from].name)} → ${esc(Mm[s.to].name)}</b>：${esc(s.why)}</li>`).join('');
- $('#tipmap').innerHTML=S.tips.map?'':`<div class="tip">这是整门课的知识点网络，共 ${D.points.length} 个知识点，分为四个能力大类（上方卡片，点一下只看这一类）。颜色默认代表模块，可切换为按大类着色。点任意知识点，右侧显示简介和"去课堂学这个知识点"；也可以用搜索框按编号或名称定位。<button data-tipclose3="map">知道了</button></div>`;
+ $('#tipmap').innerHTML=S.tips.map?'':`<div class="tip">这是整门课的知识点网络，共 ${D.points.length} 个知识点，按"学完获得什么能力"聚成 ${D.clusters.length} 个能力簇，再归入 ${D.cats.length} 个大类（上方卡片：点大类或能力簇只看这一部分，再点取消）。颜色默认代表模块，可切换为按大类或按能力簇着色。点任意知识点，右侧显示简介和"去课堂学这个知识点"；也可以用搜索框按编号或名称定位。<button data-tipclose3="map">知道了</button></div>`;
  renderPlist()}
-$('#cats').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;catFilter=catFilter===b.dataset.cat?null:b.dataset.cat;renderCats();clearSel();paintColors();renderPlist()});
+$('#cats').addEventListener('click',e=>{const k=e.target.closest('[data-clu]'),b=e.target.closest('[data-cat]');if(!k&&!b)return;const nf=k?{t:'cluster',id:k.dataset.clu}:{t:'cat',id:b.dataset.cat};catFilter=(catFilter&&catFilter.t===nf.t&&catFilter.id===nf.id)?null:nf;renderCats();clearSel();paintColors();renderPlist()});
 $('#mapwrap').addEventListener('click',e=>{const tc=e.target.closest('[data-tipclose3]');if(tc){S.tips.map=1;save();tc.parentElement.remove()}});
 // ---------- 学习路径 ----------
 function renderRoute(){

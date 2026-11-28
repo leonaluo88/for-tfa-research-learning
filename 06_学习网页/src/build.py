@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import json, re, subprocess, sys, os, datetime
 sys.path.insert(0, os.path.dirname(__file__))
-from c_points import COURSE, MODULES, SOURCES, POINTS, STORYLINE, GLOSSARY, ROUTE, CATS
+from c_points import COURSE, MODULES, SOURCES, POINTS, STORYLINE, GLOSSARY, ROUTE, CATS, CLUSTERS
 from c_lessons1 import L0, L1, L2, L3
 from c_lessons2 import L4, L5, LR2
 from c_questions import Q
@@ -108,10 +108,10 @@ svg = re.sub(r'<svg width="[^"]+" height="[^"]+"', '<svg id="topo"', svg, count=
 svg = re.sub(r'<!--.*?-->', '', svg, flags=re.S)
 
 # --- course.json
-course = {"course": COURSE, "cats": CATS, "modules": MODULES, "sources": SOURCES, "points": POINTS, "storyline": STORYLINE,
+course = {"course": COURSE, "cats": CATS, "clusters": CLUSTERS, "modules": MODULES, "sources": SOURCES, "points": POINTS, "storyline": STORYLINE,
           "lessons": LESSONS, "lesson_label": LESSON_LABEL, "units": UNITS, "questions": Q,
           "glossary": [{"zh": a, "en": b, "def": c} for a, b, c in GLOSSARY], "route": ROUTE,
-          "changelog": [{"date": "2026-11-29", "summary": "第一批：全路线拓扑图 + 第 0–5 课 + 方向 2 专题"}, {"date": "2026-11-29", "summary": "更新：知识点按四个能力大类归类（基础知识 / 专精方向知识 / 研究方法 / 读文献能力），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 %d 个知识点、%d 道题" % (len(POINTS), len(Q))}],
+          "changelog": [{"date": "2026-11-29", "summary": "第一批：全路线拓扑图 + 第 0–5 课 + 方向 2 专题"}, {"date": "2026-11-29", "summary": "更新：知识点按两层能力聚类归类（8 个能力簇，归入基础知识 / 专精方向知识 / 研究方法 / 读文献能力 4 个大类），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 %d 个知识点、%d 道题" % (len(POINTS), len(Q))}],
           "course_notes": [{"date": "2026-11-29", "note": "学习者化学基础薄弱：先讲直觉与日常类比，每个化学术语首次出现时解释；研究方向 2（水相 Cu–LMCT）为重点，后续批次的讲解尽量与方向 2 建立联系。"}]}
 os.makedirs("site/data", exist_ok=True)
 json.dump(course, open("site/data/course.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

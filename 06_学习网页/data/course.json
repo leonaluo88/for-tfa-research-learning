@@ -11,25 +11,83 @@
    "id": "base",
    "name": "基础知识",
    "color": "#2f6fb0",
-   "desc": "化学语言、有机氟化学、TFA 环境科学、降解化学原理：所有方向都要用的地基"
+   "desc": "所有方向都要用的地基：化学语言、TFA 问题本身、C–F 与降解机理"
   },
   {
    "id": "spec",
    "name": "专精方向知识",
    "color": "#c2185b",
-   "desc": "各类降解方法的现状与局限，以及研究方向 2（水相 Cu–LMCT）的专门知识"
+   "desc": "领域里各条技术路线的现状，以及研究方向 2 的专门知识"
   },
   {
    "id": "method",
    "name": "研究方法",
    "color": "#6d4fb3",
-   "desc": "实验设计、分析检测、数据处理、评价指标与研究计划"
+   "desc": "动手做实验、测得准、算得对，以及把想法变成研究计划"
   },
   {
    "id": "lit",
    "name": "读文献能力",
    "color": "#a0721c",
-   "desc": "检索与管理文献、读懂论文结构、判断证据强度、精读与对比"
+   "desc": "找得到、读得懂、判得准、记得住"
+  }
+ ],
+ "clusters": [
+  {
+   "id": "c-chem",
+   "cat": "base",
+   "name": "化学语言",
+   "color": "#3a7ca5",
+   "desc": "电负性、键能、酸碱、氧化还原、自由基、动力学、配位与光：读懂任何一篇论文的词汇表"
+  },
+  {
+   "id": "c-tfa",
+   "cat": "base",
+   "name": "认识 TFA 这个问题",
+   "color": "#5b8fb9",
+   "desc": "TFA 是什么、从哪来、到哪去、有多大危害：研究动机和论文引言"
+  },
+  {
+   "id": "c-mech",
+   "cat": "base",
+   "name": "C–F 与降解机理",
+   "color": "#1f5f8b",
+   "desc": "为什么难拆、能从哪里拆、拆开后氟去了哪里"
+  },
+  {
+   "id": "c-tech",
+   "cat": "spec",
+   "name": "技术路线全景",
+   "color": "#d6457a",
+   "desc": "生物、水合电子、电化学、电子束、水热、光化学、分离浓缩：各自做到哪一步、卡在哪里"
+  },
+  {
+   "id": "c-r2",
+   "cat": "spec",
+   "name": "方向 2：水相 Cu–LMCT",
+   "color": "#a3104a",
+   "desc": "Guo 2025 体系、铜循环、水相失活的原因、先例与四条路线"
+  },
+  {
+   "id": "c-measure",
+   "cat": "method",
+   "name": "实验与测量",
+   "color": "#7f63c4",
+   "desc": "动力学与量子产率、F⁻/¹⁹F NMR/LC-MS/GC-MS、氟平衡、HF 安全、数据拟合"
+  },
+  {
+   "id": "c-design",
+   "cat": "method",
+   "name": "研究设计",
+   "color": "#553a99",
+   "desc": "评价指标、实验方案、风险与退路、找空白写计划"
+  },
+  {
+   "id": "c-lit",
+   "cat": "lit",
+   "name": "文献获取与研读",
+   "color": "#a0721c",
+   "desc": "检索管理、论文结构、证据强度、精读表、跨论文对比"
   }
  ],
  "modules": [
@@ -210,6 +268,7 @@
    ],
    "status": "active",
    "lesson": "L0",
+   "cluster": "c-tfa",
    "cat": "base",
    "no": 1,
    "where": [
@@ -242,6 +301,7 @@
    ],
    "status": "active",
    "lesson": "L0",
+   "cluster": "c-tfa",
    "cat": "base",
    "no": 2,
    "where": [
@@ -271,6 +331,7 @@
    ],
    "status": "active",
    "lesson": "L0",
+   "cluster": "c-tfa",
    "cat": "base",
    "no": 3,
    "where": [
@@ -307,6 +368,7 @@
    ],
    "status": "active",
    "lesson": "L0",
+   "cluster": "c-tfa",
    "cat": "base",
    "no": 4,
    "where": [
@@ -334,6 +396,7 @@
    ],
    "status": "active",
    "lesson": "L1",
+   "cluster": "c-chem",
    "cat": "base",
    "no": 5,
    "where": [
@@ -371,6 +434,7 @@
    ],
    "status": "active",
    "lesson": "L1",
+   "cluster": "c-chem",
    "cat": "base",
    "no": 6,
    "where": [
@@ -402,6 +466,7 @@
    ],
    "status": "active",
    "lesson": "L1",
+   "cluster": "c-chem",
    "cat": "base",
    "no": 7,
    "where": [
@@ -430,6 +495,7 @@
    ],
    "status": "active",
    "lesson": "L2",
+   "cluster": "c-chem",
    "cat": "base",
    "no": 8,
    "where": [
@@ -462,6 +528,7 @@
    ],
    "status": "active",
    "lesson": "L2",
+   "cluster": "c-chem",
    "cat": "base",
    "no": 9,
    "where": [
@@ -491,6 +558,7 @@
    ],
    "status": "active",
    "lesson": "L2",
+   "cluster": "c-chem",
    "cat": "base",
    "no": 10,
    "where": [
@@ -515,6 +583,7 @@
    ],
    "status": "active",
    "lesson": "L2",
+   "cluster": "c-chem",
    "cat": "base",
    "no": 11,
    "where": [
@@ -545,6 +614,7 @@
    ],
    "status": "active",
    "lesson": "L3",
+   "cluster": "c-chem",
    "cat": "base",
    "no": 12,
    "where": [
@@ -578,6 +648,7 @@
    ],
    "status": "active",
    "lesson": "L3",
+   "cluster": "c-chem",
    "cat": "base",
    "no": 13,
    "where": [
@@ -607,6 +678,7 @@
    ],
    "status": "active",
    "lesson": "L3",
+   "cluster": "c-chem",
    "cat": "base",
    "no": 14,
    "where": [
@@ -640,6 +712,7 @@
    ],
    "status": "active",
    "lesson": "L4",
+   "cluster": "c-mech",
    "cat": "base",
    "no": 15,
    "where": [
@@ -672,6 +745,7 @@
    ],
    "status": "active",
    "lesson": "L4",
+   "cluster": "c-mech",
    "cat": "base",
    "no": 16,
    "where": [
@@ -708,6 +782,7 @@
    ],
    "status": "active",
    "lesson": "L4",
+   "cluster": "c-mech",
    "cat": "base",
    "no": 17,
    "where": [
@@ -745,6 +820,7 @@
    ],
    "status": "active",
    "lesson": "L4",
+   "cluster": "c-mech",
    "cat": "base",
    "no": 18,
    "where": [
@@ -781,6 +857,7 @@
    ],
    "status": "active",
    "lesson": "L4",
+   "cluster": "c-tfa",
    "cat": "base",
    "no": 19,
    "where": [
@@ -813,6 +890,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-tfa",
    "cat": "base",
    "no": 20,
    "where": []
@@ -844,6 +922,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-tfa",
    "cat": "base",
    "no": 21,
    "where": []
@@ -873,6 +952,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-tfa",
    "cat": "base",
    "no": 22,
    "where": []
@@ -901,6 +981,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-tfa",
    "cat": "base",
    "no": 23,
    "where": []
@@ -932,6 +1013,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-mech",
    "cat": "base",
    "no": 24,
    "where": []
@@ -963,6 +1045,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-mech",
    "cat": "base",
    "no": 25,
    "where": []
@@ -990,6 +1073,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-measure",
    "cat": "method",
    "no": 26,
    "where": []
@@ -1018,7 +1102,8 @@
    ],
    "status": "active",
    "lesson": null,
-   "cat": "base",
+   "cluster": "c-measure",
+   "cat": "method",
    "no": 27,
    "where": []
   },
@@ -1056,6 +1141,7 @@
    ],
    "status": "active",
    "lesson": "L5",
+   "cluster": "c-mech",
    "cat": "base",
    "no": 28,
    "where": [
@@ -1093,6 +1179,7 @@
    ],
    "status": "active",
    "lesson": "L5",
+   "cluster": "c-mech",
    "cat": "base",
    "no": 29,
    "where": [
@@ -1125,6 +1212,7 @@
    ],
    "status": "active",
    "lesson": "L5",
+   "cluster": "c-mech",
    "cat": "base",
    "no": 30,
    "where": [
@@ -1157,6 +1245,7 @@
    ],
    "status": "active",
    "lesson": "L5",
+   "cluster": "c-mech",
    "cat": "base",
    "no": 31,
    "where": [
@@ -1193,6 +1282,7 @@
    ],
    "status": "active",
    "lesson": "L5",
+   "cluster": "c-measure",
    "cat": "method",
    "no": 32,
    "where": [
@@ -1225,6 +1315,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-mech",
    "cat": "base",
    "no": 33,
    "where": []
@@ -1249,6 +1340,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-tech",
    "cat": "spec",
    "no": 34,
    "where": []
@@ -1280,6 +1372,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-tech",
    "cat": "spec",
    "no": 35,
    "where": []
@@ -1304,6 +1397,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-tech",
    "cat": "spec",
    "no": 36,
    "where": []
@@ -1328,6 +1422,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-tech",
    "cat": "spec",
    "no": 37,
    "where": []
@@ -1352,6 +1447,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-tech",
    "cat": "spec",
    "no": 38,
    "where": []
@@ -1380,6 +1476,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cluster": "c-tech",
    "cat": "spec",
    "no": 39,
    "where": [
@@ -1412,6 +1509,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-tech",
    "cat": "spec",
    "no": 40,
    "where": []
@@ -1469,6 +1567,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-lit",
    "cat": "lit",
    "no": 41,
    "where": []
@@ -1493,6 +1592,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-measure",
    "cat": "method",
    "no": 42,
    "where": []
@@ -1517,6 +1617,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-measure",
    "cat": "method",
    "no": 43,
    "where": []
@@ -1541,6 +1642,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-measure",
    "cat": "method",
    "no": 44,
    "where": []
@@ -1565,6 +1667,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-measure",
    "cat": "method",
    "no": 45,
    "where": []
@@ -1600,6 +1703,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-measure",
    "cat": "method",
    "no": 46,
    "where": []
@@ -1619,6 +1723,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-measure",
    "cat": "method",
    "no": 47,
    "where": []
@@ -1643,6 +1748,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-measure",
    "cat": "method",
    "no": 48,
    "where": []
@@ -1667,6 +1773,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cluster": "c-r2",
    "cat": "spec",
    "no": 49,
    "where": [
@@ -1700,6 +1807,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cluster": "c-r2",
    "cat": "spec",
    "no": 50,
    "where": [
@@ -1737,6 +1845,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cluster": "c-r2",
    "cat": "spec",
    "no": 51,
    "where": [
@@ -1772,6 +1881,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cluster": "c-r2",
    "cat": "spec",
    "no": 52,
    "where": [
@@ -1808,7 +1918,8 @@
    ],
    "status": "active",
    "lesson": "LR2",
-   "cat": "method",
+   "cluster": "c-r2",
+   "cat": "spec",
    "no": 53,
    "where": [
     [
@@ -1844,6 +1955,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cluster": "c-design",
    "cat": "method",
    "no": 54,
    "where": [
@@ -1873,6 +1985,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cluster": "c-design",
    "cat": "method",
    "no": 55,
    "where": [
@@ -1902,6 +2015,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cluster": "c-design",
    "cat": "method",
    "no": 56,
    "where": [
@@ -1926,6 +2040,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-lit",
    "cat": "lit",
    "no": 57,
    "where": []
@@ -1945,6 +2060,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-lit",
    "cat": "lit",
    "no": 58,
    "where": []
@@ -1974,6 +2090,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-lit",
    "cat": "lit",
    "no": 59,
    "where": []
@@ -2003,6 +2120,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-lit",
    "cat": "lit",
    "no": 60,
    "where": []
@@ -2036,6 +2154,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cluster": "c-design",
    "cat": "method",
    "no": 61,
    "where": []
@@ -4518,7 +4637,7 @@
   },
   {
    "date": "2026-11-29",
-   "summary": "更新：知识点按四个能力大类归类（基础知识 / 专精方向知识 / 研究方法 / 读文献能力），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 61 个知识点、50 道题"
+   "summary": "更新：知识点按两层能力聚类归类（8 个能力簇，归入基础知识 / 专精方向知识 / 研究方法 / 读文献能力 4 个大类），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 61 个知识点、50 道题"
   }
  ],
  "course_notes": [

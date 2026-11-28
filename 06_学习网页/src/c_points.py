@@ -17,12 +17,22 @@ MODULES = [
     {"id": "M7", "name": "读文献能力", "order": 9, "color": "#8a6d1d"},
 ]
 
-# 能力大类：知识点按"学来做什么"归类，与模块（按内容主题）互补
+# 能力聚类（两层）：先按"学完获得什么能力"聚成能力簇，再把能力簇归入大类
 CATS = [
-    {"id": "base", "name": "基础知识", "color": "#2f6fb0", "desc": "化学语言、有机氟化学、TFA 环境科学、降解化学原理：所有方向都要用的地基"},
-    {"id": "spec", "name": "专精方向知识", "color": "#c2185b", "desc": "各类降解方法的现状与局限，以及研究方向 2（水相 Cu–LMCT）的专门知识"},
-    {"id": "method", "name": "研究方法", "color": "#6d4fb3", "desc": "实验设计、分析检测、数据处理、评价指标与研究计划"},
-    {"id": "lit", "name": "读文献能力", "color": "#a0721c", "desc": "检索与管理文献、读懂论文结构、判断证据强度、精读与对比"},
+    {"id": "base", "name": "基础知识", "color": "#2f6fb0", "desc": "所有方向都要用的地基：化学语言、TFA 问题本身、C–F 与降解机理"},
+    {"id": "spec", "name": "专精方向知识", "color": "#c2185b", "desc": "领域里各条技术路线的现状，以及研究方向 2 的专门知识"},
+    {"id": "method", "name": "研究方法", "color": "#6d4fb3", "desc": "动手做实验、测得准、算得对，以及把想法变成研究计划"},
+    {"id": "lit", "name": "读文献能力", "color": "#a0721c", "desc": "找得到、读得懂、判得准、记得住"},
+]
+CLUSTERS = [
+    {"id": "c-chem", "cat": "base", "name": "化学语言", "color": "#3a7ca5", "desc": "电负性、键能、酸碱、氧化还原、自由基、动力学、配位与光：读懂任何一篇论文的词汇表"},
+    {"id": "c-tfa", "cat": "base", "name": "认识 TFA 这个问题", "color": "#5b8fb9", "desc": "TFA 是什么、从哪来、到哪去、有多大危害：研究动机和论文引言"},
+    {"id": "c-mech", "cat": "base", "name": "C–F 与降解机理", "color": "#1f5f8b", "desc": "为什么难拆、能从哪里拆、拆开后氟去了哪里"},
+    {"id": "c-tech", "cat": "spec", "name": "技术路线全景", "color": "#d6457a", "desc": "生物、水合电子、电化学、电子束、水热、光化学、分离浓缩：各自做到哪一步、卡在哪里"},
+    {"id": "c-r2", "cat": "spec", "name": "方向 2：水相 Cu–LMCT", "color": "#a3104a", "desc": "Guo 2025 体系、铜循环、水相失活的原因、先例与四条路线"},
+    {"id": "c-measure", "cat": "method", "name": "实验与测量", "color": "#7f63c4", "desc": "动力学与量子产率、F⁻/¹⁹F NMR/LC-MS/GC-MS、氟平衡、HF 安全、数据拟合"},
+    {"id": "c-design", "cat": "method", "name": "研究设计", "color": "#553a99", "desc": "评价指标、实验方案、风险与退路、找空白写计划"},
+    {"id": "c-lit", "cat": "lit", "name": "文献获取与研读", "color": "#a0721c", "desc": "检索管理、论文结构、证据强度、精读表、跨论文对比"},
 ]
 
 SOURCES = {
@@ -245,9 +255,19 @@ ROUTE = [
 ]
 
 
-CAT_OF_MODULE = {"M00": "base", "M0": "base", "M1": "base", "M2": "base", "M3": "base",
-                 "M4": "spec", "R2": "spec", "M5": "method", "M6": "method", "M7": "lit"}
-CAT_OVERRIDE = {"d-metric": "method", "d-kin": "method", "r-strat": "method", "r-eval": "method", "r-exp1": "method",
-                "r-risk": "method", "m-compare": "lit", "a-fit": "method"}
+CLUSTER_OF = {}
+for _c, _ids in {
+    "c-chem": "p-en p-bond p-acid p-redox p-E0 p-rad p-kin1 p-coord p-orb p-photo",
+    "c-tfa": "o-what o-why o-hard o-path f-pfas e-sources e-atm e-fate e-tox",
+    "c-mech": "f-cf f-ind f-tfa-acid f-perfluoro d-species d-whyoh d-lmct d-decarb d-dheh d-hf d-ec",
+    "c-tech": "m-bio m-eaq m-bdd m-eb m-hydro m-culmct m-sep",
+    "c-r2": "r-guo r-cycle r-whymecn r-prec r-strat",
+    "c-measure": "d-kin d-qy d-metric a-ic a-nmr a-lcms a-gc a-fmb a-safety a-fit",
+    "c-design": "r-eval r-exp1 r-risk s-gap",
+    "c-lit": "l-search l-structure l-evidence s-read m-compare",
+}.items():
+    for _i in _ids.split(): CLUSTER_OF[_i] = _c
+_cl = {c["id"]: c for c in CLUSTERS}
 for _p in POINTS:
-    _p["cat"] = CAT_OVERRIDE.get(_p["id"], CAT_OF_MODULE[_p["module"]])
+    _p["cluster"] = CLUSTER_OF[_p["id"]]
+    _p["cat"] = _cl[_p["cluster"]]["cat"]
