@@ -14,6 +14,15 @@ MODULES = [
     {"id": "M5", "name": "分析与实验", "order": 6, "color": "#7a5ea8"},
     {"id": "R2", "name": "研究方向 2：水相 Cu–LMCT", "order": 7, "color": "#c2185b"},
     {"id": "M6", "name": "研究设计", "order": 8, "color": "#455a64"},
+    {"id": "M7", "name": "读文献能力", "order": 9, "color": "#8a6d1d"},
+]
+
+# 能力大类：知识点按"学来做什么"归类，与模块（按内容主题）互补
+CATS = [
+    {"id": "base", "name": "基础知识", "color": "#2f6fb0", "desc": "化学语言、有机氟化学、TFA 环境科学、降解化学原理：所有方向都要用的地基"},
+    {"id": "spec", "name": "专精方向知识", "color": "#c2185b", "desc": "各类降解方法的现状与局限，以及研究方向 2（水相 Cu–LMCT）的专门知识"},
+    {"id": "method", "name": "研究方法", "color": "#6d4fb3", "desc": "实验设计、分析检测、数据处理、评价指标与研究计划"},
+    {"id": "lit", "name": "读文献能力", "color": "#a0721c", "desc": "检索与管理文献、读懂论文结构、判断证据强度、精读与对比"},
 ]
 
 SOURCES = {
@@ -133,7 +142,7 @@ POINTS = [
    "能复述 Guo 2025 的体系组成、关键结果与最大局限", ["guo2025"], "LR2"),
  P("m-sep", "M4", "分离浓缩", "RO 完全截留；离子交换、改性活性炭、电渗析；只转移不销毁", [("e-fate", H, None)], "explain",
    "能比较四种分离手段，说明为什么必须与销毁串联", ["review", "kim2024"], None),
- P("m-compare", "M4", "方法对比与评价", "按脱氟率、氟平衡、能耗、副产物、基质适用性评价", [("m-eaq", H, None), ("m-bdd", H, None), ("m-eb", H, None), ("m-hydro", H, None), ("m-culmct", H, None), ("m-sep", H, None), ("m-bio", S, None), ("d-metric", H, None)], "transfer",
+ P("m-compare", "M4", "方法对比与评价", "按脱氟率、氟平衡、能耗、副产物、基质适用性评价", [("m-eaq", H, None), ("m-bdd", H, None), ("m-eb", H, None), ("m-hydro", H, None), ("m-culmct", H, None), ("m-sep", H, None), ("m-bio", S, None), ("d-metric", H, None), ("l-evidence", S, "比较前先判断各篇证据强度")], "transfer",
    "能独立为一种新方法写出评价表并给出'可用/有条件可用/不可用'的判断", ["review"], None),
  # M5 分析与实验
  P("a-ic", "M5", "离子色谱测 F⁻", "离子色谱/氟离子选择电极测 F⁻；检出限与基质干扰", [("d-metric", H, None)], "apply",
@@ -168,7 +177,13 @@ POINTS = [
  P("r-risk", "R2", "风险与备选方案", "Cu 溶出、含氟铜盐、低浓度效率、光子成本；备选串联路线", [("r-exp1", H, None)], "explain",
    "能说出三项主要风险以及对应的退路", ["guo2025"], "LR2"),
  # M6 研究设计
- P("s-read", "M6", "精读论文的方法", "用统一精读表读论文：条件、指标、平衡、能耗、局限", [], "apply",
+ P("l-search", "M7", "检索与管理文献", "Web of Science / OpenAlex / Google Scholar 检索、关键词与引文追踪、Zotero 管理、新论文提醒", [], "apply",
+   "能为'水相 Cu–LMCT 降解 TFA'设计检索式，找出近三年关键论文并导入 Zotero", ["review"], None),
+ P("l-structure", "M7", "读懂一篇论文的结构", "摘要→图表→结论→方法的阅读顺序；补充材料里藏着关键条件", [], "apply",
+   "能在 20 分钟内说出一篇论文的问题、方法、关键结果和局限", ["guo2025"], None),
+ P("l-evidence", "M7", "判断证据强度", "全文 vs 摘要、预印本 vs 正式发表、能否重复、是否报告氟平衡与对照", [("l-structure", H, None), ("d-metric", S, "用脱氟指标判断结论可信度")], "explain",
+   "能指出一篇论文结论的证据等级，并说出还缺哪些对照或数据", ["review"], None),
+ P("s-read", "M7", "精读表与精读方法", "用统一精读表读论文：条件、指标、平衡、能耗、局限", [("l-structure", H, None), ("l-evidence", S, "判断哪些结论可信")], "apply",
    "能用精读表完整拆解一篇降解论文", ["review"], None),
  P("s-gap", "M6", "找空白与一页纸计划", "从方法对比中定位空白，写出问题–假设–方法–判据", [("m-compare", H, None), ("s-read", H, None), ("r-risk", S, "方向2的具体化")], "transfer",
    "能写出一页纸研究计划，并经得起导师三个追问", ["review"], None),
@@ -184,6 +199,8 @@ STORYLINE = [
  {"from": "M4", "to": "R2", "why": "Cu–LMCT 在乙腈里又快又彻底，却不能在水里用；把它搬进水里，就是一个明确的研究空白。"},
  {"from": "M5", "to": "R2", "why": "方向 2 的每个结论都要靠脱氟率、氟平衡和 Cu 溶出等测量来支撑。"},
  {"from": "R2", "to": "M6", "why": "把方向 2 的假设、实验和风险整理成一页纸计划，就是和导师讨论选题的起点。"},
+ {"from": "M7", "to": "M4", "why": "读懂论文结构、判断证据强度，才能在方法精读时分清哪些结论可信、哪些只是摘要里的说法。"},
+ {"from": "M7", "to": "M6", "why": "精读表积累起来，就是找研究空白和写一页纸计划的原材料。"},
 ]
 
 GLOSSARY = [
@@ -223,5 +240,14 @@ ROUTE = [
  {"stage": "阶段 3 · 降解化学原理", "weeks": "约 6–8 周", "goal": "拿到任何新论文都能判断活性物种能否进攻 TFA", "lessons": ["L5"], "res": ["schwarz", "bentel2019", "bard"], "check": "对 5 篇论文做'活性物种 → 进攻点'分析"},
  {"stage": "阶段 4 · 方法精读", "weeks": "约 8–10 周", "goal": "独立做出方法对比表", "lessons": [], "res": ["review", "itrc"], "check": "与综述对比表比对"},
  {"stage": "阶段 5 · 实验与分析（并行）", "weeks": "持续", "goal": "独立完成'降解 → 测 F⁻ → 拟合 k → 算氟平衡'", "lessons": [], "res": ["guo2025"], "check": "一份完整实验记录"},
+ {"stage": "贯穿全程 · 读文献能力", "weeks": "从第 1 周开始，每周 2 篇", "goal": "会检索、会读结构、会判断证据强度、会用精读表", "lessons": [], "res": ["guo2025", "review"], "check": "每周 2 份精读表"},
  {"stage": "方向 2 专题 · 水相 Cu–LMCT", "weeks": "与阶段 3–5 交叉", "goal": "形成方向 2 的一页纸研究计划与前四组实验方案", "lessons": ["LR2"], "res": ["guo2025", "hori2007", "fezeo"], "check": "导师讨论"},
 ]
+
+
+CAT_OF_MODULE = {"M00": "base", "M0": "base", "M1": "base", "M2": "base", "M3": "base",
+                 "M4": "spec", "R2": "spec", "M5": "method", "M6": "method", "M7": "lit"}
+CAT_OVERRIDE = {"d-metric": "method", "d-kin": "method", "r-strat": "method", "r-eval": "method", "r-exp1": "method",
+                "r-risk": "method", "m-compare": "lit", "a-fit": "method"}
+for _p in POINTS:
+    _p["cat"] = CAT_OVERRIDE.get(_p["id"], CAT_OF_MODULE[_p["module"]])

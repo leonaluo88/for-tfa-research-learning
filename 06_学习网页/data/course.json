@@ -6,6 +6,32 @@
   "learner": "材料学本科背景、研一、化学基础薄弱（诊断题约 2/5）",
   "focus": "研究方向 2：把 Cu–LMCT 光脱氟搬进水里"
  },
+ "cats": [
+  {
+   "id": "base",
+   "name": "基础知识",
+   "color": "#2f6fb0",
+   "desc": "化学语言、有机氟化学、TFA 环境科学、降解化学原理：所有方向都要用的地基"
+  },
+  {
+   "id": "spec",
+   "name": "专精方向知识",
+   "color": "#c2185b",
+   "desc": "各类降解方法的现状与局限，以及研究方向 2（水相 Cu–LMCT）的专门知识"
+  },
+  {
+   "id": "method",
+   "name": "研究方法",
+   "color": "#6d4fb3",
+   "desc": "实验设计、分析检测、数据处理、评价指标与研究计划"
+  },
+  {
+   "id": "lit",
+   "name": "读文献能力",
+   "color": "#a0721c",
+   "desc": "检索与管理文献、读懂论文结构、判断证据强度、精读与对比"
+  }
+ ],
  "modules": [
   {
    "id": "M00",
@@ -60,6 +86,12 @@
    "name": "研究设计",
    "order": 8,
    "color": "#455a64"
+  },
+  {
+   "id": "M7",
+   "name": "读文献能力",
+   "order": 9,
+   "color": "#8a6d1d"
   }
  ],
  "sources": {
@@ -178,6 +210,7 @@
    ],
    "status": "active",
    "lesson": "L0",
+   "cat": "base",
    "no": 1,
    "where": [
     [
@@ -209,6 +242,7 @@
    ],
    "status": "active",
    "lesson": "L0",
+   "cat": "base",
    "no": 2,
    "where": [
     [
@@ -237,6 +271,7 @@
    ],
    "status": "active",
    "lesson": "L0",
+   "cat": "base",
    "no": 3,
    "where": [
     [
@@ -272,6 +307,7 @@
    ],
    "status": "active",
    "lesson": "L0",
+   "cat": "base",
    "no": 4,
    "where": [
     [
@@ -298,6 +334,7 @@
    ],
    "status": "active",
    "lesson": "L1",
+   "cat": "base",
    "no": 5,
    "where": [
     [
@@ -334,6 +371,7 @@
    ],
    "status": "active",
    "lesson": "L1",
+   "cat": "base",
    "no": 6,
    "where": [
     [
@@ -364,6 +402,7 @@
    ],
    "status": "active",
    "lesson": "L1",
+   "cat": "base",
    "no": 7,
    "where": [
     [
@@ -391,6 +430,7 @@
    ],
    "status": "active",
    "lesson": "L2",
+   "cat": "base",
    "no": 8,
    "where": [
     [
@@ -422,6 +462,7 @@
    ],
    "status": "active",
    "lesson": "L2",
+   "cat": "base",
    "no": 9,
    "where": [
     [
@@ -450,6 +491,7 @@
    ],
    "status": "active",
    "lesson": "L2",
+   "cat": "base",
    "no": 10,
    "where": [
     [
@@ -473,6 +515,7 @@
    ],
    "status": "active",
    "lesson": "L2",
+   "cat": "base",
    "no": 11,
    "where": [
     [
@@ -502,6 +545,7 @@
    ],
    "status": "active",
    "lesson": "L3",
+   "cat": "base",
    "no": 12,
    "where": [
     [
@@ -534,6 +578,7 @@
    ],
    "status": "active",
    "lesson": "L3",
+   "cat": "base",
    "no": 13,
    "where": [
     [
@@ -562,6 +607,7 @@
    ],
    "status": "active",
    "lesson": "L3",
+   "cat": "base",
    "no": 14,
    "where": [
     [
@@ -594,6 +640,7 @@
    ],
    "status": "active",
    "lesson": "L4",
+   "cat": "base",
    "no": 15,
    "where": [
     [
@@ -625,6 +672,7 @@
    ],
    "status": "active",
    "lesson": "L4",
+   "cat": "base",
    "no": 16,
    "where": [
     [
@@ -660,6 +708,7 @@
    ],
    "status": "active",
    "lesson": "L4",
+   "cat": "base",
    "no": 17,
    "where": [
     [
@@ -696,6 +745,7 @@
    ],
    "status": "active",
    "lesson": "L4",
+   "cat": "base",
    "no": 18,
    "where": [
     [
@@ -731,6 +781,7 @@
    ],
    "status": "active",
    "lesson": "L4",
+   "cat": "base",
    "no": 19,
    "where": [
     [
@@ -762,6 +813,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "base",
    "no": 20,
    "where": []
   },
@@ -792,6 +844,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "base",
    "no": 21,
    "where": []
   },
@@ -820,6 +873,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "base",
    "no": 22,
    "where": []
   },
@@ -847,6 +901,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "base",
    "no": 23,
    "where": []
   },
@@ -877,6 +932,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "base",
    "no": 24,
    "where": []
   },
@@ -907,6 +963,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "base",
    "no": 25,
    "where": []
   },
@@ -933,6 +990,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "method",
    "no": 26,
    "where": []
   },
@@ -960,6 +1018,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "base",
    "no": 27,
    "where": []
   },
@@ -997,6 +1056,7 @@
    ],
    "status": "active",
    "lesson": "L5",
+   "cat": "base",
    "no": 28,
    "where": [
     [
@@ -1033,6 +1093,7 @@
    ],
    "status": "active",
    "lesson": "L5",
+   "cat": "base",
    "no": 29,
    "where": [
     [
@@ -1064,6 +1125,7 @@
    ],
    "status": "active",
    "lesson": "L5",
+   "cat": "base",
    "no": 30,
    "where": [
     [
@@ -1095,6 +1157,7 @@
    ],
    "status": "active",
    "lesson": "L5",
+   "cat": "base",
    "no": 31,
    "where": [
     [
@@ -1130,6 +1193,7 @@
    ],
    "status": "active",
    "lesson": "L5",
+   "cat": "method",
    "no": 32,
    "where": [
     [
@@ -1161,6 +1225,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "base",
    "no": 33,
    "where": []
   },
@@ -1184,6 +1249,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "spec",
    "no": 34,
    "where": []
   },
@@ -1214,6 +1280,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "spec",
    "no": 35,
    "where": []
   },
@@ -1237,6 +1304,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "spec",
    "no": 36,
    "where": []
   },
@@ -1260,6 +1328,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "spec",
    "no": 37,
    "where": []
   },
@@ -1283,6 +1352,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "spec",
    "no": 38,
    "where": []
   },
@@ -1310,6 +1380,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cat": "spec",
    "no": 39,
    "where": [
     [
@@ -1341,6 +1412,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "spec",
    "no": 40,
    "where": []
   },
@@ -1381,6 +1453,11 @@
     {
      "id": "d-metric",
      "kind": "hard"
+    },
+    {
+     "id": "l-evidence",
+     "kind": "soft",
+     "why": "比较前先判断各篇证据强度"
     }
    ],
    "depth": "transfer",
@@ -1392,6 +1469,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "lit",
    "no": 41,
    "where": []
   },
@@ -1415,6 +1493,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "method",
    "no": 42,
    "where": []
   },
@@ -1438,6 +1517,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "method",
    "no": 43,
    "where": []
   },
@@ -1461,6 +1541,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "method",
    "no": 44,
    "where": []
   },
@@ -1484,6 +1565,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "method",
    "no": 45,
    "where": []
   },
@@ -1518,6 +1600,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "method",
    "no": 46,
    "where": []
   },
@@ -1536,6 +1619,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "method",
    "no": 47,
    "where": []
   },
@@ -1559,6 +1643,7 @@
    ],
    "status": "active",
    "lesson": null,
+   "cat": "method",
    "no": 48,
    "where": []
   },
@@ -1582,6 +1667,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cat": "spec",
    "no": 49,
    "where": [
     [
@@ -1614,6 +1700,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cat": "spec",
    "no": 50,
    "where": [
     [
@@ -1650,6 +1737,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cat": "spec",
    "no": 51,
    "where": [
     [
@@ -1684,6 +1772,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cat": "spec",
    "no": 52,
    "where": [
     [
@@ -1719,6 +1808,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cat": "method",
    "no": 53,
    "where": [
     [
@@ -1754,6 +1844,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cat": "method",
    "no": 54,
    "where": [
     [
@@ -1782,6 +1873,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cat": "method",
    "no": 55,
    "where": [
     [
@@ -1810,6 +1902,7 @@
    ],
    "status": "active",
    "lesson": "LR2",
+   "cat": "method",
    "no": 56,
    "where": [
     [
@@ -1819,11 +1912,88 @@
    ]
   },
   {
-   "id": "s-read",
-   "module": "M6",
-   "title": "精读论文的方法",
-   "full": "用统一精读表读论文：条件、指标、平衡、能耗、局限",
+   "id": "l-search",
+   "module": "M7",
+   "title": "检索与管理文献",
+   "full": "Web of Science / OpenAlex / Google Scholar 检索、关键词与引文追踪、Zotero 管理、新论文提醒",
    "pre": [],
+   "depth": "apply",
+   "mastery": "能为'水相 Cu–LMCT 降解 TFA'设计检索式，找出近三年关键论文并导入 Zotero",
+   "src": [
+    {
+     "source": "review"
+    }
+   ],
+   "status": "active",
+   "lesson": null,
+   "cat": "lit",
+   "no": 57,
+   "where": []
+  },
+  {
+   "id": "l-structure",
+   "module": "M7",
+   "title": "读懂一篇论文的结构",
+   "full": "摘要→图表→结论→方法的阅读顺序；补充材料里藏着关键条件",
+   "pre": [],
+   "depth": "apply",
+   "mastery": "能在 20 分钟内说出一篇论文的问题、方法、关键结果和局限",
+   "src": [
+    {
+     "source": "guo2025"
+    }
+   ],
+   "status": "active",
+   "lesson": null,
+   "cat": "lit",
+   "no": 58,
+   "where": []
+  },
+  {
+   "id": "l-evidence",
+   "module": "M7",
+   "title": "判断证据强度",
+   "full": "全文 vs 摘要、预印本 vs 正式发表、能否重复、是否报告氟平衡与对照",
+   "pre": [
+    {
+     "id": "l-structure",
+     "kind": "hard"
+    },
+    {
+     "id": "d-metric",
+     "kind": "soft",
+     "why": "用脱氟指标判断结论可信度"
+    }
+   ],
+   "depth": "explain",
+   "mastery": "能指出一篇论文结论的证据等级，并说出还缺哪些对照或数据",
+   "src": [
+    {
+     "source": "review"
+    }
+   ],
+   "status": "active",
+   "lesson": null,
+   "cat": "lit",
+   "no": 59,
+   "where": []
+  },
+  {
+   "id": "s-read",
+   "module": "M7",
+   "title": "精读表与精读方法",
+   "full": "用统一精读表读论文：条件、指标、平衡、能耗、局限",
+   "pre": [
+    {
+     "id": "l-structure",
+     "kind": "hard"
+    },
+    {
+     "id": "l-evidence",
+     "kind": "soft",
+     "why": "判断哪些结论可信"
+    }
+   ],
    "depth": "apply",
    "mastery": "能用精读表完整拆解一篇降解论文",
    "src": [
@@ -1833,7 +2003,8 @@
    ],
    "status": "active",
    "lesson": null,
-   "no": 57,
+   "cat": "lit",
+   "no": 60,
    "where": []
   },
   {
@@ -1865,7 +2036,8 @@
    ],
    "status": "active",
    "lesson": null,
-   "no": 58,
+   "cat": "method",
+   "no": 61,
    "where": []
   }
  ],
@@ -1914,6 +2086,16 @@
    "from": "R2",
    "to": "M6",
    "why": "把方向 2 的假设、实验和风险整理成一页纸计划，就是和导师讨论选题的起点。"
+  },
+  {
+   "from": "M7",
+   "to": "M4",
+   "why": "读懂论文结构、判断证据强度，才能在方法精读时分清哪些结论可信、哪些只是摘要里的说法。"
+  },
+  {
+   "from": "M7",
+   "to": "M6",
+   "why": "精读表积累起来，就是找研究空白和写一页纸计划的原材料。"
   }
  ],
  "lessons": [
@@ -2810,12 +2992,14 @@
  "units": [
   {
    "name": "定向",
+   "cat": "base",
    "lessons": [
     "L0"
    ]
   },
   {
    "name": "化学基础速补",
+   "cat": "base",
    "lessons": [
     "L1",
     "L2",
@@ -2824,17 +3008,20 @@
   },
   {
    "name": "有机氟化学",
+   "cat": "base",
    "lessons": [
     "L4"
    ]
   },
   {
    "name": "TFA 环境科学",
+   "cat": "base",
    "lessons": [],
    "pending": "来源、大气生成、迁移与毒理（下一批）"
   },
   {
    "name": "降解化学原理",
+   "cat": "base",
    "lessons": [
     "L5"
    ],
@@ -2842,24 +3029,34 @@
   },
   {
    "name": "方法精读",
+   "cat": "spec",
    "lessons": [],
    "pending": "水合电子、BDD、电子束、水热、分离浓缩（下一批）"
   },
   {
-   "name": "分析与实验",
-   "lessons": [],
-   "pending": "IC、¹⁹F NMR、GC-MS、氟平衡、HF 安全（下一批）"
-  },
-  {
    "name": "研究方向 2",
+   "cat": "spec",
    "lessons": [
     "LR2"
    ]
   },
   {
-   "name": "研究设计",
+   "name": "分析与实验",
+   "cat": "method",
    "lessons": [],
-   "pending": "精读方法、一页纸计划（下一批）"
+   "pending": "IC、¹⁹F NMR、GC-MS、氟平衡、HF 安全（下一批）"
+  },
+  {
+   "name": "研究设计",
+   "cat": "method",
+   "lessons": [],
+   "pending": "找空白与一页纸计划（下一批）"
+  },
+  {
+   "name": "读文献能力",
+   "cat": "lit",
+   "lessons": [],
+   "pending": "检索与管理、论文结构、证据强度、精读表（下一批）"
   }
  ],
  "questions": [
@@ -4289,6 +4486,17 @@
    "check": "一份完整实验记录"
   },
   {
+   "stage": "贯穿全程 · 读文献能力",
+   "weeks": "从第 1 周开始，每周 2 篇",
+   "goal": "会检索、会读结构、会判断证据强度、会用精读表",
+   "lessons": [],
+   "res": [
+    "guo2025",
+    "review"
+   ],
+   "check": "每周 2 份精读表"
+  },
+  {
    "stage": "方向 2 专题 · 水相 Cu–LMCT",
    "weeks": "与阶段 3–5 交叉",
    "goal": "形成方向 2 的一页纸研究计划与前四组实验方案",
@@ -4306,7 +4514,11 @@
  "changelog": [
   {
    "date": "2026-11-29",
-   "summary": "第一批：全路线拓扑图（58 个知识点）+ 第 0–5 课 + 方向 2 专题，50 道题"
+   "summary": "第一批：全路线拓扑图 + 第 0–5 课 + 方向 2 专题"
+  },
+  {
+   "date": "2026-11-29",
+   "summary": "更新：知识点按四个能力大类归类（基础知识 / 专精方向知识 / 研究方法 / 读文献能力），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 61 个知识点、50 道题"
   }
  ],
  "course_notes": [

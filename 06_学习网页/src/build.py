@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import json, re, subprocess, sys, os, datetime
 sys.path.insert(0, os.path.dirname(__file__))
-from c_points import COURSE, MODULES, SOURCES, POINTS, STORYLINE, GLOSSARY, ROUTE
+from c_points import COURSE, MODULES, SOURCES, POINTS, STORYLINE, GLOSSARY, ROUTE, CATS
 from c_lessons1 import L0, L1, L2, L3
 from c_lessons2 import L4, L5, LR2
 from c_questions import Q
@@ -9,15 +9,16 @@ from c_questions import Q
 LESSONS = [L0, L1, L2, L3, L4, L5, LR2]
 LESSON_LABEL = {"L0": "第 0 课", "L1": "第 1 课", "L2": "第 2 课", "L3": "第 3 课", "L4": "第 4 课", "L5": "第 5 课", "LR2": "方向 2 专题"}
 UNITS = [
- {"name": "定向", "lessons": ["L0"]},
- {"name": "化学基础速补", "lessons": ["L1", "L2", "L3"]},
- {"name": "有机氟化学", "lessons": ["L4"]},
- {"name": "TFA 环境科学", "lessons": [], "pending": "来源、大气生成、迁移与毒理（下一批）"},
- {"name": "降解化学原理", "lessons": ["L5"], "pending": "活性物种、动力学进阶、电化学（下一批）"},
- {"name": "方法精读", "lessons": [], "pending": "水合电子、BDD、电子束、水热、分离浓缩（下一批）"},
- {"name": "分析与实验", "lessons": [], "pending": "IC、¹⁹F NMR、GC-MS、氟平衡、HF 安全（下一批）"},
- {"name": "研究方向 2", "lessons": ["LR2"]},
- {"name": "研究设计", "lessons": [], "pending": "精读方法、一页纸计划（下一批）"},
+ {"name": "定向", "cat": "base", "lessons": ["L0"]},
+ {"name": "化学基础速补", "cat": "base", "lessons": ["L1", "L2", "L3"]},
+ {"name": "有机氟化学", "cat": "base", "lessons": ["L4"]},
+ {"name": "TFA 环境科学", "cat": "base", "lessons": [], "pending": "来源、大气生成、迁移与毒理（下一批）"},
+ {"name": "降解化学原理", "cat": "base", "lessons": ["L5"], "pending": "活性物种、动力学进阶、电化学（下一批）"},
+ {"name": "方法精读", "cat": "spec", "lessons": [], "pending": "水合电子、BDD、电子束、水热、分离浓缩（下一批）"},
+ {"name": "研究方向 2", "cat": "spec", "lessons": ["LR2"]},
+ {"name": "分析与实验", "cat": "method", "lessons": [], "pending": "IC、¹⁹F NMR、GC-MS、氟平衡、HF 安全（下一批）"},
+ {"name": "研究设计", "cat": "method", "lessons": [], "pending": "找空白与一页纸计划（下一批）"},
+ {"name": "读文献能力", "cat": "lit", "lessons": [], "pending": "检索与管理、论文结构、证据强度、精读表（下一批）"},
 ]
 
 pid = {p["id"]: p for p in POINTS}
@@ -107,10 +108,10 @@ svg = re.sub(r'<svg width="[^"]+" height="[^"]+"', '<svg id="topo"', svg, count=
 svg = re.sub(r'<!--.*?-->', '', svg, flags=re.S)
 
 # --- course.json
-course = {"course": COURSE, "modules": MODULES, "sources": SOURCES, "points": POINTS, "storyline": STORYLINE,
+course = {"course": COURSE, "cats": CATS, "modules": MODULES, "sources": SOURCES, "points": POINTS, "storyline": STORYLINE,
           "lessons": LESSONS, "lesson_label": LESSON_LABEL, "units": UNITS, "questions": Q,
           "glossary": [{"zh": a, "en": b, "def": c} for a, b, c in GLOSSARY], "route": ROUTE,
-          "changelog": [{"date": "2026-11-29", "summary": "第一批：全路线拓扑图（%d 个知识点）+ 第 0–5 课 + 方向 2 专题，%d 道题" % (len(POINTS), len(Q))}],
+          "changelog": [{"date": "2026-11-29", "summary": "第一批：全路线拓扑图 + 第 0–5 课 + 方向 2 专题"}, {"date": "2026-11-29", "summary": "更新：知识点按四个能力大类归类（基础知识 / 专精方向知识 / 研究方法 / 读文献能力），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 %d 个知识点、%d 道题" % (len(POINTS), len(Q))}],
           "course_notes": [{"date": "2026-11-29", "note": "学习者化学基础薄弱：先讲直觉与日常类比，每个化学术语首次出现时解释；研究方向 2（水相 Cu–LMCT）为重点，后续批次的讲解尽量与方向 2 建立联系。"}]}
 os.makedirs("site/data", exist_ok=True)
 json.dump(course, open("site/data/course.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
