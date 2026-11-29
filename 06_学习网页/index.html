@@ -182,6 +182,22 @@ kbd{font-family:"JetBrains Mono",monospace;font-size:11px;border:1px solid var(-
 .plist tr.grp th{background:transparent;border-bottom:2px solid var(--c);color:var(--ink);font-size:15px;padding-top:16px}
 .jump{margin-top:6px}
 /* 证据与文献 */
+#sbox{position:relative;display:flex;align-items:center;gap:4px;flex:0 1 380px;min-width:220px}
+#sq{flex:1;min-width:0;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;font-size:14px}
+#sq:focus{outline:2px solid var(--teal);outline-offset:0}
+#sbox>button{padding:4px 9px;font-size:16px;line-height:1.2;display:none}#sbox.has>button{display:inline-block}
+#scount{white-space:nowrap;min-width:0}
+#sres{display:none;position:absolute;top:calc(100% + 6px);left:0;right:0;min-width:320px;max-height:62vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 28px rgba(0,0,0,.18);z-index:40;font-size:13.5px}
+#sres.on{display:block}
+#sres .sg{padding:6px 12px 2px;font-size:12px;color:var(--mute);font-weight:600}
+#sres .si{display:block;width:100%;text-align:left;border:0;border-radius:0;background:none;padding:6px 12px;cursor:pointer;color:var(--ink)}
+#sres .si:hover,#sres .si.on{background:var(--soft)}
+#sres .si .sl{display:flex;justify-content:space-between;gap:8px}#sres .si .sn{color:var(--mute);font-size:12.5px;margin-top:2px}
+#sres .sf{padding:8px 12px;font-size:12px;color:var(--mute);border-top:1px solid var(--line)}
+mark.sh{background:light-dark(#ffe98a,#6b5a00);color:inherit;border-radius:2px;padding:0 1px}
+mark.sh.cur{background:light-dark(#ff9b3d,#c76a00);color:light-dark(#000,#fff);box-shadow:0 0 0 2px light-dark(#ff9b3d,#c76a00)}
+#pad.searching{outline:2px solid #ff9b3d;border-radius:14px}
+@media(max-width:700px){#sbox{flex:1 1 100%;order:5}}
 pre.code{background:var(--soft,#f4f6f8);border:1px solid var(--line);border-radius:8px;padding:12px 14px;overflow-x:auto;font:12.5px/1.6 "JetBrains Mono",ui-monospace,monospace;white-space:pre}
 .evid{margin-top:22px;padding-top:14px;border-top:2px solid var(--line)}
 .evid>h3{font-size:16px;margin:0 0 10px;color:var(--teal)}
@@ -223,6 +239,7 @@ window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$
    <button class="tab" data-v="overview">总览</button>
   </nav>
   <div class="spacer"></div>
+  <div id="sbox" role="search"><input id="sq" type="text" placeholder="搜索概念、文献、作者…（Ctrl+F）" autocomplete="off" aria-label="全站搜索"><span id="scount" class="small"></span><button id="sprev" title="上一个（Shift+Enter 或 ←）" aria-label="上一个">‹</button><button id="snext" title="下一个（Enter 或 →）" aria-label="下一个">›</button><button id="sx" title="退出搜索（Esc）" aria-label="退出搜索">×</button><div id="sres"></div></div>
   <span class="pill" id="prog"></span>
   <button id="btnGl">术语</button>
   <button id="btnCode">进度码</button>
@@ -1320,7 +1337,7 @@ function renderStep(){
  <div class="lt">${D.lesson_label[l.id]}　${esc(l.title)}</div><h1 class="ctitle">${esc(title)}</h1><div class="body">${body}</div>
  ${qs.length?'<h3 style="font-size:16px;margin:18px 0 0">本步自测</h3>'+qs.map(qcard).join(''):''}${src}
  <div class="nav"><button ${i===0?'disabled':''} data-nav="-1">上一步</button><button class="donebtn ${S.sd[k]?'on':''}" data-done>${S.sd[k]?'已完成（再点取消）':'标记本步已完成'}</button><button class="pri" data-nav="1" ${last&&D.lessons.findIndex(x=>x.id===l.id)===D.lessons.length-1?'disabled':''}>下一步</button></div><div class="keys">键盘 <kbd>←</kbd> <kbd>→</kbd> 上一步 / 下一步，<kbd>↑</kbd> <kbd>↓</kbd> 上一课 / 下一课；右下角也有方向键</div></article>`;
- typeset($('#stage'),()=>markAbbr($('#stage .body')));refreshSide();updProg();window.scrollTo({top:0});
+ typeset($('#stage'),()=>{markAbbr($('#stage .body'));searchApply()});refreshSide();updProg();window.scrollTo({top:0});
 }
 $('#stage').addEventListener('click',e=>{
  const t=e.target.closest('[data-t]');if(t){const a=t.dataset.t;const k=stepKey(S.cur,S.curStep);
@@ -1352,7 +1369,7 @@ function renderLib(){const ps=Object.entries(D.papers);
  $('#lib').innerHTML=`<h2 style="font-size:22px;margin:4px 0 6px">文献库</h2><p class="small" style="margin:0 0 12px">课堂里引用的全部论文与原文图。"读取深度"说明编者读到了全文还是只读到摘要；只读到摘要的论文，引用其中数字前请核对原文。</p>
  <h3 style="font-size:18px;margin:10px 0">论文（${ps.length} 篇）</h3>`+ps.map(([id,p])=>`<div>${paperCard(id)}<div class="small" style="margin:-4px 0 10px 12px">${(used[id]||[]).map(([l,i])=>`<a href="#lesson-${l}-${i}">${D.lesson_label[l]} 第 ${i+1} 步</a>`).join('、')||'课堂中暂未引用'}</div></div>`).join('')+
  `<h3 style="font-size:18px;margin:18px 0 10px">原文图（${Object.keys(D.figs).length} 张）</h3><div class="libgrid">${Object.entries(D.figs).map(([id,f])=>`<figure class="pfig"><img src="${f.file}" alt="${esc(f.title)}" loading="lazy" data-zoom="${f.file}"><figcaption><div class="flab">${esc(f.label)}　${esc(f.title)}</div><div class="small">${f.what}</div></figcaption></figure>`).join('')}</div>`;
- typeset($('#lib'),()=>markAbbr($('#lib')))}
+ typeset($('#lib'),()=>{markAbbr($('#lib'));searchApply()})}
 function paperCard(id){const p=D.papers[id];const warn=p.depth.startsWith('全文')?'':'<p class="small warn">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p>';
  return `<details class="pcard"><summary><span class="chip">论文</span> <b>${esc(p.cite)}</b> · <i>${esc(p.journal)}</i> <span class="chip">读取深度：${esc(p.depth)}</span></summary><div class="pcb"><p class="ptitle">${esc(p.title)}</p>${warn}<p><b>研究了什么：</b>${esc(p.studied)}</p><p><b>怎么做的：</b>${esc(p.method)}</p><p><b>发现：</b>${esc(p.finding)}</p><p class="small"><a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">doi:${esc(p.doi)}</a> · 许可：${esc(p.license)}</p></div></details>`}
 // ---------- 方向键 ----------
@@ -1363,7 +1380,7 @@ function goStep(d){const l=Lm[S.cur];let i=S.curStep+d;const li=D.lessons.findIn
 function goLesson(d){const li=D.lessons.findIndex(x=>x.id===S.cur)+d;if(li>=0&&li<D.lessons.length)location.hash='lesson-'+D.lessons[li].id+'-0'}
 document.addEventListener('keydown',e=>{if(view!=='lesson'||e.altKey||e.ctrlKey||e.metaKey)return;if(e.target.closest('input,textarea,select,[contenteditable]'))return;if($$('.modal.on').length)return;
  const m={ArrowLeft:()=>goStep(-1),ArrowRight:()=>goStep(1),ArrowUp:()=>goLesson(-1),ArrowDown:()=>goLesson(1)}[e.key];if(m){e.preventDefault();m()}});
-$('#pad').addEventListener('click',e=>{const b=e.target.closest('[data-pad]');if(!b)return;({left:()=>goStep(-1),right:()=>goStep(1),up:()=>goLesson(-1),down:()=>goLesson(1)})[b.dataset.pad]()});
+$('#pad').addEventListener('click',e=>{const b=e.target.closest('[data-pad]');if(!b)return;if(SR.total&&(b.dataset.pad==='left'||b.dataset.pad==='right')){searchStep(b.dataset.pad==='right'?1:-1);return}({left:()=>goStep(-1),right:()=>goStep(1),up:()=>goLesson(-1),down:()=>goLesson(1)})[b.dataset.pad]()});
 // ---------- 计时与离开检测 ----------
 let lastAct=Date.now(),awayStart=null,lastTick=Date.now();
 const IDLE=180000;
@@ -1434,7 +1451,7 @@ function selectPt(id){
  <p style="margin:0 0 8px"><b>题目：</b>${qs.length?`${qm}/${qs.length} 已掌握`:'暂无'}</p>
  <p class="small" style="margin:0 0 8px">来源：${p.src.map(s=>srcLabel(s.source)).join('；')}</p>
  <label class="mast" style="margin:0 0 8px"><input type="checkbox" data-pc="${id}" ${S.pc[id]?'checked':''}>我已掌握这个知识点</label>${jump}`;
- if(window.innerWidth<900)$('#panel').scrollIntoView({behavior:'smooth',block:'start'})}
+ if(window.innerWidth<900)$('#panel').scrollIntoView({behavior:'smooth',block:'start'});SR.selPt=id;searchApply()}
 document.addEventListener('change',e=>{const c=e.target.closest('[data-pc]');if(c){S.pc[c.dataset.pc]=c.checked;if(!c.checked)delete S.pc[c.dataset.pc];save();paintMastered();renderPlist()}});
 
 function renderPlist(){
@@ -1487,6 +1504,85 @@ $('#codeImport').onclick=()=>{const raw=$('#codeIn').value.trim().split('\n').po
 $('#resetAll').onclick=()=>{try{localStorage.setItem(BKEY,JSON.stringify(S))}catch(e){}S=blank();save();$('#restoreAll').style.display='';updProg();route();toast('已清空全部记录',()=>restore())};
 function restore(){try{const r=localStorage.getItem(BKEY);if(r){S=Object.assign(blank(),JSON.parse(r));save();updProg();route();$('#restoreAll').style.display='none';toast('已恢复')}}catch(e){}}
 $('#restoreAll').onclick=restore;
+
+// ---------- 全站搜索 ----------
+const SR={q:'',locs:[],li:-1,mi:-1,groups:[],total:0,pending:null,selPt:null};
+const NZM={'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁺':'+','⁻':'-','−':'-','–':'-','—':'-','（':'(','）':')','，':',','：':':','　':' '};
+function nz(s){let o='';for(const c of s){const m=NZM[c];if(m){o+=m;continue}const l=c.toLowerCase();o+=(l.length===c.length?l:c)}return o}
+const _dp=new DOMParser();
+function plainOf(html){html=String(html||'').replace(/\$\$[\s\S]*?\$\$/g,' ').replace(/\$[^$]*?\$/g,' ');return (_dp.parseFromString('<div>'+html+'</div>','text/html').body.textContent||'').replace(/\s+/g,' ')}
+let SIDX=null;
+function buildIdx(){SIDX=[];
+ D.lessons.forEach(l=>{l.steps.forEach((s,i)=>{const qs=(s.q||[]).map(id=>{const q=Qm[id];return q?[q.zh,...(q.options||q.items||[])].join(' '):''}).join(' ');
+   SIDX.push({type:'step',key:'step:'+l.id+':'+i,hash:'lesson-'+l.id+'-'+i,g:'课堂',label:`${D.lesson_label[l.id]} 第 ${i+1} 步 · ${s.title}`,text:(s.title+' '+plainOf(s.body)+' '+plainOf(qs))})});
+  SIDX.push({type:'step',key:'step:'+l.id+':'+l.steps.length,hash:'lesson-'+l.id+'-'+l.steps.length,g:'课堂',label:`${D.lesson_label[l.id]} 逻辑主线`,text:(l.storyline||[]).map(x=>x.role+' '+x.text).join(' ')})});
+ D.points.forEach(p=>SIDX.push({type:'pt',key:'pt:'+p.id,hash:'pt-'+p.id,g:'知识点',label:`#${p.no} ${p.title}`,text:p.title+' '+p.full+' 掌握标准：'+p.mastery}));
+ const lib=Object.values(D.papers).map(p=>[p.cite,p.journal,p.title,p.studied,p.method,p.finding,'doi:'+p.doi,p.license,p.depth].join(' ')).join(' ')+' '+Object.values(D.figs||{}).map(f=>[f.label,f.title,plainOf(f.what),plainOf(f.how),plainOf(f.key)].join(' ')).join(' ');
+ SIDX.push({type:'lib',key:'lib',hash:'lib',g:'文献库',label:'文献库（全部论文卡片与原文图）',text:lib});
+ SIDX.push({type:'gl',key:'gl',hash:null,g:'术语表',label:'术语表（含全部缩写）',text:D.glossary.map(g=>[g.zh,g.en,g.def].join(' ')).join(' ')})}
+function countIn(text,q){let n=0,i=0;const t=nz(text);while((i=t.indexOf(q,i))>=0){n++;i+=q.length}return n}
+function snip(text,q){const i=nz(text).indexOf(q);if(i<0)return '';const a=Math.max(0,i-22),b=Math.min(text.length,i+q.length+28);return (a>0?'…':'')+esc(text.slice(a,i))+'<mark class="sh">'+esc(text.slice(i,i+q.length))+'</mark>'+esc(text.slice(i+q.length,b))+(b<text.length?'…':'')}
+function searchRun(raw){SR.q=nz(raw.trim());SR.li=-1;SR.mi=-1;SR.pending=null;
+ if(!SR.q){SR.locs=[];SR.total=0;clearMarks(document);searchUI();return}
+ if(!SIDX)buildIdx();SR.locs=SIDX.map(x=>({...x,n:countIn(x.text,SR.q)})).filter(x=>x.n>0);
+ SR.total=SR.locs.reduce((a,x)=>a+x.n,0);const k=curLocKey();const j=SR.locs.findIndex(x=>x.key===k);if(j>=0)SR.li=j;
+ searchUI();renderSres();searchApply(true)}
+function searchUI(){const has=!!SR.q;$('#sbox').classList.toggle('has',has);$('#pad').classList.toggle('searching',SR.total>0);
+ let c='';if(has){if(!SR.total)c='无结果';else{let g=0;for(let i=0;i<SR.li;i++)g+=SR.locs[i].n;c=(SR.li>=0&&SR.mi>=0?(g+SR.mi+1)+' / ':'共 ')+SR.total+(SR.li>=0&&SR.mi>=0?'':' 处')}}$('#scount').textContent=c}
+function renderSres(){const el=$('#sres');if(!SR.q){el.classList.remove('on');return}
+ if(!SR.total){el.innerHTML='<div class="sf">没有找到。可以试试换个说法，例如中文名、英文缩写或作者姓氏。</div>';return}
+ let h='',lg='';SR.locs.forEach((x,i)=>{if(x.g!==lg){h+=`<div class="sg">${x.g}</div>`;lg=x.g}h+=`<button class="si${i===SR.li?' on':''}" data-si="${i}"><div class="sl"><span>${esc(x.label)}</span><span class="small">${x.n} 处</span></div><div class="sn">${snip(x.text,SR.q)}</div></button>`});
+ el.innerHTML=h+'<div class="sf">Enter 或 → 下一个，Shift+Enter 或 ← 上一个（跳过一次后，在输入框里也能直接用 ← →）；点上面任一条直接跳过去。按 Esc 或 × 退出搜索后，方向键恢复翻页。</div>'}
+function curLocKey(){if($('#mGl').classList.contains('on'))return 'gl';if(view==='lesson')return 'step:'+S.cur+':'+S.curStep;if(view==='overview'&&sub==='lib')return 'lib';if(view==='overview'&&sub==='map'&&SR.selPt)return 'pt:'+SR.selPt;return ''}
+function curRoot(){if($('#mGl').classList.contains('on'))return $('#gllist');if(view==='lesson')return $('#stage .card');if(view==='overview'&&sub==='lib')return $('#lib');if(view==='overview'&&sub==='map')return $('#panel');if(view==='practice')return $('#practice');return null}
+function clearMarks(root){(root||document).querySelectorAll('mark.sh').forEach(m=>{if(m.closest('#sres'))return;const p=m.parentNode;while(m.firstChild)p.insertBefore(m.firstChild,m);p.removeChild(m);p.normalize()})}
+function markAll(root,q){const nodes=[],starts=[];let full='';
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('script,style,mjx-container,svg,textarea,.timer,.keys')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+ let n;while(n=w.nextNode()){nodes.push(n);starts.push(full.length);full+=n.data}
+ const t=nz(full),hits=[];let i=0;while((i=t.indexOf(q,i))>=0){hits.push(i);i+=q.length}
+ const groups=hits.map(()=>[]);
+ for(let h=hits.length-1;h>=0;h--){const a=hits[h],b=a+q.length;
+  for(let k=nodes.length-1;k>=0;k--){const s=starts[k],e=s+nodes[k].data.length;if(e<=a||s>=b)continue;
+   const r=document.createRange();r.setStart(nodes[k],Math.max(a,s)-s);r.setEnd(nodes[k],Math.min(b,e)-s);const m=document.createElement('mark');m.className='sh';try{r.surroundContents(m);groups[h].unshift(m)}catch(_){}}}
+ return groups.filter(g=>g.length)}
+function searchApply(quiet){const root=curRoot();if(!root)return;clearMarks(root);if(!SR.q){SR.groups=[];return}
+ SR.groups=markAll(root,SR.q);const k=curLocKey();const j=SR.locs.findIndex(x=>x.key===k);
+ if(j>=0&&SR.groups.length&&SR.locs[j].n!==SR.groups.length){SR.total+=SR.groups.length-SR.locs[j].n;SR.locs[j].n=SR.groups.length}
+ const pd=SR.pending;SR.pending=null;
+ if(pd&&j===pd.li){SR.li=j;if(!SR.groups.length){SR.total-=SR.locs[j].n;SR.locs[j].n=0;if((pd.tries||0)<SR.locs.length)return gotoLoc(nextLoc(j,pd.dir),pd.dir,(pd.tries||0)+1);searchUI();return}
+  SR.mi=pd.dir<0?SR.groups.length-1:0;focusMark()}
+ else if(j>=0&&!quiet){SR.li=j;SR.mi=-1}
+ else if(j>=0&&SR.li!==j){SR.li=j;SR.mi=-1}
+ if(SR.mi>=0&&SR.groups[SR.mi])SR.groups[SR.mi].forEach(m=>m.classList.add('cur'));searchUI()}
+function focusMark(){SR.groups.forEach(g=>g.forEach(m=>m.classList.remove('cur')));const g=SR.groups[SR.mi];if(!g)return;g.forEach(m=>m.classList.add('cur'));
+ let d=g[0].closest('details');while(d){d.open=true;d=d.parentElement&&d.parentElement.closest('details')}
+ g[0].scrollIntoView({block:'center',behavior:'smooth'});searchUI();$$('#sres .si').forEach(b=>b.classList.toggle('on',+b.dataset.si===SR.li))}
+function nextLoc(i,dir){const L=SR.locs.length;for(let s=1;s<=L;s++){const j=((i+dir*s)%L+L)%L;if(SR.locs[j].n>0)return j}return i}
+function gotoLoc(i,dir,tries){const x=SR.locs[i];if(!x)return;SR.pending={li:i,dir,tries};SR.mi=-1;
+ if(x.type!=='gl')$('#mGl').classList.remove('on');
+ if(x.type==='gl'){$('#glq').value='';renderGl();$('#mGl').classList.add('on');searchApply();return}
+ if(curLocKey()===x.key){searchApply();return}
+ if(x.type==='pt'&&location.hash==='#'+x.hash){route();return}
+ if(location.hash==='#'+x.hash)route();else location.hash=x.hash}
+function searchStep(dir){if(!SR.total)return;SR.jumped=true;$('#sres').classList.remove('on');
+ const k=curLocKey();const j=SR.locs.findIndex(x=>x.key===k);
+ if(j>=0&&j===SR.li&&SR.groups.length){const m=SR.mi+dir;if(SR.mi<0&&dir<0){SR.mi=SR.groups.length-1;return focusMark()}if(m>=0&&m<SR.groups.length){SR.mi=m;return focusMark()}
+  return gotoLoc(nextLoc(j,dir),dir)}
+ if(j>=0&&SR.groups.length&&SR.mi<0){SR.li=j;SR.mi=dir>0?0:SR.groups.length-1;return focusMark()}
+ const start=SR.li>=0?SR.li:(dir>0?-1:0);gotoLoc(SR.li>=0?nextLoc(SR.li,dir):(dir>0?0:SR.locs.length-1),dir)}
+let _st;$('#sq').addEventListener('input',e=>{SR.jumped=false;clearTimeout(_st);_st=setTimeout(()=>{searchRun(e.target.value);$('#sres').classList.toggle('on',!!SR.q)},180)});
+$('#sq').addEventListener('focus',()=>{if(SR.q){renderSres();$('#sres').classList.add('on')}});
+$('#sq').addEventListener('keydown',e=>{if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&SR.jumped&&SR.total&&!e.shiftKey){e.preventDefault();searchStep(e.key==='ArrowRight'?1:-1);return}
+ if(e.key==='Enter'||e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(nz(e.target.value.trim())!==SR.q)searchRun(e.target.value);searchStep(e.key==='ArrowUp'||(e.key==='Enter'&&e.shiftKey)?-1:1)}
+ else if(e.key==='Escape'){e.preventDefault();if($('#sres').classList.contains('on'))$('#sres').classList.remove('on');else{e.target.value='';searchRun('');e.target.blur()}}});
+$('#sres').addEventListener('mousedown',e=>{const b=e.target.closest('[data-si]');if(!b)return;e.preventDefault();SR.jumped=true;$('#sres').classList.remove('on');gotoLoc(+b.dataset.si,1)});
+document.addEventListener('mousedown',e=>{if(!e.target.closest('#sbox'))$('#sres').classList.remove('on')});
+$('#snext').onclick=()=>searchStep(1);$('#sprev').onclick=()=>searchStep(-1);$('#sx').onclick=()=>{$('#sq').value='';searchRun('')};
+document.addEventListener('keydown',e=>{
+ if((e.ctrlKey||e.metaKey)&&!e.altKey&&e.key.toLowerCase()==='f'){if(document.activeElement===$('#sq'))return;e.preventDefault();$('#sq').focus();$('#sq').select();return}
+ if(!SR.total||e.altKey||e.ctrlKey||e.metaKey)return;if(e.target.closest('input,textarea,select,[contenteditable]'))return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();e.stopImmediatePropagation();searchStep(e.key==='ArrowRight'?1:-1)}
+ else if(e.key==='Escape'&&!$$('.modal.on').length){$('#sq').value='';searchRun('')}},true);
 route();updProg();
 }
 </script>
