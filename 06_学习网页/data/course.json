@@ -893,7 +893,12 @@
    "cluster": "c-tfa",
    "cat": "base",
    "no": 20,
-   "where": []
+   "where": [
+    [
+     "L6",
+     1
+    ]
+   ]
   },
   {
    "id": "e-atm",
@@ -925,7 +930,12 @@
    "cluster": "c-tfa",
    "cat": "base",
    "no": 21,
-   "where": []
+   "where": [
+    [
+     "L6",
+     2
+    ]
+   ]
   },
   {
    "id": "e-fate",
@@ -955,7 +965,12 @@
    "cluster": "c-tfa",
    "cat": "base",
    "no": 22,
-   "where": []
+   "where": [
+    [
+     "L6",
+     3
+    ]
+   ]
   },
   {
    "id": "e-tox",
@@ -984,7 +999,12 @@
    "cluster": "c-tfa",
    "cat": "base",
    "no": 23,
-   "where": []
+   "where": [
+    [
+     "L6",
+     4
+    ]
+   ]
   },
   {
    "id": "d-species",
@@ -1016,7 +1036,12 @@
    "cluster": "c-mech",
    "cat": "base",
    "no": 24,
-   "where": []
+   "where": [
+    [
+     "L7",
+     1
+    ]
+   ]
   },
   {
    "id": "d-whyoh",
@@ -1048,7 +1073,12 @@
    "cluster": "c-mech",
    "cat": "base",
    "no": 25,
-   "where": []
+   "where": [
+    [
+     "L7",
+     2
+    ]
+   ]
   },
   {
    "id": "d-kin",
@@ -1076,7 +1106,12 @@
    "cluster": "c-measure",
    "cat": "method",
    "no": 26,
-   "where": []
+   "where": [
+    [
+     "L7",
+     3
+    ]
+   ]
   },
   {
    "id": "d-qy",
@@ -1105,7 +1140,12 @@
    "cluster": "c-measure",
    "cat": "method",
    "no": 27,
-   "where": []
+   "where": [
+    [
+     "L7",
+     4
+    ]
+   ]
   },
   {
    "id": "d-lmct",
@@ -1318,7 +1358,12 @@
    "cluster": "c-mech",
    "cat": "base",
    "no": 33,
-   "where": []
+   "where": [
+    [
+     "L7",
+     5
+    ]
+   ]
   },
   {
    "id": "m-bio",
@@ -1343,7 +1388,12 @@
    "cluster": "c-tech",
    "cat": "spec",
    "no": 34,
-   "where": []
+   "where": [
+    [
+     "L8",
+     1
+    ]
+   ]
   },
   {
    "id": "m-eaq",
@@ -1375,7 +1425,12 @@
    "cluster": "c-tech",
    "cat": "spec",
    "no": 35,
-   "where": []
+   "where": [
+    [
+     "L8",
+     3
+    ]
+   ]
   },
   {
    "id": "m-bdd",
@@ -1400,7 +1455,12 @@
    "cluster": "c-tech",
    "cat": "spec",
    "no": 36,
-   "where": []
+   "where": [
+    [
+     "L8",
+     4
+    ]
+   ]
   },
   {
    "id": "m-eb",
@@ -1425,7 +1485,12 @@
    "cluster": "c-tech",
    "cat": "spec",
    "no": 37,
-   "where": []
+   "where": [
+    [
+     "L8",
+     4
+    ]
+   ]
   },
   {
    "id": "m-hydro",
@@ -1450,7 +1515,12 @@
    "cluster": "c-tech",
    "cat": "spec",
    "no": 38,
-   "where": []
+   "where": [
+    [
+     "L8",
+     4
+    ]
+   ]
   },
   {
    "id": "m-culmct",
@@ -1512,7 +1582,12 @@
    "cluster": "c-tech",
    "cat": "spec",
    "no": 40,
-   "where": []
+   "where": [
+    [
+     "L8",
+     2
+    ]
+   ]
   },
   {
    "id": "m-compare",
@@ -1570,7 +1645,12 @@
    "cluster": "c-lit",
    "cat": "lit",
    "no": 41,
-   "where": []
+   "where": [
+    [
+     "L8",
+     5
+    ]
+   ]
   },
   {
    "id": "a-ic",
@@ -1595,7 +1675,12 @@
    "cluster": "c-measure",
    "cat": "method",
    "no": 42,
-   "where": []
+   "where": [
+    [
+     "L9",
+     1
+    ]
+   ]
   },
   {
    "id": "a-nmr",
@@ -1620,7 +1705,12 @@
    "cluster": "c-measure",
    "cat": "method",
    "no": 43,
-   "where": []
+   "where": [
+    [
+     "L9",
+     2
+    ]
+   ]
   },
   {
    "id": "a-lcms",
@@ -1645,7 +1735,12 @@
    "cluster": "c-measure",
    "cat": "method",
    "no": 44,
-   "where": []
+   "where": [
+    [
+     "L9",
+     3
+    ]
+   ]
   },
   {
    "id": "a-gc",
@@ -1670,7 +1765,12 @@
    "cluster": "c-measure",
    "cat": "method",
    "no": 45,
-   "where": []
+   "where": [
+    [
+     "L9",
+     3
+    ]
+   ]
   },
   {
    "id": "a-fmb",
@@ -1706,7 +1806,12 @@
    "cluster": "c-measure",
    "cat": "method",
    "no": 46,
-   "where": []
+   "where": [
+    [
+     "L9",
+     4
+    ]
+   ]
   },
   {
    "id": "a-safety",
@@ -1726,7 +1831,12 @@
    "cluster": "c-measure",
    "cat": "method",
    "no": 47,
-   "where": []
+   "where": [
+    [
+     "L9",
+     6
+    ]
+   ]
   },
   {
    "id": "a-fit",
@@ -1751,7 +1861,12 @@
    "cluster": "c-measure",
    "cat": "method",
    "no": 48,
-   "where": []
+   "where": [
+    [
+     "L9",
+     5
+    ]
+   ]
   },
   {
    "id": "r-guo",
@@ -2043,7 +2158,12 @@
    "cluster": "c-lit",
    "cat": "lit",
    "no": 57,
-   "where": []
+   "where": [
+    [
+     "L10",
+     1
+    ]
+   ]
   },
   {
    "id": "l-structure",
@@ -2063,7 +2183,12 @@
    "cluster": "c-lit",
    "cat": "lit",
    "no": 58,
-   "where": []
+   "where": [
+    [
+     "L10",
+     2
+    ]
+   ]
   },
   {
    "id": "l-evidence",
@@ -2093,7 +2218,12 @@
    "cluster": "c-lit",
    "cat": "lit",
    "no": 59,
-   "where": []
+   "where": [
+    [
+     "L10",
+     3
+    ]
+   ]
   },
   {
    "id": "s-read",
@@ -2123,7 +2253,12 @@
    "cluster": "c-lit",
    "cat": "lit",
    "no": 60,
-   "where": []
+   "where": [
+    [
+     "L10",
+     4
+    ]
+   ]
   },
   {
    "id": "s-gap",
@@ -2157,7 +2292,12 @@
    "cluster": "c-design",
    "cat": "method",
    "no": 61,
-   "where": []
+   "where": [
+    [
+     "L10",
+     5
+    ]
+   ]
   }
  ],
  "storyline": [
@@ -2296,7 +2436,7 @@
      ],
      "en": "treatment train",
      "role": 2,
-     "body": "\n<p>现有方法可以分成两大类：\"<b>搬走</b>\"和\"<b>拆掉</b>\"。</p>\n<table class=\"tbl\"><tr><th>类别</th><th>方法</th><th>一句话现状</th></tr>\n<tr><td>搬走（分离浓缩）</td><td>反渗透、离子交换、改性活性炭、电渗析</td><td>反渗透能完全截留，是唯一能在水厂用的手段，但只是把 TFA 浓缩起来</td></tr>\n<tr><td>拆掉（降解）</td><td>水合电子（UV/亚硫酸盐）</td><td>48 h 脱氟 91–98%，需强碱、除氧</td></tr>\n<tr><td></td><td>BDD 电化学</td><td>能完全脱氟，但会生成高氯酸盐</td></tr>\n<tr><td></td><td>电子束</td><td>常温完全矿化，工业前景好，待验证</td></tr>\n<tr><td></td><td>水热 + 碱</td><td>不加碱会生成温室气体氟仿</td></tr>\n<tr><td></td><td>Cu–LMCT 光化学</td><td>乙腈中 TFA 60 min 脱氟 >99%；<b>换成水，脱氟率从 100% 跌到约 5%</b>（以 PFOA 测）</td></tr>\n<tr><td></td><td>生物法</td><td>无法重复，基本不可行</td></tr></table>\n<p>现实可行的路线是\"<b>先搬走浓缩，再集中拆掉</b>\"。你感兴趣的研究方向 2，就是表里最后一种\"光化学\"方法的升级：<b>让它在水里也能工作</b>。</p>\n<p>你的学习路线：化学基础速补（第 1–3 课）→ 有机氟化学（第 4 课）→ 降解原理中的 LMCT 与脱氟指标（第 5 课）→ 研究方向 2 专题。环境科学、其他方法和实验分析三块会在后续批次补上，在\"总览 → 地图\"里能看到全貌。</p><section class=\"evid\"><h3>证据与文献</h3>\n<p>表中每一行都有对应的原始论文。下面这张图是 Guo 2025 作者自己整理的\"TFA 降解方法对比\"，可以直观感受各方法在时间和彻底程度上的差距。</p>\n<figure class=\"pfig\" id=\"fig-guo-f7\"><img src=\"img/41467_2025_66739_Fig7_HTML.jpg\" alt=\"与其他方法的对比：PFOA（a）与 TFA（b）\" loading=\"lazy\" data-zoom=\"img/41467_2025_66739_Fig7_HTML.jpg\"><figcaption><div class=\"flab\">Guo 2025 原文 Fig. 7　与其他方法的对比：PFOA（a）与 TFA（b）</div><dl><dt>这张图是什么</dt><dd>作者把本文方法与文献中其他方法的降解率（蓝色，左轴）和脱氟率（红色，右轴）画在同一张图里，横轴是所需时间。b 图专门比较 TFA。</dd><dt>怎么看</dt><dd>每个椭圆代表一篇文献的方法，椭圆里上方的蓝点是降解率、下方的红点是脱氟率；两点差得越远，说明'去除了但没脱氟'越严重。越靠左上角，方法越快越彻底。b 图横轴有截断，最右边的水热碱法需要约 300 h。</dd><dt>能看出什么</dt><dd>TFA 那张图里，本文方法在左上角（约 2 h、接近 100%），其他光催化、化学还原方法要几十小时或脱氟率低。<b>但要注意：这些方法的溶剂、浓度、光源都不同，</b>这张图是作者自己挑选的对比，只能看出量级差距，不能直接当作公平比较。</dd><dt>出处</dt><dd>Guo, Zhang, Yu, Fang, Sun 2025，<i>Nature Communications 16</i>，<a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a>。原图未经修改，按 CC BY-NC-ND 4.0 许可转载；点击图片可放大。</dd></dl></figcaption></figure>\n<p><b>名词说明</b>：表中的\"水合电子\"方法属于<b>高级还原过程</b>（advanced reduction process, ARP）：用紫外光照射亚硫酸盐、碘化物等，产生强还原性的水合电子 e⁻aq，给污染物\"塞电子\"。与之相对的是<b>高级氧化过程</b>（advanced oxidation process, AOP），靠 •OH 等强氧化剂\"夺电子\"。水处理中最常用的是 AOP，但它对 TFA 几乎无效；ARP 对 TFA 有效，代价是需要高 pH、除氧。第 7 课会系统比较这两类过程。</p>\n<details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Bentel 等 2019</b> · <i>Environmental Science & Technology 53: 3718–3728</i> <span class=\"chip\">读取深度：全文（工具摘要）</span></summary><div class=\"pcb\"><p class=\"ptitle\">Defluorination of Per- and Polyfluoroalkyl Substances (PFASs) with Hydrated Electrons: Structural Dependence and Implications to PFAS Remediation and Management</p><p><b>研究了什么：</b>34 种结构不同的 PFAS 在水合电子作用下的降解与脱氟，以及结构与反应性的关系</p><p><b>怎么做的：</b>UV/亚硫酸盐体系：18 W 低压汞灯（254 nm），10 mM Na₂SO₃，pH 9.5（5 mM NaHCO₃ 缓冲），20 °C，PFAS 25 µM，600 mL，取样至 48 h；配合 DFT 计算 C–F 键解离能</p><p><b>发现：</b>C2–C10 的全氟羧酸衰减与脱氟程度相近；TFA（CF₃COO⁻）衰减比更长链的慢，但 48 h 脱氟达 98.2% ± 5.0%（正文称 100%）；提出 DHEH（脱羧–羟基化–消除–水解）循环解释全脱氟；TFA 中 C–F 键解离能约 118–123 kcal/mol</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.8b06648\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.8b06648</a> · 许可：ACS 免费阅读</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiao, Zhang, Yang 等 2022</b> · <i>Chemical Engineering Journal（2022 年卷）</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoreductive defluorination of trifluoroacetic acid (TFA) in the aqueous phase by hydrated electrons</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>用 KI 作介体、UV 产生水合电子降解 TFA</p><p><b>怎么做的：</b>254 nm，pH 11.0，无氧，25 °C；最优 0.2 mM KI、0.05 mM TFA；离子色谱测 F⁻ 和小分子酸，GC-MS 测气相产物</p><p><b>发现：</b>48 h 释放 91.4% ± 1.1% 的氟；一级动力学 k = 0.147 ± 0.014 h⁻¹；产物有甲酸、乙酸，气相检出少量 CHF₃ 和 CF₄</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.cej.2021.132724\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.cej.2021.132724</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Kim, Elbert, Shchukina 等 2024</b> · <i>Nature Communications 15</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Integrating redox-electrodialysis and electrosorption for the removal of ultra-short- to long-chain PFAS</p><p><b>研究了什么：</b>用氧化还原聚合物电渗析从水中去除并浓缩 TFA 等超短链 PFAS，再与电化学销毁串联</p><p><b>怎么做的：</b>纳滤膜 + 水溶性氧化还原聚合物的电渗析装置；TFA 1 µM–1 mM；实际二级出水加标 10 µM；BDD 阳极对 1 mM TFA 做电化学脱氟</p><p><b>发现：</b>TFA 去除率 70–89%（随浓度升高而升高），实际二级出水中 82%；72 h 可把 TFA 浓缩到约 2.6 倍；BDD 6 h 使 TFA 完全降解和脱氟，但 20 mM 氯离子中 80% 以上被氧化成高氯酸盐</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a> · 许可：CC BY-NC-ND 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiang, Archirel, Hu, Ma, Mostafavi 2026</b> · <i>Nature Water</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">The O•−/electron tandem path for complete mineralization of trifluoroacetate and perfluorocarboxylic acids</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>在电离辐射产生的活性物种中寻找能完全矿化 TFA 的路径</p><p><b>怎么做的：</b>辐射化学（含商用电子束辐照）与理论计算</p><p><b>发现：</b>亲核的 O•⁻ 与 TFA 的反应速率常数为 5.1×10⁷ M⁻¹ s⁻¹，约为 e⁻aq 的 50 倍；O•⁻ 先氧化、e⁻aq 再还原，常温下完全转化为 F⁻ 和 CO₃²⁻；电子束下脱氟速率可达 0.27 mol L⁻¹ h⁻¹</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s44221-026-00632-x\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s44221-026-00632-x</a> · 许可：订阅（HAL 有作者稿）</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Guo, Zhang, Yu, Fang, Sun 2025</b> · <i>Nature Communications 16</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoexcited LMCT of Cu²⁺ perfluorocarboxylate for initiating efficient defluorination</p><p><b>研究了什么：</b>用 Cu²⁺ 与全氟羧酸根的配体–金属电荷转移（LMCT）在近紫外光下引发脱羧和完全脱氟</p><p><b>怎么做的：</b>标准条件：PFOA 0.1 mmol、NaOH 0.1 mmol（1 当量）、Cu(OTf)₂ 0.2 mmol（2 当量），乙腈 10 mL，365 nm LED，空气，室温（约 21 °C），300 min；用紫外–可见光谱、Job 法、原位红外、ESR、HPLC-MS/MS、¹⁹F NMR 与 DFT 研究机理</p><p><b>发现：</b>PFOA 300 min 内 100% 降解和脱氟；C2–C9 全氟羧酸链越短越快，TFA 60 min 降解与脱氟均 >99%；换成水、二氯甲烷、甲醇作溶剂时降解 36%、7%、18%，脱氟仅 5%、1%、3%；无氧几乎不反应；作者指出含氟铜盐和均相体系是局限，未来应开发非均相铜体系</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a> · 许可：CC BY-NC-ND 4.0</p></div></details></section>",
+     "body": "\n<p>现有方法可以分成两大类：\"<b>搬走</b>\"和\"<b>拆掉</b>\"。</p>\n<table class=\"tbl\"><tr><th>类别</th><th>方法</th><th>一句话现状</th></tr>\n<tr><td>搬走（分离浓缩）</td><td>反渗透、离子交换、改性活性炭、电渗析</td><td>反渗透能完全截留，是唯一能在水厂用的手段，但只是把 TFA 浓缩起来</td></tr>\n<tr><td>拆掉（降解）</td><td>水合电子（UV/亚硫酸盐）</td><td>48 h 脱氟 91–98%，需强碱、除氧</td></tr>\n<tr><td></td><td>BDD 电化学</td><td>能完全脱氟，但会生成高氯酸盐</td></tr>\n<tr><td></td><td>电子束</td><td>常温完全矿化，工业前景好，待验证</td></tr>\n<tr><td></td><td>水热 + 碱</td><td>不加碱会生成温室气体氟仿</td></tr>\n<tr><td></td><td>Cu–LMCT 光化学</td><td>乙腈中 TFA 60 min 脱氟 >99%；<b>换成水，脱氟率从 100% 跌到约 5%</b>（以 PFOA 测）</td></tr>\n<tr><td></td><td>生物法</td><td>无法重复，基本不可行</td></tr></table>\n<p>现实可行的路线是\"<b>先搬走浓缩，再集中拆掉</b>\"。你感兴趣的研究方向 2，就是表里最后一种\"光化学\"方法的升级：<b>让它在水里也能工作</b>。</p>\n<p>你的学习路线：化学基础速补（第 1–3 课）→ 有机氟化学（第 4 课）→ 降解原理中的 LMCT 与脱氟指标（第 5 课）→ 研究方向 2 专题 → TFA 环境科学（第 6 课）→ 降解原理进阶（第 7 课）→ 技术路线全景（第 8 课）→ 实验与测量（第 9 课）→ 文献研读与一页纸计划（第 10 课）。方向 2 专题放得早，是为了尽早让你知道\"学这些是为了什么\"；第 6–10 课学完后，建议回头再读一遍方向 2 专题。在\"总览 → 地图\"里能看到全貌。</p><section class=\"evid\"><h3>证据与文献</h3>\n<p>表中每一行都有对应的原始论文。下面这张图是 Guo 2025 作者自己整理的\"TFA 降解方法对比\"，可以直观感受各方法在时间和彻底程度上的差距。</p>\n<figure class=\"pfig\" id=\"fig-guo-f7\"><img src=\"img/41467_2025_66739_Fig7_HTML.jpg\" alt=\"与其他方法的对比：PFOA（a）与 TFA（b）\" loading=\"lazy\" data-zoom=\"img/41467_2025_66739_Fig7_HTML.jpg\"><figcaption><div class=\"flab\">Guo 2025 原文 Fig. 7　与其他方法的对比：PFOA（a）与 TFA（b）</div><dl><dt>这张图是什么</dt><dd>作者把本文方法与文献中其他方法的降解率（蓝色，左轴）和脱氟率（红色，右轴）画在同一张图里，横轴是所需时间。b 图专门比较 TFA。</dd><dt>怎么看</dt><dd>每个椭圆代表一篇文献的方法，椭圆里上方的蓝点是降解率、下方的红点是脱氟率；两点差得越远，说明'去除了但没脱氟'越严重。越靠左上角，方法越快越彻底。b 图横轴有截断，最右边的水热碱法需要约 300 h。</dd><dt>能看出什么</dt><dd>TFA 那张图里，本文方法在左上角（约 2 h、接近 100%），其他光催化、化学还原方法要几十小时或脱氟率低。<b>但要注意：这些方法的溶剂、浓度、光源都不同，</b>这张图是作者自己挑选的对比，只能看出量级差距，不能直接当作公平比较。</dd><dt>出处</dt><dd>Guo, Zhang, Yu, Fang, Sun 2025，<i>Nature Communications 16</i>，<a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a>。原图未经修改，按 CC BY-NC-ND 4.0 许可转载；点击图片可放大。</dd></dl></figcaption></figure>\n<p><b>名词说明</b>：表中的\"水合电子\"方法属于<b>高级还原过程</b>（advanced reduction process, ARP）：用紫外光照射亚硫酸盐、碘化物等，产生强还原性的水合电子 e⁻aq，给污染物\"塞电子\"。与之相对的是<b>高级氧化过程</b>（advanced oxidation process, AOP），靠 •OH 等强氧化剂\"夺电子\"。水处理中最常用的是 AOP，但它对 TFA 几乎无效；ARP 对 TFA 有效，代价是需要高 pH、除氧。第 7 课会系统比较这两类过程。</p>\n<details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Bentel 等 2019</b> · <i>Environmental Science & Technology 53: 3718–3728</i> <span class=\"chip\">读取深度：全文（工具摘要）</span></summary><div class=\"pcb\"><p class=\"ptitle\">Defluorination of Per- and Polyfluoroalkyl Substances (PFASs) with Hydrated Electrons: Structural Dependence and Implications to PFAS Remediation and Management</p><p><b>研究了什么：</b>34 种结构不同的 PFAS 在水合电子作用下的降解与脱氟，以及结构与反应性的关系</p><p><b>怎么做的：</b>UV/亚硫酸盐体系：18 W 低压汞灯（254 nm），10 mM Na₂SO₃，pH 9.5（5 mM NaHCO₃ 缓冲），20 °C，PFAS 25 µM，600 mL，取样至 48 h；配合 DFT 计算 C–F 键解离能</p><p><b>发现：</b>C2–C10 的全氟羧酸衰减与脱氟程度相近；TFA（CF₃COO⁻）衰减比更长链的慢，但 48 h 脱氟达 98.2% ± 5.0%（正文称 100%）；提出 DHEH（脱羧–羟基化–消除–水解）循环解释全脱氟；TFA 中 C–F 键解离能约 118–123 kcal/mol</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.8b06648\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.8b06648</a> · 许可：ACS 免费阅读</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiao, Zhang, Yang 等 2022</b> · <i>Chemical Engineering Journal（2022 年卷）</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoreductive defluorination of trifluoroacetic acid (TFA) in the aqueous phase by hydrated electrons</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>用 KI 作介体、UV 产生水合电子降解 TFA</p><p><b>怎么做的：</b>254 nm，pH 11.0，无氧，25 °C；最优 0.2 mM KI、0.05 mM TFA；离子色谱测 F⁻ 和小分子酸，GC-MS 测气相产物</p><p><b>发现：</b>48 h 释放 91.4% ± 1.1% 的氟；一级动力学 k = 0.147 ± 0.014 h⁻¹；产物有甲酸、乙酸，气相检出少量 CHF₃ 和 CF₄</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.cej.2021.132724\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.cej.2021.132724</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Kim, Elbert, Shchukina 等 2024</b> · <i>Nature Communications 15</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Integrating redox-electrodialysis and electrosorption for the removal of ultra-short- to long-chain PFAS</p><p><b>研究了什么：</b>用氧化还原聚合物电渗析从水中去除并浓缩 TFA 等超短链 PFAS，再与电化学销毁串联</p><p><b>怎么做的：</b>纳滤膜 + 水溶性氧化还原聚合物的电渗析装置；TFA 1 µM–1 mM；实际二级出水加标 10 µM；BDD 阳极对 1 mM TFA 做电化学脱氟</p><p><b>发现：</b>TFA 去除率 70–89%（随浓度升高而升高），实际二级出水中 82%；72 h 可把 TFA 浓缩到约 2.6 倍；BDD 6 h 使 TFA 完全降解和脱氟，但 20 mM 氯离子中 80% 以上被氧化成高氯酸盐</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a> · 许可：CC BY-NC-ND 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiang, Archirel, Hu, Ma, Mostafavi 2026</b> · <i>Nature Water</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">The O•−/electron tandem path for complete mineralization of trifluoroacetate and perfluorocarboxylic acids</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>在电离辐射产生的活性物种中寻找能完全矿化 TFA 的路径</p><p><b>怎么做的：</b>辐射化学（含商用电子束辐照）与理论计算</p><p><b>发现：</b>亲核的 O•⁻ 与 TFA 的反应速率常数为 5.1×10⁷ M⁻¹ s⁻¹，约为 e⁻aq 的 50 倍；O•⁻ 先氧化、e⁻aq 再还原，常温下完全转化为 F⁻ 和 CO₃²⁻；电子束下脱氟速率可达 0.27 mol L⁻¹ h⁻¹</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s44221-026-00632-x\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s44221-026-00632-x</a> · 许可：订阅（HAL 有作者稿）</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Guo, Zhang, Yu, Fang, Sun 2025</b> · <i>Nature Communications 16</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoexcited LMCT of Cu²⁺ perfluorocarboxylate for initiating efficient defluorination</p><p><b>研究了什么：</b>用 Cu²⁺ 与全氟羧酸根的配体–金属电荷转移（LMCT）在近紫外光下引发脱羧和完全脱氟</p><p><b>怎么做的：</b>标准条件：PFOA 0.1 mmol、NaOH 0.1 mmol（1 当量）、Cu(OTf)₂ 0.2 mmol（2 当量），乙腈 10 mL，365 nm LED，空气，室温（约 21 °C），300 min；用紫外–可见光谱、Job 法、原位红外、ESR、HPLC-MS/MS、¹⁹F NMR 与 DFT 研究机理</p><p><b>发现：</b>PFOA 300 min 内 100% 降解和脱氟；C2–C9 全氟羧酸链越短越快，TFA 60 min 降解与脱氟均 >99%；换成水、二氯甲烷、甲醇作溶剂时降解 36%、7%、18%，脱氟仅 5%、1%、3%；无氧几乎不反应；作者指出含氟铜盐和均相体系是局限，未来应开发非均相铜体系</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a> · 许可：CC BY-NC-ND 4.0</p></div></details></section>",
      "papers": [
       "bentel2019",
       "guo2025",
@@ -2859,7 +2999,7 @@
      "points": [],
      "en": "",
      "role": 0,
-     "body": "\n<p>上一课的结论是：•OH 打不开 TFA，必须另找进攻点。这节课讲方向 2 用到的那条路：<b>用光让铜从 TFA 的羧酸根上\"借走\"一个电子 → 羧基以 CO<sub>2</sub> 形式脱掉 → CF<sub>3</sub>• 一步步吐出三个氟</b>。最后讲怎样用数据证明氟真的被\"吐\"出来了。</p>\n<p class=\"lbl\">学完你应该能：</p><ol><li>画出 LMCT 的电子去向；</li><li>写出脱羧反应；</li><li>按步骤写出 CF<sub>3</sub>• 怎样释放三个 F⁻；</li><li>说明 CHF<sub>3</sub> 为什么是要专门检测的副产物；</li><li>根据数据算脱氟率和氟质量平衡。</li></ol>\n<p class=\"small\">本课是\"降解化学原理\"模块中与方向 2 直接相关的部分；活性物种家族、动力学进阶、电化学等内容在后续批次补上。</p>",
+     "body": "\n<p>上一课的结论是：•OH 打不开 TFA，必须另找进攻点。这节课讲方向 2 用到的那条路：<b>用光让铜从 TFA 的羧酸根上\"借走\"一个电子 → 羧基以 CO<sub>2</sub> 形式脱掉 → CF<sub>3</sub>• 一步步吐出三个氟</b>。最后讲怎样用数据证明氟真的被\"吐\"出来了。</p>\n<p class=\"lbl\">学完你应该能：</p><ol><li>画出 LMCT 的电子去向；</li><li>写出脱羧反应；</li><li>按步骤写出 CF<sub>3</sub>• 怎样释放三个 F⁻；</li><li>说明 CHF<sub>3</sub> 为什么是要专门检测的副产物；</li><li>根据数据算脱氟率和氟质量平衡。</li></ol>\n<p class=\"small\">本课是\"降解化学原理\"模块中与方向 2 直接相关的部分；活性物种家族、动力学进阶、能效指标和电化学在<a href=\"#lesson-L7-0\">第 7 课</a>。</p>",
      "papers": [],
      "q": []
     },
@@ -3201,6 +3341,780 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L6",
+   "title": "TFA 环境科学：从哪来、到哪去、伤害谁",
+   "module": "M2",
+   "points": [
+    "e-sources",
+    "e-atm",
+    "e-fate",
+    "e-tox"
+   ],
+   "steps": [
+    {
+     "title": "这节课解决什么问题",
+     "min": 3,
+     "points": [],
+     "en": "",
+     "role": 0,
+     "body": "\n<p>第 0 课只说了\"TFA 多、久、可能有害\"。这一课把这三个判断背后的证据链拆开：<b>它从哪里来</b>（来源），<b>怎样进入环境</b>（大气生成与沉降），<b>为什么只增不减</b>（迁移与积累），<b>到底有多危险</b>（毒理与监管）。这些内容是你以后写论文引言、向别人解释\"为什么要研究 TFA\"的全部弹药。</p>\n<p class=\"lbl\">学完你应该能：</p><ol><li>列出 TFA 的四类来源，并说出最大的增长来源是什么；</li><li>写出 HFO-1234yf 在大气中生成 TFA 的主要步骤；</li><li>用三条理由解释 TFA 为什么不可逆积累；</li><li>区分\"危害分类\"和\"实际风险\"，并用 ADI 做一次暴露估算。</li></ol>\n<p class=\"note\">和你的课题组的关系：组里研究的新型含氟气体，正是 TFA 的主要来源之一；组里做的\"含氟气体与 OH 自由基反应\"研究，正是这一课第 3 步讲的大气生成过程。这一课也是研究方向 1（低 TFA 产率分子设计）的基础。</p>",
+     "papers": [],
+     "q": []
+    },
+    {
+     "title": "TFA 从哪里来：四类来源",
+     "min": 12,
+     "points": [
+      "e-sources"
+     ],
+     "en": "sources: refrigerants, pesticides, pharmaceuticals, industry",
+     "role": 0,
+     "body": "\n<p><b>一句话结论</b>：TFA 的来源非常分散，其中增长最快的是新一代汽车空调制冷剂 HFO-1234yf。</p>\n<p><b>为什么要先搞清来源</b>：治理一种污染物，最有效的办法通常是从源头减少它。TFA 一旦进入水里就几乎去不掉（第 8 课会讲），所以\"哪里来的、能不能少排\"本身就是研究重点。Arp 2024 系统整理了来源，可以归为四类：</p>\n<table class=\"tbl\"><tr><th>来源</th><th>典型例子</th><th>怎么变成 TFA</th><th>规模（文献估算）</th></tr>\n<tr><td>含氟气体</td><td>汽车空调制冷剂 HFO-1234yf，上一代 HFC-134a，发泡剂</td><td>在大气中被 OH 自由基氧化，产物遇水生成 TFA（下一步详解）</td><td>仅 HFO-1234yf 在欧盟：2020 年约 6900 t/年，2050 年可能约 47650 t/年；德国制冷剂和发泡剂合计约 2000 t/年</td></tr>\n<tr><td>含 CF<sub>3</sub> 的农药</td><td>氟噻草胺（flufenacet）、吡氟酰草胺（diflufenican）、氟啶胺（fluazinam）</td><td>在土壤中降解，CF<sub>3</sub> 基团最终以 TFA 形式留下</td><td>德国约 457 t/年</td></tr>\n<tr><td>含氟药物</td><td>含 CF<sub>3</sub> 的药物、吸入麻醉剂氟烷</td><td>人体代谢或环境降解</td><td>规模较小，但分布广</td></tr>\n<tr><td>工业直排与 PFAS 降解</td><td>TFA 生产或使用企业；长链 PFAS 降解</td><td>直接排放；或长链 PFAS 逐步剪短止于 TFA</td><td>局部可造成极高浓度（见下）</td></tr></table>\n<p><b>一个真实的点源案例</b>：Scheurer 2017 在德国内卡河发现，一家工业企业的排放使河水 TFA 超过 100 µg/L，以河岸过滤为水源的自来水中超过 20 µg/L。这比降水背景值高两个数量级以上，说明工业点源虽然少，但危害集中。</p>\n<p><b>怎么知道哪类来源最重要？</b>靠\"沉降量对账\"：瑞士的研究者用大气化学模型模拟已知前体（主要是含氟气体）的降解，再和实测的降水 TFA 沉降量比较。结果是已知前体能解释约 60–70%（Henne 2025，预印本）。剩下的 30–40% 来源不明，这本身就是一个研究空白。</p>\n<div class=\"evid\"><h3>证据与文献</h3>\n<p><b>证据强度</b>：来源清单和\"HFO-1234yf 增长最快\"的判断来自 Arp 2024 对多份监管报告和研究的汇编，属于综述层面的证据；具体吨位是不同机构的估算值，不确定性较大。点源案例（Scheurer 2017）是实地监测，证据直接。瑞士\"60–70%\"来自尚未正式发表的预印本，引用时要注明。</p>\n<details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Arp, Gredelj, Glüge, Scheringer, Cousins 2024</b> · <i>Environmental Science & Technology 58: 19925–19935</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">The Global Threat from the Irreversible Accumulation of Trifluoroacetic Acid (TFA)</p><p><b>研究了什么：</b>TFA 在全球各环境介质中的浓度与趋势、来源、毒理与生态毒理，以及它是否构成'行星边界'威胁</p><p><b>怎么做的：</b>文献综述与数据汇编：收集 43 项监测研究的 TFA 数据，按 2010 年前后分组比较；汇总毒理与生态毒理终点；按 Persson 等提出的三条标准评估</p><p><b>发现：</b>TFA 在降水、地表水、地下水、饮用水、植物、人体血清中普遍存在且 2010 年后浓度明显上升；不挥发、几乎不降解，积累不可逆；作者认为满足行星边界威胁的三条标准，主张限制 HFO-1234yf、含 CF₃ 农药等前体</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.4c06189\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.4c06189</a> · 许可：CC BY 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Scheurer, Nödler, Freeling 等 2017</b> · <i>Water Research 126: 460–471</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Small, mobile, persistent: Trifluoroacetate in the water cycle – Overlooked sources, pathways, and consequences for drinking water supply</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>德国内卡河流域 TFA 污染的来源、迁移，以及水厂和污水厂能否去除它</p><p><b>怎么做的：</b>流域空间分辨监测、全规模水厂调查与实验室批次试验</p><p><b>发现：</b>一家工业企业排放使河水 TFA 超过 100 µg/L，河岸过滤后的自来水超过 20 µg/L；臭氧化和颗粒活性炭基本无效，离子交换部分去除，反渗透完全截留；污水厂生物处理和合流制溢流土壤过滤都去除不了 TFA，污水中的前体物还可能在处理中生成 TFA</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.watres.2017.09.045\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.watres.2017.09.045</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Henne, Storck, Wöhrnschimmel 等 2025</b> · <i>EGUsphere（预印本，未经同行评审）</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Trifluoroacetate (TFA) in Precipitation and Surface Waters in Switzerland: Trends, Input Pathways, and Precursor Contributions</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>瑞士降水和地表水中 TFA 的长期趋势与来源</p><p><b>怎么做的：</b>存档样品与长期监测 + 大气化学传输模拟</p><p><b>发现：</b>自 1996/97 年以来降水和河流中 TFA 上升了四到六倍；模拟的已知前体（以 HFO-1234yf 等含氟气体为主）降解能解释约 60–70% 的沉降量</p><p class=\"small\"><a href=\"https://doi.org/10.5194/egusphere-2025-2861\" target=\"_blank\" rel=\"noopener\">doi:10.5194/egusphere-2025-2861</a> · 许可：CC BY 4.0</p></div></details></div>",
+     "papers": [
+      "arp2024",
+      "henne2025",
+      "scheurer2017"
+     ],
+     "q": [
+      "q-e-sources-1",
+      "q-e-sources-2"
+     ]
+    },
+    {
+     "title": "大气中怎样生成 TFA",
+     "min": 14,
+     "points": [
+      "e-atm"
+     ],
+     "en": "OH-initiated oxidation, CF₃C(O)F hydrolysis, wet deposition",
+     "role": 1,
+     "body": "\n<p><b>一句话结论</b>：HFO-1234yf 被大气中的 OH 自由基进攻后，几乎全部变成三氟乙酰氟 CF<sub>3</sub>C(O)F，后者遇到云水和雨水水解成 TFA，再随雨落到地面。</p>\n<p><b>先说背景：为什么会有 HFO</b>。上一代制冷剂（如 HFC-134a）不破坏臭氧层，但温室效应很强（100 年全球变暖潜势约 1300 倍于 CO<sub>2</sub>）。为了减排，汽车空调换成了 HFO-1234yf（CF<sub>3</sub>CF=CH<sub>2</sub>）。它分子里有一个 C=C 双键，在大气中很容易被 OH 自由基进攻，寿命只有约十来天，所以温室效应很小。<b>问题在于：它分解得快，分解产物恰恰是 TFA。</b>这是一个典型的\"解决了一个环境问题，又制造了另一个\"的例子。</p>\n<p><b>反应过程</b>（简化）：</p>\n<div class=\"def\">$$\\begin{aligned}\n&\\mathrm{CF_3CF{=}CH_2} + {}^{\\bullet}\\mathrm{OH} \\longrightarrow \\cdots \\longrightarrow \\mathrm{CF_3C(O)F} + \\mathrm{HCHO} &&\\quad\\text{① OH 加成到双键，经过氧自由基等中间体断开}\\\\\n&\\mathrm{CF_3C(O)F} + \\mathrm{H_2O} \\longrightarrow \\mathrm{CF_3COOH} + \\mathrm{HF} &&\\quad\\text{② 在云滴、雨滴中水解}\n\\end{aligned}$$</div>\n<p class=\"plain\">第①步：OH 自由基加到 C=C 双键上（第 2 课讲过，•OH 能进攻双键），随后与氧气反应、断键，CF₃CF= 这一半变成三氟乙酰氟 CF₃C(O)F，=CH₂ 那一半变成甲醛。第②步：CF₃C(O)F 是酰氟，遇水很快水解成 TFA 和 HF。</p>\n<p><b>产率有多高</b>：文献普遍引用 HFO-1234yf 生成 TFA 的摩尔产率接近 100%，即每个分子几乎都变成一个 TFA；HFC-134a 的产率只有约 7–20%，因为它的分解路径不止一条。<b>同样排放一吨，HFO-1234yf 产生的 TFA 远多于 HFC-134a。</b></p>\n<p><b>为什么 TFA 会\"落在附近\"</b>：HFO-1234yf 寿命短，在排放地周边几百到上千公里内就分解了，生成的 TFA 极易溶于水，随下一场雨沉降。所以人口和汽车密集的地区，降水中的 TFA 更高。德国的湿沉降从 1995–96 年的 22–30 t/年增加到 2019 年的 68–98 t/年。</p>\n<p><b>这和你的课题组直接相关</b>：权恒道课题组研究过新型制冷剂候选物（如 CF<sub>3</sub>C≡CH、含氟环烯烃）与 OH 自由基反应的速率、产物和机理。测出一种新分子的\"OH 反应速率常数\"和\"产物里有多少 TFA 前体\"，就能预判它会不会成为下一个 TFA 来源。这是研究方向 1\"低 TFA 产率分子设计\"的核心方法。</p>\n<div class=\"evid\"><h3>证据与文献</h3>\n<p><b>证据强度</b>：反应路径和高产率来自烟雾箱实验与大气化学研究，是领域共识；本步给出的是简化路径，真实过程包含多个自由基中间体。\"约 100%\"和\"7–20%\"两个产率数字本课程转引自 Arp 2024 与 Henne 2025 的引文，原始实验论文（如 Hurley 等）尚未精读，引用前应查原始文献。</p>\n<details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Arp, Gredelj, Glüge, Scheringer, Cousins 2024</b> · <i>Environmental Science & Technology 58: 19925–19935</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">The Global Threat from the Irreversible Accumulation of Trifluoroacetic Acid (TFA)</p><p><b>研究了什么：</b>TFA 在全球各环境介质中的浓度与趋势、来源、毒理与生态毒理，以及它是否构成'行星边界'威胁</p><p><b>怎么做的：</b>文献综述与数据汇编：收集 43 项监测研究的 TFA 数据，按 2010 年前后分组比较；汇总毒理与生态毒理终点；按 Persson 等提出的三条标准评估</p><p><b>发现：</b>TFA 在降水、地表水、地下水、饮用水、植物、人体血清中普遍存在且 2010 年后浓度明显上升；不挥发、几乎不降解，积累不可逆；作者认为满足行星边界威胁的三条标准，主张限制 HFO-1234yf、含 CF₃ 农药等前体</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.4c06189\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.4c06189</a> · 许可：CC BY 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Henne, Storck, Wöhrnschimmel 等 2025</b> · <i>EGUsphere（预印本，未经同行评审）</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Trifluoroacetate (TFA) in Precipitation and Surface Waters in Switzerland: Trends, Input Pathways, and Precursor Contributions</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>瑞士降水和地表水中 TFA 的长期趋势与来源</p><p><b>怎么做的：</b>存档样品与长期监测 + 大气化学传输模拟</p><p><b>发现：</b>自 1996/97 年以来降水和河流中 TFA 上升了四到六倍；模拟的已知前体（以 HFO-1234yf 等含氟气体为主）降解能解释约 60–70% 的沉降量</p><p class=\"small\"><a href=\"https://doi.org/10.5194/egusphere-2025-2861\" target=\"_blank\" rel=\"noopener\">doi:10.5194/egusphere-2025-2861</a> · 许可：CC BY 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Zhang, Zhang, Ma, Quan 2023</b> · <i>Atmospheric Environment</i> <span class=\"chip\">读取深度：仅题目</span></summary><div class=\"pcb\"><p class=\"ptitle\">Atmospheric chemistry of CF₃C≡CH: Kinetics, products, mechanism of gas-phase reaction with OH radicals, and atmospheric implications — an effort for novel 'class' of refrigerant</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>新型制冷剂候选物 3,3,3-三氟丙炔（CF₃C≡CH）与大气 OH 自由基反应的速率、产物和机理（权恒道课题组）</p><p><b>怎么做的：</b>待精读原文核实</p><p><b>发现：</b>待精读原文核实。它代表课题组已有的'含氟气体大气降解'研究基础，与 TFA 的大气生成直接相关</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.atmosenv.2022.119467\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.atmosenv.2022.119467</a> · 许可：订阅</p></div></details></div>",
+     "papers": [
+      "arp2024",
+      "henne2025",
+      "zhang2023atm"
+     ],
+     "q": [
+      "q-e-atm-1",
+      "q-e-atm-2"
+     ]
+    },
+    {
+     "title": "为什么只增不减：迁移与不可逆积累",
+     "min": 14,
+     "points": [
+      "e-fate"
+     ],
+     "en": "mobility, plant uptake, irreversibility",
+     "role": 2,
+     "body": "\n<p><b>一句话结论</b>：TFA 在环境中以阴离子存在，不挥发、难吸附、几乎不降解，唯一的\"去处\"是随水流向海洋并在深海稀释，所以人类时间尺度上它只会越积越多。</p>\n<p>把第 4 课的化学性质，一条条对应到环境行为上：</p>\n<table class=\"tbl\"><tr><th>化学性质</th><th>环境后果</th><th>证据</th></tr>\n<tr><td>强酸，pKa 约 0.2–0.5 → 环境中几乎 100% 是阴离子</td><td>不挥发回大气；带负电，难被带负电的土壤颗粒吸附</td><td>土壤和地下水中普遍检出（Arp 2024 汇总）</td></tr>\n<tr><td>极易溶于水、分子极小</td><td>随地下水、河流迁移；普通活性炭吸附不住</td><td>水厂调查（Scheurer 2017）</td></tr>\n<tr><td>全氟、无 C–H</td><td>几乎不被微生物和光降解</td><td>生物降解未能重复（第 8 课）</td></tr>\n<tr><td>被植物当作\"水和养分\"一起吸收</td><td>在植物中富集，进入食物链</td><td>根部富集系数 >1600 L/kg；中国某氟化工厂附近植物最高 3800 mg/kg 干重；存档树叶 1989–2020 年最多上升 12.5 倍（Arp 2024）</td></tr></table>\n<p>回到 Arp 2024 的图 1，这次重点看<b>植物（Plants）</b>那一列：2010 年后的最大值超过 1000 mg/kg 干重，比水中的浓度高出许多个数量级。这就是为什么 TFA 的人体暴露里，饮料和植物性食物占重要份额。</p>\n<figure class=\"pfig\" id=\"fig-arp-f1\"><img src=\"img/arp2024_fig1.jpg\" alt=\"各环境介质中 TFA 浓度：2010 年前 vs 2010 年后\" loading=\"lazy\" data-zoom=\"img/arp2024_fig1.jpg\"><figcaption><div class=\"flab\">Arp 2024 原文 Figure 1　各环境介质中 TFA 浓度：2010 年前 vs 2010 年后</div><dl><dt>这张图是什么</dt><dd>作者把 43 项监测研究的数据按介质分类汇总，比较 2010 年以前（绿色）和 2010 年以后（红色）测到的 TFA 浓度。</dd><dt>怎么看</dt><dd>纵轴是<b>对数坐标</b>，每上一格浓度大 10 倍。柱子表示文献中报道的<b>最大值</b>，圆点表示各研究平均值或中位数的<b>平均</b>。柱顶的数字是汇总的数据点个数。横轴下方的括号标出单位：水相介质为 µg/L，固体为 mg/kg 干重，空气为 ng/m³。</dd><dt>能看出什么</dt><dd>几乎每种介质的红柱都高于绿柱，很多高出一个数量级以上。植物中的最大值超过 1000 mg/kg，说明植物富集特别强；人体血清和饮料只有 2010 年后的数据，因为以前几乎没人测。注意：这张图把不同地点、不同方法的数据放在一起，适合看总体趋势，不适合精确比较两个具体数字。</dd><dt>出处</dt><dd>Arp, Gredelj, Glüge, Scheringer, Cousins 2024，<i>Environmental Science & Technology 58: 19925–19935</i>，<a href=\"https://doi.org/10.1021/acs.est.4c06189\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.4c06189</a>。原图未经修改，按 CC BY 4.0 许可转载；点击图片可放大。</dd></dl></figcaption></figure>\n<p><b>\"不可逆\"的论证结构</b>：Arp 2024 的论证可以拆成三步，每一步都可以单独检验：</p>\n<ol><li><b>输入持续增加</b>：前体物（尤其 HFO-1234yf）的用量在增长，存档样品和冰芯显示浓度上升。</li>\n<li><b>没有有效的去除过程</b>：已知的光解、生物转化对总量的影响可忽略。</li>\n<li><b>最终汇只有深海</b>：海洋表层与深层的交换要上千年，所以停止排放后，陆地和表层水中的 TFA 也要很长时间才会下降。</li></ol>\n<p class=\"plain\">作者据此认为 TFA 满足\"行星边界威胁\"的三条标准：影响可能破坏地球系统过程、全球分布、难以逆转。这是一个论证性结论，不同学者对\"是否构成威胁\"有争议（见下一步），但\"浓度只增不减\"这一事实判断，证据是比较扎实的。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Arp, Gredelj, Glüge, Scheringer, Cousins 2024</b> · <i>Environmental Science & Technology 58: 19925–19935</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">The Global Threat from the Irreversible Accumulation of Trifluoroacetic Acid (TFA)</p><p><b>研究了什么：</b>TFA 在全球各环境介质中的浓度与趋势、来源、毒理与生态毒理，以及它是否构成'行星边界'威胁</p><p><b>怎么做的：</b>文献综述与数据汇编：收集 43 项监测研究的 TFA 数据，按 2010 年前后分组比较；汇总毒理与生态毒理终点；按 Persson 等提出的三条标准评估</p><p><b>发现：</b>TFA 在降水、地表水、地下水、饮用水、植物、人体血清中普遍存在且 2010 年后浓度明显上升；不挥发、几乎不降解，积累不可逆；作者认为满足行星边界威胁的三条标准，主张限制 HFO-1234yf、含 CF₃ 农药等前体</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.4c06189\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.4c06189</a> · 许可：CC BY 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Freeling, Behringer, Heydel 等 2020</b> · <i>Environmental Science & Technology 54</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Trifluoroacetate in Precipitation: Deriving a Benchmark Data Set</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>德国降水中 TFA 的浓度与沉降通量基准</p><p><b>怎么做的：</b>全国多站点一年期降水采样</p><p><b>发现：</b>建立了德国降水 TFA 的基准数据集；Arp 2024 引用其降水中位数约 0.21 µg/L，并据此估算湿沉降通量的增长</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.0c02910\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.0c02910</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Duan, Sun, Yao 等 2020</b> · <i>Environment International 134</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Distribution of novel and legacy per-/polyfluoroalkyl substances in serum and its associations with two glycemic biomarkers among Chinese adult men and women with normal blood glucose levels</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>中国天津成人血清中新型与传统 PFAS（含 TFA）的分布</p><p><b>怎么做的：</b>血清样本 PFAS 测定与统计分析</p><p><b>发现：</b>TFA 检出率超过 90%，中位数 8.46 ng/mL，浓度仅次于 PFOA 和 PFOS</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.envint.2019.105295\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.envint.2019.105295</a> · 许可：CC BY-NC-ND</p></div></details></div>",
+     "papers": [
+      "arp2024",
+      "duan2020",
+      "freeling2020"
+     ],
+     "q": [
+      "q-e-fate-1",
+      "q-e-fate-2"
+     ]
+    },
+    {
+     "title": "到底有多危险：危害、风险与监管",
+     "min": 16,
+     "points": [
+      "e-tox"
+     ],
+     "en": "hazard vs risk, Repr. 1B, ADI, margin of exposure",
+     "role": 3,
+     "body": "\n<p><b>一句话结论</b>：TFA 急性毒性低；2026 年欧盟把它的危害定性升级为\"可能损害胎儿发育\"，并下调了每日允许摄入量；但目前的环境暴露水平是否已构成实际健康风险，仍有争议。</p>\n<p><b>先分清两个概念</b>，这是读懂一切监管新闻的钥匙：</p>\n<div class=\"def\"><b>危害（hazard）</b>：物质本身\"能不能\"造成伤害，与剂量无关，例如\"在高剂量动物实验中导致胚胎畸形\"。<br><b>风险（risk）</b>：在实际暴露水平下\"会不会\"造成伤害，取决于暴露量与安全阈值的比较。<br>风险 ≈ 危害 × 暴露。危害分类升级，不等于风险一定升高。</div>\n<p><b>动物实验发现了什么</b>：大鼠 90 天喂养研究的主要效应是轻度肝脏肥大（Arp 2024 汇总）；德国提交给欧盟的新数据显示了兔子胚胎发育毒性。人体方面，Wipplinger 2025 的快速综述认为，已知的人体效应主要与氟烷麻醉代谢产生的 TFA 和强酸灼伤有关，<b>长期低剂量暴露的后果目前无法下结论</b>。</p>\n<p><b>2026 年的两项监管动作</b>：</p>\n<ul><li><b>危害分类</b>：欧洲化学品管理局（ECHA）风险评估委员会（RAC）在 2026 年 6 月建议把 TFA 及其盐类归为生殖毒性 1B 类（H360D，可能损害胎儿）和 2 类（H361f，怀疑影响生育），并归为 PMT 和 vPvM（高持久、高迁移）。欧盟委员会通过后即具有法律效力。德国环境署特别说明：这只是对固有危害的认定，并未评估多大剂量才会造成损害。</li>\n<li><b>安全阈值</b>：欧洲食品安全局（EFSA）把 ADI 从 0.05 下调到 0.014 mg/kg 体重/天，并首次设立急性参考剂量 ARfD 0.07 mg/kg 体重。EFSA 自己列出的主要不确定性是：缺乏长期致癌研究、发育期免疫效应数据很少。</li></ul>\n<div class=\"ex\"><b>动手算一次暴露（风险评估的基本思路）</b><br>\n一个 60 kg 的成年人，按新 ADI 每天可接受的上限：$0.014\\times60=0.84\\ \\mathrm{mg/d}=840\\ \\mu\\mathrm{g/d}$<br>\n每天喝 2 L、TFA 浓度 1 µg/L 的饮用水：摄入 $2\\ \\mu\\mathrm{g/d}$，占 ADI 的 $2/840\\approx0.24\\%$<br>\n即使按德国饮用水指导值 60 µg/L 计算：$120\\ \\mu\\mathrm{g/d}$，约占 ADI 的 14%<br>\n<span class=\"small\">还要加上食物（尤其植物性食物和饮料）的贡献，这部分数据更少、不确定性更大。</span></div>\n<p><b>两派观点为什么不同</b>：Dekant 2023 按当时的暴露水平算出暴露边际（MoE，安全阈值剂量与实际暴露的比值）远大于 100，认为没有健康风险。Arp 2024 则认为不能下\"风险可忽略\"的结论，理由是：浓度还在不可逆地上升，今天安全不代表几十年后安全；陆地生态和慢性毒性数据有缺口；膳食暴露可能被低估。<b>两派用的数据大体相同，分歧主要在于怎样对待\"未来持续上升\"和\"数据缺口\"</b>，这是科学判断与预防原则之间的张力。</p>\n<p><b>生态毒性</b>：水生生物中藻类最敏感，最低无可见效应浓度（NOEC）约 120 µg/L；作物长期 NOEC 约 0.83 mg/kg 土壤。由此推导的预测无效应浓度（PNEC）差别很大：用 1000 倍安全系数时为 0.12 µg/L，ECHA 给出的淡水 PNEC 是 560 µg/L。<b>同一批数据，安全系数取多少，结论能差几千倍。</b></p>\n<p><b>饮用水指导值</b>：德国 60 µg/L（预防性目标 10 µg/L），荷兰 2023 年的指示值为 2.2 µg/L。</p>\n<div class=\"evid\"><h3>证据与文献</h3>\n<p><b>证据强度</b>：RAC 和 EFSA 的结论来自官方摘要和德国环境署声明，正式意见全文本课程尚未逐字阅读。Dekant 2023 只读到摘要，且早于 2026 年的监管更新。暴露估算是本课程按公开数字演示的算法，不是正式风险评估。</p>\n<details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Wipplinger, Meusburger, Dottolo 等 2025</b> · <i>Life 15: 1825</i> <span class=\"chip\">读取深度：部分全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">The Effects of Trifluoroacetic Acid (TFA) in Humans: A Rapid Review</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>人体 TFA 暴露与健康效应的已有证据</p><p><b>怎么做的：</b>快速综述（rapid review），纳入有明确 TFA 暴露的人体研究</p><p><b>发现：</b>TFA 急性毒性低；人体已知效应主要与氟烷麻醉代谢产生的 TFA（氟烷肝炎）和强酸灼伤有关；长期低剂量暴露的后果目前无法下结论，建议做生物监测的系统综述</p><p class=\"small\"><a href=\"https://doi.org/10.3390/life15121825\" target=\"_blank\" rel=\"noopener\">doi:10.3390/life15121825</a> · 许可：CC BY 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Dekant, Dekant 2023</b> · <i>Archives of Toxicology 97</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Mammalian toxicity of trifluoroacetate and assessment of human health risks due to environmental exposures</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>TFA 的哺乳动物毒理数据与环境暴露下的人体健康风险</p><p><b>怎么做的：</b>毒理数据综述 + 暴露边际（MoE）计算</p><p><b>发现：</b>按当时饮用水和膳食中的 TFA 水平，MoE 远大于 100，认为不构成健康风险（该结论早于 2026 年 RAC 建议和 EFSA 下调 ADI）</p><p class=\"small\"><a href=\"https://doi.org/10.1007/s00204-023-03454-y\" target=\"_blank\" rel=\"noopener\">doi:10.1007/s00204-023-03454-y</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Arp, Gredelj, Glüge, Scheringer, Cousins 2024</b> · <i>Environmental Science & Technology 58: 19925–19935</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">The Global Threat from the Irreversible Accumulation of Trifluoroacetic Acid (TFA)</p><p><b>研究了什么：</b>TFA 在全球各环境介质中的浓度与趋势、来源、毒理与生态毒理，以及它是否构成'行星边界'威胁</p><p><b>怎么做的：</b>文献综述与数据汇编：收集 43 项监测研究的 TFA 数据，按 2010 年前后分组比较；汇总毒理与生态毒理终点；按 Persson 等提出的三条标准评估</p><p><b>发现：</b>TFA 在降水、地表水、地下水、饮用水、植物、人体血清中普遍存在且 2010 年后浓度明显上升；不挥发、几乎不降解，积累不可逆；作者认为满足行星边界威胁的三条标准，主张限制 HFO-1234yf、含 CF₃ 农药等前体</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.4c06189\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.4c06189</a> · 许可：CC BY 4.0</p></div></details></div>",
+     "papers": [
+      "arp2024",
+      "dekant2023",
+      "wipplinger2025"
+     ],
+     "q": [
+      "q-e-tox-1",
+      "q-e-tox-2"
+     ]
+    }
+   ],
+   "storyline": [
+    {
+     "role": "问题",
+     "text": "TFA 被说成'多、久、可能有害'，这三个判断各有什么证据？",
+     "steps": [
+      1
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "来源：含氟气体（尤其 HFO-1234yf）、含 CF₃ 农药、药物、工业直排与 PFAS 降解；已知前体约能解释 60–70% 的沉降。",
+     "steps": [
+      2
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "大气生成：HFO-1234yf + •OH → CF₃C(O)F → 水解成 TFA，产率接近 100%，随雨就近沉降。",
+     "steps": [
+      3
+     ]
+    },
+    {
+     "role": "结果",
+     "text": "阴离子、不挥发、难吸附、不降解、植物富集，唯一汇是深海 → 浓度不可逆上升。",
+     "steps": [
+      4
+     ]
+    },
+    {
+     "role": "新问题",
+     "text": "危害分类已升级、ADI 已下调，但实际风险仍有争议；既然源头难断、环境中去不掉，就要研究怎样从水中把它彻底销毁。",
+     "steps": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L7",
+   "title": "降解原理进阶：活性物种、动力学、能效与电化学",
+   "module": "M3",
+   "points": [
+    "d-species",
+    "d-whyoh",
+    "d-kin",
+    "d-qy",
+    "d-ec"
+   ],
+   "steps": [
+    {
+     "title": "这节课解决什么问题",
+     "min": 3,
+     "points": [],
+     "en": "",
+     "role": 0,
+     "body": "\n<p>第 5 课讲了方向 2 用到的一条路（LMCT → 脱羧 → 脱氟）。但读文献时你会遇到五花八门的方法：UV/亚硫酸盐、电子束、BDD 电极……它们各自靠什么\"武器\"、谁更快、谁更省电？这一课给你一套<b>通用的分析框架</b>，以后看到任何一种新方法，都能用同样的问题去拆：</p>\n<ol><li>它产生的是哪种活性物种？是氧化性还是还原性？</li><li>这种物种能不能进攻 TFA？进攻哪里？</li><li>怎样定量比较\"快不快\"？</li><li>怎样定量比较\"省不省\"？</li><li>电化学方法有什么特殊的指标和副作用？</li></ol>",
+     "papers": [],
+     "q": []
+    },
+    {
+     "title": "两大家族：高级氧化（AOP）与高级还原（ARP）",
+     "min": 14,
+     "points": [
+      "d-species"
+     ],
+     "en": "AOP, ARP, reactive species",
+     "role": 0,
+     "body": "\n<p><b>一句话结论</b>：降解方法按\"夺电子\"还是\"塞电子\"分成两大家族；对 TFA 来说，传统的夺电子家族基本失效，塞电子家族和少数特殊的氧化物种才有效。</p>\n<p><b>背景</b>：水处理界几十年来用来对付难降解有机物的主力是<b>高级氧化过程</b>（AOP），核心是产生 •OH 这类强氧化剂。PFAS 出现后人们发现 AOP 对它基本无效，于是发展出<b>高级还原过程</b>（ARP），核心是产生水合电子 e⁻aq 这类强还原剂。</p>\n<table class=\"tbl\"><tr><th>活性物种</th><th>家族</th><th>大致电位（V vs NHE）</th><th>怎么产生</th><th>进攻方式</th><th>能否进攻 TFA</th></tr>\n<tr><td>•OH 羟基自由基</td><td>AOP</td><td>+1.9 ~ +2.7</td><td>UV/H<sub>2</sub>O<sub>2</sub>、臭氧、光催化、BDD 表面</td><td>夺氢、加成到双键</td><td>极慢，基本无效</td></tr>\n<tr><td>SO<sub>4</sub>•⁻ 硫酸根自由基</td><td>AOP</td><td>+2.5 ~ +3.1</td><td>活化过硫酸盐（热、UV、金属）</td><td>单电子转移（夺电子），能氧化部分羧酸根</td><td>对长链 PFCA 有一定效果，对 TFA 慢</td></tr>\n<tr><td>O•⁻ 氧负离子自由基</td><td>强碱下的 •OH</td><td>—</td><td>pH 高于约 12 时 •OH 去质子化；电离辐射</td><td>亲核进攻（进攻缺电子位点）</td><td><b>能</b>，速率常数 5.1×10⁷ M⁻¹ s⁻¹（Jiang 2026）</td></tr>\n<tr><td>e⁻aq 水合电子</td><td>ARP</td><td>约 −2.9</td><td>UV/亚硫酸盐、UV/碘化物、电离辐射</td><td>塞入电子，引发脱氟</td><td><b>能</b>，但比 O•⁻ 慢约 50 倍</td></tr>\n<tr><td>CO<sub>2</sub>•⁻ 二氧化碳自由基负离子</td><td>ARP</td><td>约 −1.9</td><td>甲酸、草酸在 UV 或辐射下</td><td>塞入电子</td><td>还原力较弱，对 TFA 效果有限</td></tr></table>\n<p class=\"small\">电位为常见文献量级，随 pH、参比和文献而变，用于比较强弱顺序。O•⁻ 主要靠亲核反应而不是电子转移，所以不用电位来比较。</p>\n<p><b>O•⁻ 是怎么来的</b>：•OH 本身是一个很弱的酸，pKa 约 11.9（Buxton 1988）。pH 高于 12 时，大部分 •OH 失去一个 H⁺ 变成 O•⁻：</p>\n<div class=\"def\">$${}^{\\bullet}\\mathrm{OH} \\rightleftharpoons \\mathrm{O^{\\bullet-}} + \\mathrm{H^+}\\qquad \\mathrm{p}K_a\\approx 11.9$$</div>\n<p class=\"plain\">•OH 是\"亲电\"的（喜欢电子多的地方，比如 C–H、双键）；O•⁻ 带负电，变成了\"亲核\"的（喜欢电子少的地方）。TFA 被三个氟抽走了大量电子，羰基碳特别缺电子，正好适合亲核进攻。同一个自由基，换个 pH，性格就完全变了。</p>\n<p><b>每种物种都有\"天敌\"</b>（淬灭剂），这决定了它在真实水体中能不能用：e⁻aq 会被溶解氧、硝酸根、H⁺ 迅速消耗，所以 ARP 要除氧、用高 pH；•OH 会被碳酸氢根、天然有机物消耗。<b>实验室纯水中的好结果，换到实际水体常常大打折扣</b>，原因多半在这里。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Buxton, Greenstock, Helman, Ross 1988</b> · <i>Journal of Physical and Chemical Reference Data 17: 513–886</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Critical Review of rate constants for reactions of hydrated electrons, hydrogen atoms and hydroxyl radicals (•OH/•O⁻) in Aqueous Solution</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>水溶液中 e⁻aq、H•、•OH/O•⁻ 与数千种物质的反应速率常数</p><p><b>怎么做的：</b>文献速率常数的批判性汇编</p><p><b>发现：</b>辐射化学与高级氧化/还原领域最常引用的速率常数手册；•OH 的 pKa 约 11.9，碱性下转化为 O•⁻</p><p class=\"small\"><a href=\"https://doi.org/10.1063/1.555805\" target=\"_blank\" rel=\"noopener\">doi:10.1063/1.555805</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiang, Archirel, Hu, Ma, Mostafavi 2026</b> · <i>Nature Water</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">The O•−/electron tandem path for complete mineralization of trifluoroacetate and perfluorocarboxylic acids</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>在电离辐射产生的活性物种中寻找能完全矿化 TFA 的路径</p><p><b>怎么做的：</b>辐射化学（含商用电子束辐照）与理论计算</p><p><b>发现：</b>亲核的 O•⁻ 与 TFA 的反应速率常数为 5.1×10⁷ M⁻¹ s⁻¹，约为 e⁻aq 的 50 倍；O•⁻ 先氧化、e⁻aq 再还原，常温下完全转化为 F⁻ 和 CO₃²⁻；电子束下脱氟速率可达 0.27 mol L⁻¹ h⁻¹</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s44221-026-00632-x\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s44221-026-00632-x</a> · 许可：订阅（HAL 有作者稿）</p></div></details></div>",
+     "papers": [
+      "buxton1988",
+      "jiang2026"
+     ],
+     "q": [
+      "q-d-species-1",
+      "q-d-species-2"
+     ]
+    },
+    {
+     "title": "为什么 •OH 不行，而 O•⁻ 和 e⁻aq 行",
+     "min": 12,
+     "points": [
+      "d-whyoh"
+     ],
+     "en": "electrophilic vs nucleophilic attack",
+     "role": 1,
+     "body": "\n<p><b>一句话结论</b>：•OH 需要的进攻点 TFA 都没有；e⁻aq 绕开了\"夺电子\"这条死路改为\"塞电子\"；O•⁻ 则从缺电子的羧基一侧下手。</p>\n<p>第 4 课已经讲过 •OH 失效的三个原因（无 C–H、无双键、羧酸根难被氧化）。这里补上\"有效的物种为什么有效\"，形成完整对比：</p>\n<table class=\"tbl\"><tr><th></th><th>•OH</th><th>e⁻aq</th><th>O•⁻</th></tr>\n<tr><td>性质</td><td>亲电、强氧化</td><td>强还原</td><td>亲核</td></tr>\n<tr><td>想找的进攻点</td><td>C–H、双键、富电子位点</td><td>能接受电子的位点（C–F 反键轨道、羰基）</td><td>缺电子位点（羰基碳）</td></tr>\n<tr><td>TFA 有没有</td><td>没有</td><td>有</td><td>有，而且被 CF<sub>3</sub> 放大</td></tr>\n<tr><td>主要缺点</td><td>—</td><td>怕氧气和 H⁺，需除氧、高 pH</td><td>只在强碱下大量存在</td></tr></table>\n<p><b>Jiang 2026 的发现为什么重要</b>：过去大家认为，要降解 TFA 只能靠 e⁻aq 这类还原物种。Jiang 等在辐射化学体系中发现，O•⁻ 与 TFA 的反应比 e⁻aq 快约 50 倍；O•⁻ 先把 TFA 氧化启动，e⁻aq 再接力还原，两者串联，常温下就能把 TFA 完全变成 F⁻ 和碳酸根。用商用电子束辐照时，脱氟速率可达 0.27 mol L⁻¹ h⁻¹。<b>它把\"氧化路线对 TFA 无效\"这个常识修正为\"亲电氧化无效，亲核氧化有效\"。</b></p>\n<p class=\"plain\">\"O•⁻ 进攻羰基碳\"是根据它的亲核性质做的合理推断，具体的反应位点和中间体需要读 Jiang 2026 原文确认（目前只读到摘要）。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiang, Archirel, Hu, Ma, Mostafavi 2026</b> · <i>Nature Water</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">The O•−/electron tandem path for complete mineralization of trifluoroacetate and perfluorocarboxylic acids</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>在电离辐射产生的活性物种中寻找能完全矿化 TFA 的路径</p><p><b>怎么做的：</b>辐射化学（含商用电子束辐照）与理论计算</p><p><b>发现：</b>亲核的 O•⁻ 与 TFA 的反应速率常数为 5.1×10⁷ M⁻¹ s⁻¹，约为 e⁻aq 的 50 倍；O•⁻ 先氧化、e⁻aq 再还原，常温下完全转化为 F⁻ 和 CO₃²⁻；电子束下脱氟速率可达 0.27 mol L⁻¹ h⁻¹</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s44221-026-00632-x\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s44221-026-00632-x</a> · 许可：订阅（HAL 有作者稿）</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Bentel 等 2019</b> · <i>Environmental Science & Technology 53: 3718–3728</i> <span class=\"chip\">读取深度：全文（工具摘要）</span></summary><div class=\"pcb\"><p class=\"ptitle\">Defluorination of Per- and Polyfluoroalkyl Substances (PFASs) with Hydrated Electrons: Structural Dependence and Implications to PFAS Remediation and Management</p><p><b>研究了什么：</b>34 种结构不同的 PFAS 在水合电子作用下的降解与脱氟，以及结构与反应性的关系</p><p><b>怎么做的：</b>UV/亚硫酸盐体系：18 W 低压汞灯（254 nm），10 mM Na₂SO₃，pH 9.5（5 mM NaHCO₃ 缓冲），20 °C，PFAS 25 µM，600 mL，取样至 48 h；配合 DFT 计算 C–F 键解离能</p><p><b>发现：</b>C2–C10 的全氟羧酸衰减与脱氟程度相近；TFA（CF₃COO⁻）衰减比更长链的慢，但 48 h 脱氟达 98.2% ± 5.0%（正文称 100%）；提出 DHEH（脱羧–羟基化–消除–水解）循环解释全脱氟；TFA 中 C–F 键解离能约 118–123 kcal/mol</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.8b06648\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.8b06648</a> · 许可：ACS 免费阅读</p></div></details></div>",
+     "papers": [
+      "bentel2019",
+      "jiang2026"
+     ],
+     "q": [
+      "q-d-whyoh-1"
+     ]
+    },
+    {
+     "title": "怎么比较快慢：准一级与竞争动力学",
+     "min": 15,
+     "points": [
+      "d-kin"
+     ],
+     "en": "pseudo-first-order, steady-state, competition kinetics",
+     "role": 2,
+     "body": "\n<p><b>一句话结论</b>：论文里报告的 k 通常是\"表观\"速率常数，它把活性物种浓度也包含在内，所以不同体系的 k 不能直接比；要比较物质本身的反应性，需要二级速率常数或竞争动力学。</p>\n<p><b>从第 2 课的一级动力学往前走一步</b>。真实反应是 TFA 与活性物种 X（如 e⁻aq）之间的二级反应：</p>\n<div class=\"def\">$$-\\frac{d[\\mathrm{TFA}]}{dt}=k_2[\\mathrm{X}][\\mathrm{TFA}]\\ \\xrightarrow{\\ [\\mathrm{X}]\\ \\text{近似恒定}\\ }\\ -\\frac{d[\\mathrm{TFA}]}{dt}=k_{\\mathrm{obs}}[\\mathrm{TFA}],\\qquad k_{\\mathrm{obs}}=k_2[\\mathrm{X}]_{ss}$$</div>\n<p class=\"plain\">k₂ 是二级速率常数（单位 M⁻¹ s⁻¹），反映 TFA 与 X 本身\"有多容易反应\"，是物质常数。[X]ss 是活性物种的稳态浓度：它不断产生又不断被消耗，在一段时间内大致不变。两者相乘得到表观一级速率常数 k_obs（单位 s⁻¹ 或 h⁻¹），就是论文里通常报告的 k。</p>\n<p><b>这意味着什么</b>：同一个 UV/亚硫酸盐方法，灯更亮、亚硫酸盐更多，[e⁻aq]ss 就更高，k_obs 就更大。所以 Jiao 2022 的 k_obs = 0.147 h⁻¹ 和另一篇论文的 k_obs 不能直接比较谁的\"方法更好\"，除非条件相同。</p>\n<p><b>竞争动力学：不知道 [X] 也能比较反应性</b>。在同一个反应器里同时放入目标物 A 和一个 k₂ 已知的参照物 B，它们面对同样的 [X]：</p>\n<div class=\"def\">$$\\frac{\\ln\\left([\\mathrm{A}]_t/[\\mathrm{A}]_0\\right)}{\\ln\\left([\\mathrm{B}]_t/[\\mathrm{B}]_0\\right)}=\\frac{k_{2,\\mathrm{A}}}{k_{2,\\mathrm{B}}}$$</div>\n<p class=\"plain\">两边的 [X] 相同、时间相同，在比值里约掉了。只要测出 A 和 B 各剩多少，就能算出两者 k₂ 的比值。</p>\n<div class=\"ex\"><b>例：</b>同一实验中 A 剩 50%，参照物 B 剩 80%。<br>$k_{2,\\mathrm{A}}/k_{2,\\mathrm{B}}=\\ln 0.5/\\ln 0.8=(-0.693)/(-0.223)\\approx3.1$，A 的反应性约是 B 的 3.1 倍。</div>\n<p><b>淬灭实验也是动力学工具</b>：加入专门消耗某种自由基的试剂，如果 k_obs 明显下降，说明该自由基是主要贡献者。Guo 2025 用这种方法判断 •OH 在 Cu–LMCT 体系中只起次要作用。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiao, Zhang, Yang 等 2022</b> · <i>Chemical Engineering Journal（2022 年卷）</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoreductive defluorination of trifluoroacetic acid (TFA) in the aqueous phase by hydrated electrons</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>用 KI 作介体、UV 产生水合电子降解 TFA</p><p><b>怎么做的：</b>254 nm，pH 11.0，无氧，25 °C；最优 0.2 mM KI、0.05 mM TFA；离子色谱测 F⁻ 和小分子酸，GC-MS 测气相产物</p><p><b>发现：</b>48 h 释放 91.4% ± 1.1% 的氟；一级动力学 k = 0.147 ± 0.014 h⁻¹；产物有甲酸、乙酸，气相检出少量 CHF₃ 和 CF₄</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.cej.2021.132724\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.cej.2021.132724</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Guo, Zhang, Yu, Fang, Sun 2025</b> · <i>Nature Communications 16</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoexcited LMCT of Cu²⁺ perfluorocarboxylate for initiating efficient defluorination</p><p><b>研究了什么：</b>用 Cu²⁺ 与全氟羧酸根的配体–金属电荷转移（LMCT）在近紫外光下引发脱羧和完全脱氟</p><p><b>怎么做的：</b>标准条件：PFOA 0.1 mmol、NaOH 0.1 mmol（1 当量）、Cu(OTf)₂ 0.2 mmol（2 当量），乙腈 10 mL，365 nm LED，空气，室温（约 21 °C），300 min；用紫外–可见光谱、Job 法、原位红外、ESR、HPLC-MS/MS、¹⁹F NMR 与 DFT 研究机理</p><p><b>发现：</b>PFOA 300 min 内 100% 降解和脱氟；C2–C9 全氟羧酸链越短越快，TFA 60 min 降解与脱氟均 >99%；换成水、二氯甲烷、甲醇作溶剂时降解 36%、7%、18%，脱氟仅 5%、1%、3%；无氧几乎不反应；作者指出含氟铜盐和均相体系是局限，未来应开发非均相铜体系</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a> · 许可：CC BY-NC-ND 4.0</p></div></details></div>",
+     "papers": [
+      "guo2025",
+      "jiao2022"
+     ],
+     "q": [
+      "q-d-kin-1",
+      "q-d-kin-2"
+     ]
+    },
+    {
+     "title": "怎么比较省不省：量子产率与 EE/O",
+     "min": 14,
+     "points": [
+      "d-qy"
+     ],
+     "en": "quantum yield, actinometry, electrical energy per order",
+     "role": 2,
+     "body": "\n<p><b>一句话结论</b>：光化学方法用\"量子产率\"衡量光子用得好不好，工程上用\"EE/O\"衡量把污染物降低一个数量级要花多少电；没有这两个数，\"又快又好\"的说法无法和别的方法公平比较。</p>\n<p><b>量子产率 Φ</b>：</p>\n<div class=\"def\">$$\\Phi=\\frac{\\text{单位时间反应掉的分子数（mol/s）}}{\\text{单位时间被体系吸收的光子数（einstein/s）}}$$</div>\n<p class=\"plain\">1 einstein = 1 mol 光子。Φ = 1 表示每吸收一个光子就反应掉一个分子；Φ = 0.005 表示吸收 200 个光子才反应掉一个。吸收的光子数要用化学光量计（如草酸铁钾）实测，不能用灯的标称功率直接算。</p>\n<div class=\"ex\"><b>例（演示用数字）：</b>体系吸收光子通量 $2.0\\times10^{-7}$ einstein/s，TFA 初始消耗速率 $1.0\\times10^{-9}$ mol/s。<br>$\\Phi=1.0\\times10^{-9}/2.0\\times10^{-7}=0.005$</div>\n<p><b>EE/O（单位数量级电能）</b>：工程上更关心电费：</p>\n<div class=\"def\">$$\\mathrm{EE/O}=\\frac{P\\cdot t}{V\\cdot\\lg\\left(C_0/C\\right)}\\quad\\left(\\mathrm{kWh\\ m^{-3}\\ order^{-1}}\\right)$$</div>\n<p class=\"plain\">P 是灯或设备的功率（kW），t 是处理时间（h），V 是处理的水量（m³），lg(C₀/C) 是浓度下降了几个数量级（降到 1/10 就是 1）。EE/O 越小越省电。</p>\n<div class=\"ex\"><b>例（演示用数字）：</b>10 W 的灯处理 1 L 水，2 h 后 TFA 降到 1/10。<br>$\\mathrm{EE/O}=\\dfrac{0.010\\times2}{0.001\\times1}=20\\ \\mathrm{kWh\\ m^{-3}\\ order^{-1}}$</div>\n<p><b>浓度越低，越不划算</b>。Kim 2024 的图 5c 用电渗析的数据把这一点画得很清楚：</p>\n<figure class=\"pfig\" id=\"fig-kim-f5\"><img src=\"img/41467_2024_52630_Fig5_HTML.jpg\" alt=\"TFA 浓度对去除率、速率和能耗的影响\" loading=\"lazy\" data-zoom=\"img/41467_2024_52630_Fig5_HTML.jpg\"><figcaption><div class=\"flab\">Kim 2024 原文 Fig. 5　TFA 浓度对去除率、速率和能耗的影响</div><dl><dt>这张图是什么</dt><dd>上排是 TFA，下排是 PFPrA。a、d：初始浓度 1–1000 µM 时的去除率。b、e：10 µM TFA 与 10 mM Cl⁻ 共存时，进料通道中两者浓度随时间的变化。c、f：去除每毫摩尔目标物所需的能量。</dd><dt>怎么看</dt><dd>c 图纵轴是对数坐标（每格 10 倍）。蓝色方块只把能耗算在 PFAS 头上，红色圆点把能耗算在'NaCl + PFAS'一起去除的头上。</dd><dt>能看出什么</dt><dd>蓝线从 1 µM 时约 3000 kJ/mmol 降到 1 mM 时约 3 kJ/mmol：<b>污染物越稀，单位能耗越高</b>，相差约一千倍。这就是为什么低浓度 TFA 不宜直接销毁，而要先浓缩。作者主张按'脱盐 + 去除 PFAS'一起算能耗（红线，约 0.3 kJ/mmol，与浓度无关），这种算法本身也值得讨论：同一组数据换一种分母，结论的观感完全不同。</dd><dt>出处</dt><dd>Kim, Elbert, Shchukina 等 2024，<i>Nature Communications 15</i>，<a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a>。原图未经修改，按 CC BY-NC-ND 4.0 许可转载；点击图片可放大。</dd></dl></figcaption></figure>\n<p><b>对方向 2 的意义</b>：Guo 2025 没有报告量子产率和单位能耗。如果你把 Cu–LMCT 搬进水里，补上 Φ 和 EE/O 就是让结果能与 UV/亚硫酸盐、电子束等方法公平比较的关键，也是审稿人一定会问的。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Kim, Elbert, Shchukina 等 2024</b> · <i>Nature Communications 15</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Integrating redox-electrodialysis and electrosorption for the removal of ultra-short- to long-chain PFAS</p><p><b>研究了什么：</b>用氧化还原聚合物电渗析从水中去除并浓缩 TFA 等超短链 PFAS，再与电化学销毁串联</p><p><b>怎么做的：</b>纳滤膜 + 水溶性氧化还原聚合物的电渗析装置；TFA 1 µM–1 mM；实际二级出水加标 10 µM；BDD 阳极对 1 mM TFA 做电化学脱氟</p><p><b>发现：</b>TFA 去除率 70–89%（随浓度升高而升高），实际二级出水中 82%；72 h 可把 TFA 浓缩到约 2.6 倍；BDD 6 h 使 TFA 完全降解和脱氟，但 20 mM 氯离子中 80% 以上被氧化成高氯酸盐</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a> · 许可：CC BY-NC-ND 4.0</p></div></details></div>",
+     "papers": [
+      "kim2024"
+     ],
+     "q": [
+      "q-d-qy-1",
+      "q-d-qy-2"
+     ]
+    },
+    {
+     "title": "电化学方法：电流效率与副产物",
+     "min": 14,
+     "points": [
+      "d-ec"
+     ],
+     "en": "anodic oxidation, BDD, Faradaic efficiency, perchlorate",
+     "role": 3,
+     "body": "\n<p><b>一句话结论</b>：掺硼金刚石（BDD）阳极能把 TFA 完全矿化，但大部分电流可能花在别的反应上，含氯水中还会生成高氯酸盐；评价电化学方法必须看电流效率和副产物。</p>\n<p><b>BDD 为什么能氧化 TFA</b>：BDD 的析氧电位很高，水在它表面不容易直接变成氧气，于是可以把电极电位推得很正。在这样的电位下，TFA 羧酸根可以在电极表面直接把一个电子交给阳极（直接电子转移，相当于电极替代了\"超级氧化剂\"），变成 CF<sub>3</sub>COO• 后脱羧；同时 BDD 表面产生的 •OH 参与后续的羟基化步骤。机理与第 5 课的 DHEH 是一致的。</p>\n<p><b>电流效率：电子有多少真正用在 TFA 上</b>。先写出 TFA 完全矿化需要几个电子：</p>\n<div class=\"def\">$$\\mathrm{CF_3COO^-}+2\\,\\mathrm{H_2O}\\longrightarrow 2\\,\\mathrm{CO_2}+3\\,\\mathrm{HF}+\\mathrm{H^+}+2e^-$$</div>\n<p class=\"plain\">第 2 课算过，TFA 两个碳都是 +3 价，变成 CO₂（+4 价）每个碳失去 1 个电子，共 2 个电子。可以检查一下两边原子数和电荷都守恒。</p>\n<div class=\"ex\"><b>例（演示用数字）：</b>0.1 L 中 1 mmol/L TFA，共 $1\\times10^{-4}$ mol。<br>理论电量：$Q=nzF=1\\times10^{-4}\\times2\\times96485\\approx19.3\\ \\mathrm{C}$<br>若用 10 mA 电解 6 h：实际电量 $0.010\\times21600=216\\ \\mathrm{C}$<br>电流效率 $=19.3/216\\approx8.9\\%$：九成以上的电子花在了析氧、氧化氯离子等别的反应上。</div>\n<p><b>高氯酸盐问题</b>：Kim 2024 用 BDD 在 6 h 内让 1 mM TFA 完全降解和脱氟，但同一实验中 20 mM 氯离子有 80% 以上被氧化成了高氯酸盐（ClO<sub>4</sub>⁻）。高氯酸盐会干扰甲状腺吸收碘，美国对饮用水中的高氯酸盐有严格关注。<b>为了消灭一种污染物而大量制造另一种，是电化学方法最需要解决的问题。</b>作者提出的改进方向包括改性电极表面、优化条件（如加入 H<sub>2</sub>O<sub>2</sub>），或与光电化学、等离子体等方法结合。</p>\n<p><b>和方向 2 的对比</b>：Cu–LMCT 的光激发只针对与铜配位的羧酸根，不会把氯离子氧化成高氯酸盐，这是它相对 BDD 的潜在优势。不过 Guo 2025 的条件筛选（图 2）显示 CuCl<sub>2</sub> 作铜源时降解只有 15%、脱氟 3%，说明氯离子会与铜结合、干扰配位，<b>含氯水对两种方法都是挑战，只是方式不同</b>。</p>\n<div class=\"evid\"><h3>证据与文献</h3><figure class=\"pfig\" id=\"fig-kim-f7\"><img src=\"img/41467_2024_52630_Fig7_HTML.jpg\" alt=\"实际废水去除、浓缩与 BDD 电化学脱氟\" loading=\"lazy\" data-zoom=\"img/41467_2024_52630_Fig7_HTML.jpg\"><figcaption><div class=\"flab\">Kim 2024 原文 Fig. 7　实际废水去除、浓缩与 BDD 电化学脱氟</div><dl><dt>这张图是什么</dt><dd>a、b：实际二级出水加标 10 µM TFA（或 PFPrA）后，各种阴离子和 PFAS 的去除。c、d：运行 24–72 h 后 TFA 被浓缩的倍数。e：电吸附对不同链长 PFAS 的去除。f：BDD 阳极对 1 mM TFA、PFPrA、PFHxA 的降解率（黑柱）和脱氟率（红点）。</dd><dt>怎么看</dt><dd>a 图左轴是盐浓度（mM），右轴是 PFAS 浓度（µM），灰色是初始、黑/红是最终。c 图纵轴 100% 表示没有浓缩，260% 表示浓缩到 2.6 倍。f 图黑柱是母体降解率，红点是脱氟率。</dd><dt>能看出什么</dt><dd>f 图显示 TFA 降解率和脱氟率都约 100%，是'浓缩 + BDD 销毁'串联可行的证据；但正文同时指出，这个实验里 80% 以上的氯离子被氧化成高氯酸盐。<b>图上看不到的副作用，要读正文才知道。</b></dd><dt>出处</dt><dd>Kim, Elbert, Shchukina 等 2024，<i>Nature Communications 15</i>，<a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a>。原图未经修改，按 CC BY-NC-ND 4.0 许可转载；点击图片可放大。</dd></dl></figcaption></figure><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Kim, Elbert, Shchukina 等 2024</b> · <i>Nature Communications 15</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Integrating redox-electrodialysis and electrosorption for the removal of ultra-short- to long-chain PFAS</p><p><b>研究了什么：</b>用氧化还原聚合物电渗析从水中去除并浓缩 TFA 等超短链 PFAS，再与电化学销毁串联</p><p><b>怎么做的：</b>纳滤膜 + 水溶性氧化还原聚合物的电渗析装置；TFA 1 µM–1 mM；实际二级出水加标 10 µM；BDD 阳极对 1 mM TFA 做电化学脱氟</p><p><b>发现：</b>TFA 去除率 70–89%（随浓度升高而升高），实际二级出水中 82%；72 h 可把 TFA 浓缩到约 2.6 倍；BDD 6 h 使 TFA 完全降解和脱氟，但 20 mM 氯离子中 80% 以上被氧化成高氯酸盐</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a> · 许可：CC BY-NC-ND 4.0</p></div></details></div>",
+     "papers": [
+      "kim2024"
+     ],
+     "q": [
+      "q-d-ec-1",
+      "q-d-ec-2"
+     ]
+    }
+   ],
+   "storyline": [
+    {
+     "role": "问题",
+     "text": "降解方法五花八门，需要一套通用框架判断谁有效、谁快、谁省。",
+     "steps": [
+      1
+     ]
+    },
+    {
+     "role": "思路",
+     "text": "按活性物种分家族：AOP 夺电子（•OH、SO₄•⁻）基本无效；ARP 塞电子（e⁻aq）有效；强碱下的亲核 O•⁻ 更快。",
+     "steps": [
+      2,
+      3
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "比较快慢：k_obs = k₂[X]ss，不同体系的 k_obs 不能直接比；用竞争动力学和淬灭实验比较物质反应性和主导物种。",
+     "steps": [
+      4
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "比较能效：量子产率 Φ 看光子利用率，EE/O 看电耗；浓度越低单位能耗越高，所以要先浓缩。",
+     "steps": [
+      5
+     ]
+    },
+    {
+     "role": "结果",
+     "text": "电化学：BDD 能完全矿化 TFA，但电流效率低、含氯水生成高氯酸盐。",
+     "steps": [
+      6
+     ]
+    },
+    {
+     "role": "新问题",
+     "text": "有了这套框架，就可以逐个审视现有的每一条技术路线：做到了哪一步，卡在哪里。",
+     "steps": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L8",
+   "title": "技术路线全景：每条路做到了哪一步、卡在哪里",
+   "module": "M4",
+   "points": [
+    "m-bio",
+    "m-sep",
+    "m-eaq",
+    "m-bdd",
+    "m-eb",
+    "m-hydro",
+    "m-compare"
+   ],
+   "steps": [
+    {
+     "title": "这节课解决什么问题",
+     "min": 3,
+     "points": [],
+     "en": "",
+     "role": 0,
+     "body": "\n<p>第 7 课给了你一套分析框架（活性物种、k、Φ、EE/O、电流效率）。这一课用它逐个审视现有的技术路线。每条路线都按同一个顺序讲：<b>谁提出的、怎么做、做到了什么（带数字）、卡在哪里、对你的方向 2 有什么启发</b>。</p>\n<p class=\"lbl\">学完你应该能：</p><ol><li>说出生物法的争议经过和目前结论；</li><li>比较 RO、离子交换、改性活性炭、电渗析四种分离手段；</li><li>说出水合电子法、BDD、电子束、水热加碱各自的典型条件、最好结果和最大局限；</li><li>为一种新方法填出评价表，并给出\"可用 / 有条件可用 / 不可用\"的判断。</li></ol>\n<p class=\"note\">先给你整张地图：现实中的处理思路是<b>先分离浓缩，再销毁浓缩液</b>。因为饮用水中 TFA 只有 µg/L 级，直接销毁每个分子都要花很多能量（第 7 课图 5c）。所以下面先讲\"分离\"，再讲各种\"销毁\"。</p>",
+     "papers": [],
+     "q": []
+    },
+    {
+     "title": "生物法：一篇 Nature 引出的二十年争议",
+     "min": 10,
+     "points": [
+      "m-bio"
+     ],
+     "en": "biodegradation, reproducibility",
+     "role": 0,
+     "body": "\n<p><b>一句话结论</b>：1994 年有人报道微生物能快速降解 TFA，但后来多个实验室都没能重复；目前的共识是，没有可靠证据表明 TFA 能被微生物有效降解。</p>\n<p><b>故事经过</b>（这是一个关于\"可重复性\"的真实教训）：</p>\n<ol><li><b>1994 年</b>：Visscher 等在 <i>Nature</i> 报道，沉积物中的微生物在有氧和厌氧条件下都能快速降解 TFA，有氧时还生成氟仿。如果属实，TFA 就会有天然的\"汇\"，不会持续积累。</li>\n<li><b>2000 年</b>：Kim 等运行了约 90 周的工程化厌氧反应器，只观察到共代谢降解（微生物在消耗别的碳源时\"顺带\"转化了一点），同期多个实验室也无法重复 1994 年的快速降解。</li>\n<li><b>2018 年</b>：Alexandrino 等用工业污染场地沉积物、芦苇根际和市政活性污泥作接种物，富集约 4 个月，无论把 TFA 当唯一碳源还是与乙酸共代谢，都<b>没有检测到 TFA 脱氟</b>；连能降解单氟乙酸的 13 株菌组成的菌群也降解不了 TFA。</li></ol>\n<p><b>为什么微生物\"啃不动\"</b>：已知的脱氟酶（如氟乙酸脱卤酶）作用于 C–F 旁边有 C–H 的位置；TFA 的 CF₃ 上没有 H，酶找不到下手的地方。单氟乙酸能降解、三氟乙酸不能，正好说明了这一点。</p>\n<p><b>给你的教训</b>：一篇发在顶刊上的结论，如果后续没人能重复，就不能当作事实使用。第 10 课会把\"能否重复\"列为判断证据强度的标准之一。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Visscher, Culbertson, Oremland 1994</b> · <i>Nature 369: 729</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Degradation of trifluoroacetate in oxic and anoxic sediments</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>沉积物微生物能否降解 TFA</p><p><b>怎么做的：</b>沉积物培养实验</p><p><b>发现：</b>报道有氧和厌氧条件下 TFA 可被快速降解（有氧时生成氟仿）；后续研究未能重复</p><p class=\"small\"><a href=\"https://doi.org/10.1038/369729a0\" target=\"_blank\" rel=\"noopener\">doi:10.1038/369729a0</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Kim, Suidan, Wallington 等 2000</b> · <i>Environmental Engineering Science 17</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Biodegradability of Trifluoroacetic Acid</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>厌氧条件下 TFA 能否被生物降解</p><p><b>怎么做的：</b>长期运行（约 90 周）的工程化厌氧反应器</p><p><b>发现：</b>只观察到共代谢降解；同期多个实验室未能重复 1994 年报道的快速降解</p><p class=\"small\"><a href=\"https://doi.org/10.1089/ees.2000.17.337\" target=\"_blank\" rel=\"noopener\">doi:10.1089/ees.2000.17.337</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Alexandrino, Ribeiro, Pinto 等 2018</b> · <i>New Biotechnology 43</i> <span class=\"chip\">读取深度：全文（工具摘要）</span></summary><div class=\"pcb\"><p class=\"ptitle\">Biodegradation of mono-, di- and trifluoroacetate by microbial cultures with different origins</p><p><b>研究了什么：</b>不同来源微生物对一、二、三氟乙酸的好氧降解</p><p><b>怎么做的：</b>工业污染场地沉积物、芦苇根际和市政活性污泥作接种物；TFA 作单一碳源（20 mg/L）或与乙酸共代谢（5 mg/L）；约 4 个月富集</p><p><b>发现：</b>所有条件下都没有检测到 TFA 脱氟；13 株能降解单氟乙酸的菌株组成的菌群也不能降解 TFA</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.nbt.2017.08.005\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.nbt.2017.08.005</a> · 许可：绿色开放获取</p></div></details></div>",
+     "papers": [
+      "alexandrino2018",
+      "kim2000",
+      "visscher1994"
+     ],
+     "q": [
+      "q-m-bio-1"
+     ]
+    },
+    {
+     "title": "分离浓缩：先把 TFA 从大量水里拿出来",
+     "min": 15,
+     "points": [
+      "m-sep"
+     ],
+     "en": "reverse osmosis, ion exchange, adsorption, electrodialysis",
+     "role": 1,
+     "body": "\n<p><b>一句话结论</b>：反渗透（RO）能几乎完全截留 TFA；离子交换、改性活性炭和电渗析能部分去除；但所有分离方法都只是<b>转移</b>污染物，最后都会留下一股含 TFA 的浓缩液，必须接着销毁。</p>\n<p><b>为什么常规水厂对 TFA 无效</b>：Scheurer 2017 在德国水厂实测，臭氧化和颗粒活性炭（GAC）基本去除不了 TFA。原因对应第 6 课的性质：TFA 是极小、极易溶的阴离子，臭氧（•OH 路线）攻不动，活性炭的疏水表面也抓不住它。</p>\n<table class=\"tbl\"><tr><th>方法</th><th>原理（一句话）</th><th>对 TFA 的效果</th><th>主要问题</th><th>来源</th></tr>\n<tr><td>反渗透 RO</td><td>高压推水穿过致密膜，离子被挡住</td><td>几乎完全截留</td><td>能耗高；所有离子一起被截留，产生大量含盐浓水</td><td>Scheurer 2017</td></tr>\n<tr><td>离子交换树脂</td><td>树脂上的阴离子位点用 Cl⁻ 换走水中的阴离子</td><td>部分去除</td><td>SO₄²⁻、NO₃⁻ 等竞争位点，很快穿透；再生液含高浓度 TFA</td><td>Scheurer 2017</td></tr>\n<tr><td>改性活性炭毡 + 电辅助脱附</td><td>去掉表面官能团并引入阴离子交换位点；吸满后加低电压把 TFA 推下来</td><td>在 Cl⁻、SO₄²⁻ 存在下仍有高亲和力；脱附回收 87% 以上</td><td>NO₃⁻ 明显共吸附</td><td>Zhou 2022</td></tr>\n<tr><td>氧化还原聚合物电渗析</td><td>电场推动阴离子穿过膜，进入另一侧的浓缩通道</td><td>去除 70–89%；实际二级出水 82%；72 h 浓缩约 2.6 倍</td><td>Cl⁻ 一起被迁移且更快；浓缩倍数有限</td><td>Kim 2024</td></tr></table>\n<p>下面这张图回答电渗析研究中最关键的问题：TFA 被\"去除\"后到底去了哪里？</p>\n<figure class=\"pfig\" id=\"fig-kim-f3\"><img src=\"img/41467_2024_52630_Fig3_HTML.jpg\" alt=\"电渗析去除 TFA：TFA 跑到了哪里\" loading=\"lazy\" data-zoom=\"img/41467_2024_52630_Fig3_HTML.jpg\"><figcaption><div class=\"flab\">Kim 2024 原文 Fig. 3　电渗析去除 TFA：TFA 跑到了哪里</div><dl><dt>这张图是什么</dt><dd>比较两种电渗析配置去除 1 mM TFA 时，TFA 在进料通道（FC）、富集通道（AC）和氧化还原通道（RC）中的浓度变化，以及膜表面的红外光谱。</dd><dt>怎么看</dt><dd>a、b 中进料通道浓度下降代表被去除；如果另外两个通道没有对应增加，说明 TFA 被吸附在膜上了（膜污染）。c、d 的红外光谱若出现 C–F（约 1200 cm⁻¹）峰，也说明膜上吸附了 TFA。</dd><dt>能看出什么</dt><dd>纳滤膜配置下 TFA 被'搬运'到别的通道而不是粘在膜上；阴离子交换膜配置下超过 80% 的 TFA 不可逆地吸附在膜上。这提醒我们：评价分离技术时，也要追踪'被去除的东西去了哪里'，这和降解中的氟平衡是同一种思维。</dd><dt>出处</dt><dd>Kim, Elbert, Shchukina 等 2024，<i>Nature Communications 15</i>，<a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a>。原图未经修改，按 CC BY-NC-ND 4.0 许可转载；点击图片可放大。</dd></dl></figcaption></figure>\n<p><b>分离为什么离不开销毁</b>：分离把 1 m³ 含 1 µg/L 的水，变成例如 0.1 m³ 含约 10 µg/L 的浓缩液，TFA 总量一个分子都没少。浓缩液如果排回环境，等于没处理。所以真正的系统是 <b>\"分离浓缩 → 销毁浓缩液\"</b> 两段串联。</p>\n<p><b>对方向 2 的启发</b>：浓缩液往往含高浓度 Cl⁻、SO₄²⁻（随 TFA 一起被浓缩），这正是 Cu–LMCT 需要面对的真实基质。另一方面，Qian 2024 的 Fe 交换沸石把\"吸附\"和\"光降解\"放在同一个材料上（第 LR2 课讲过），是一种把两段合成一段的思路。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Scheurer, Nödler, Freeling 等 2017</b> · <i>Water Research 126: 460–471</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Small, mobile, persistent: Trifluoroacetate in the water cycle – Overlooked sources, pathways, and consequences for drinking water supply</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>德国内卡河流域 TFA 污染的来源、迁移，以及水厂和污水厂能否去除它</p><p><b>怎么做的：</b>流域空间分辨监测、全规模水厂调查与实验室批次试验</p><p><b>发现：</b>一家工业企业排放使河水 TFA 超过 100 µg/L，河岸过滤后的自来水超过 20 µg/L；臭氧化和颗粒活性炭基本无效，离子交换部分去除，反渗透完全截留；污水厂生物处理和合流制溢流土壤过滤都去除不了 TFA，污水中的前体物还可能在处理中生成 TFA</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.watres.2017.09.045\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.watres.2017.09.045</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Zhou, Saeidi, Wick 等 2022</b> · <i>Journal of Hazardous Materials 436</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Efficient removal of trifluoroacetic acid from water using surface-modified activated carbon and electro-assisted desorption</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>用改性活性炭毡吸附 TFA、再用低电压辅助脱附回收</p><p><b>怎么做的：</b>表面去官能化并引入阴离子交换位点的活性炭毡；共存 Cl⁻、SO₄²⁻、NO₃⁻ 的竞争吸附实验</p><p><b>发现：</b>在 Cl⁻、SO₄²⁻ 存在下仍对 TFA 有高亲和力；电辅助脱附回收率 87% 以上；NO₃⁻ 会明显共吸附</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.jhazmat.2022.129051\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.jhazmat.2022.129051</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Kim, Elbert, Shchukina 等 2024</b> · <i>Nature Communications 15</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Integrating redox-electrodialysis and electrosorption for the removal of ultra-short- to long-chain PFAS</p><p><b>研究了什么：</b>用氧化还原聚合物电渗析从水中去除并浓缩 TFA 等超短链 PFAS，再与电化学销毁串联</p><p><b>怎么做的：</b>纳滤膜 + 水溶性氧化还原聚合物的电渗析装置；TFA 1 µM–1 mM；实际二级出水加标 10 µM；BDD 阳极对 1 mM TFA 做电化学脱氟</p><p><b>发现：</b>TFA 去除率 70–89%（随浓度升高而升高），实际二级出水中 82%；72 h 可把 TFA 浓缩到约 2.6 倍；BDD 6 h 使 TFA 完全降解和脱氟，但 20 mM 氯离子中 80% 以上被氧化成高氯酸盐</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a> · 许可：CC BY-NC-ND 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Neuwald, Hübner, Wiegand 等 2022</b> · <i>Environmental Science & Technology 56</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Ultra-Short-Chain PFASs in the Sources of German Drinking Water: Prevalent, Overlooked, Difficult to Remove, and Unregulated</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>德国饮用水水源中 C1–C3 超短链 PFAS 的分布与可去除性</p><p><b>怎么做的：</b>多地水源与水厂工艺调查</p><p><b>发现：</b>超短链 PFAS（以 TFA 为主）普遍存在、浓度高于常规监测的 PFAS，常规工艺难以去除，且大多未受监管</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.1c07949\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.1c07949</a> · 许可：绿色开放获取</p></div></details></div>",
+     "papers": [
+      "kim2024",
+      "neuwald2022",
+      "scheurer2017",
+      "zhou2022"
+     ],
+     "q": [
+      "q-m-sep-1",
+      "q-m-sep-2"
+     ]
+    },
+    {
+     "title": "水合电子法：最成熟的销毁路线",
+     "min": 15,
+     "points": [
+      "m-eaq"
+     ],
+     "en": "UV/sulfite, UV/iodide, hydrated electron",
+     "role": 2,
+     "body": "\n<p><b>一句话结论</b>：用 254 nm 紫外光照射亚硫酸盐或碘化物产生水合电子，48 h 可把 TFA 脱氟 91–98%；但需要高 pH、除氧，速度慢，对低浓度和含硝酸根的水效果差。</p>\n<p><b>原理</b>：亚硫酸根或碘离子吸收 254 nm 紫外光后把一个电子\"吐\"进水里，这个电子被水分子包围，就是水合电子 e⁻aq（第 7 课第 2 步）：</p>\n<div class=\"def\">$$\\mathrm{SO_3^{2-}}\\xrightarrow{h\\nu\\ (254\\ \\mathrm{nm})}\\mathrm{SO_3^{\\bullet-}}+e^-_{\\mathrm{aq}}\\qquad\\qquad \\mathrm{I^-}\\xrightarrow{h\\nu}\\mathrm{I^{\\bullet}}+e^-_{\\mathrm{aq}}$$</div>\n<p class=\"plain\">e⁻aq 是很强的还原剂。它把电子塞给 TFA，引发脱羧和随后的 DHEH 循环（第 5 课），最终释放 F⁻。</p>\n<p><b>两篇代表性工作的条件与结果</b>：</p>\n<table class=\"tbl\"><tr><th></th><th>Bentel 2019（UV/亚硫酸盐）</th><th>Jiao 2022（UV/碘化物）</th></tr>\n<tr><td>光源</td><td>18 W 低压汞灯，254 nm</td><td>254 nm</td></tr>\n<tr><td>介体</td><td>10 mM Na₂SO₃</td><td>0.2 mM KI</td></tr>\n<tr><td>pH / 气氛</td><td>9.5（碳酸氢盐缓冲）</td><td>11.0，无氧</td></tr>\n<tr><td>TFA 初始浓度</td><td>25 µM</td><td>0.05 mM</td></tr>\n<tr><td>48 h 脱氟</td><td>98.2% ± 5.0%</td><td>91.4% ± 1.1%</td></tr>\n<tr><td>其他</td><td>TFA 比长链 PFCA 衰减慢，但脱氟同样彻底；提出 DHEH 循环</td><td>k = 0.147 h⁻¹（半衰期约 4.7 h）；产物有甲酸、乙酸，气相检出少量 CHF₃ 和 CF₄</td></tr></table>\n<p><b>卡在哪里</b>（每一条都能用第 7 课的框架解释）：</p>\n<ul><li><b>怕氧气和 H⁺</b>：e⁻aq 会被溶解氧和 H⁺ 迅速消耗，所以要除氧、要碱性。实际水体处理前要曝氮气或加药调 pH，增加成本。</li>\n<li><b>怕硝酸根和天然有机物</b>：它们比 TFA 更快地抢走 e⁻aq（淬灭）。</li>\n<li><b>慢且耗能</b>：48 h 量级的反应时间；低浓度时大部分光子和电子都没用在 TFA 上，EE/O 很高。</li>\n<li><b>副产物</b>：Jiao 2022 检出 CHF₃ 和 CF₄，说明有一部分 CF₃ 没有走完 DHEH 循环，而是变成了温室气体（第 5 课 H/F 交换）。</li></ul>\n<p><b>结论</b>：适合处理<b>浓缩液</b>（体积小、可以除氧调碱），不适合直接处理大量饮用水。</p>\n<p class=\"note\">如果要和 Cu–LMCT 比较：水合电子法已经在水里做到了 >90% 脱氟，这是 Cu–LMCT 进水后至少要达到的参照线；Cu–LMCT 的潜在优势是用 365 nm 而非 254 nm、在空气中而非除氧条件下工作。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Bentel 等 2019</b> · <i>Environmental Science & Technology 53: 3718–3728</i> <span class=\"chip\">读取深度：全文（工具摘要）</span></summary><div class=\"pcb\"><p class=\"ptitle\">Defluorination of Per- and Polyfluoroalkyl Substances (PFASs) with Hydrated Electrons: Structural Dependence and Implications to PFAS Remediation and Management</p><p><b>研究了什么：</b>34 种结构不同的 PFAS 在水合电子作用下的降解与脱氟，以及结构与反应性的关系</p><p><b>怎么做的：</b>UV/亚硫酸盐体系：18 W 低压汞灯（254 nm），10 mM Na₂SO₃，pH 9.5（5 mM NaHCO₃ 缓冲），20 °C，PFAS 25 µM，600 mL，取样至 48 h；配合 DFT 计算 C–F 键解离能</p><p><b>发现：</b>C2–C10 的全氟羧酸衰减与脱氟程度相近；TFA（CF₃COO⁻）衰减比更长链的慢，但 48 h 脱氟达 98.2% ± 5.0%（正文称 100%）；提出 DHEH（脱羧–羟基化–消除–水解）循环解释全脱氟；TFA 中 C–F 键解离能约 118–123 kcal/mol</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.8b06648\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.8b06648</a> · 许可：ACS 免费阅读</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiao, Zhang, Yang 等 2022</b> · <i>Chemical Engineering Journal（2022 年卷）</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoreductive defluorination of trifluoroacetic acid (TFA) in the aqueous phase by hydrated electrons</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>用 KI 作介体、UV 产生水合电子降解 TFA</p><p><b>怎么做的：</b>254 nm，pH 11.0，无氧，25 °C；最优 0.2 mM KI、0.05 mM TFA；离子色谱测 F⁻ 和小分子酸，GC-MS 测气相产物</p><p><b>发现：</b>48 h 释放 91.4% ± 1.1% 的氟；一级动力学 k = 0.147 ± 0.014 h⁻¹；产物有甲酸、乙酸，气相检出少量 CHF₃ 和 CF₄</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.cej.2021.132724\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.cej.2021.132724</a> · 许可：订阅</p></div></details></div>",
+     "papers": [
+      "bentel2019",
+      "jiao2022"
+     ],
+     "q": [
+      "q-m-eaq-1",
+      "q-m-eaq-2"
+     ]
+    },
+    {
+     "title": "BDD、电子束、水热：三条各有短板的路",
+     "min": 16,
+     "points": [
+      "m-bdd",
+      "m-eb",
+      "m-hydro"
+     ],
+     "en": "electrochemical oxidation, electron beam, hydrothermal alkaline treatment",
+     "role": 2,
+     "body": "\n<p><b>一句话结论</b>：三种方法都能把 TFA 完全矿化，但 BDD 会生成高氯酸盐，电子束需要昂贵的辐照装置，水热不加碱会生成氟仿。</p>\n<p>原理在第 7 课已经讲过，这里只看<b>条件、结果、短板</b>三栏，方便你横向比较：</p>\n<table class=\"tbl\"><tr><th>方法</th><th>典型条件</th><th>最好结果</th><th>短板</th><th>来源</th></tr>\n<tr><td><b>BDD 阳极氧化</b></td><td>BDD 阳极恒电流电解，1 mM TFA</td><td>6 h 完全降解、完全脱氟</td><td>20 mM Cl⁻ 中 80% 以上被氧化成 ClO₄⁻；电流效率低；BDD 电极昂贵</td><td>Kim 2024</td></tr>\n<tr><td><b>电子束（O•⁻/e⁻aq 串联）</b></td><td>商用电子束辐照，碱性水溶液</td><td>常温完全矿化成 F⁻ 和 CO₃²⁻；脱氟速率可达 0.27 mol L⁻¹ h⁻¹</td><td>需要加速器和辐射防护；需强碱以产生 O•⁻</td><td>Jiang 2026</td></tr>\n<tr><td><b>水热 + NaOH</b></td><td>150–250 °C、低于 30 MPa 的压缩液态水</td><td>加 NaOH 后 CHF₃ 进一步矿化为 F⁻、甲酸盐和碳酸盐</td><td>不加碱时主要生成 CHF₃（温室效应约 CO₂ 的 14800 倍）；高温高压设备</td><td>Austin 2024</td></tr></table>\n<p><b>水热法里一个容易误读的细节</b>：Austin 2024 发现 TFA 消失的速率与 NaOH 浓度基本无关，但 F⁻ 的生成取决于 NaOH。这说明两件事分两步发生：</p>\n<div class=\"def\">$$\\mathrm{CF_3COO^-}\\xrightarrow{\\ \\Delta,\\ \\text{限速，与碱无关}\\ }\\mathrm{CHF_3}+\\mathrm{CO_2}\\qquad\\qquad \\mathrm{CHF_3}\\xrightarrow{\\ \\mathrm{OH^-}\\ }\\mathrm{F^-}+\\mathrm{HCOO^-}\\ (\\text{等})$$</div>\n<p class=\"plain\">第一步是热脱羧，CF₃⁻ 从水中拿一个 H⁺ 变成 CHF₃。如果只测\"TFA 还剩多少\"，不加碱的实验也会显示\"TFA 去除很快\"，可氟其实全进了 CHF₃ 这种强温室气体。这就是为什么<b>只报告去除率、不报告脱氟率和气相产物的论文，结论不可信</b>（第 9 课会教你测）。</p>\n<p><b>电子束的意义</b>：它是目前报道中速度最快的路线，也纠正了\"氧化法对 TFA 无效\"的认识。它的瓶颈是工程而非化学：电子束装置投资大、需要辐射防护，更适合集中处理厂的浓缩液。</p>\n<div class=\"evid\"><h3>证据与文献</h3><figure class=\"pfig\" id=\"fig-kim-f7\"><img src=\"img/41467_2024_52630_Fig7_HTML.jpg\" alt=\"实际废水去除、浓缩与 BDD 电化学脱氟\" loading=\"lazy\" data-zoom=\"img/41467_2024_52630_Fig7_HTML.jpg\"><figcaption><div class=\"flab\">Kim 2024 原文 Fig. 7　实际废水去除、浓缩与 BDD 电化学脱氟</div><dl><dt>这张图是什么</dt><dd>a、b：实际二级出水加标 10 µM TFA（或 PFPrA）后，各种阴离子和 PFAS 的去除。c、d：运行 24–72 h 后 TFA 被浓缩的倍数。e：电吸附对不同链长 PFAS 的去除。f：BDD 阳极对 1 mM TFA、PFPrA、PFHxA 的降解率（黑柱）和脱氟率（红点）。</dd><dt>怎么看</dt><dd>a 图左轴是盐浓度（mM），右轴是 PFAS 浓度（µM），灰色是初始、黑/红是最终。c 图纵轴 100% 表示没有浓缩，260% 表示浓缩到 2.6 倍。f 图黑柱是母体降解率，红点是脱氟率。</dd><dt>能看出什么</dt><dd>f 图显示 TFA 降解率和脱氟率都约 100%，是'浓缩 + BDD 销毁'串联可行的证据；但正文同时指出，这个实验里 80% 以上的氯离子被氧化成高氯酸盐。<b>图上看不到的副作用，要读正文才知道。</b></dd><dt>出处</dt><dd>Kim, Elbert, Shchukina 等 2024，<i>Nature Communications 15</i>，<a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a>。原图未经修改，按 CC BY-NC-ND 4.0 许可转载；点击图片可放大。</dd></dl></figcaption></figure><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Kim, Elbert, Shchukina 等 2024</b> · <i>Nature Communications 15</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Integrating redox-electrodialysis and electrosorption for the removal of ultra-short- to long-chain PFAS</p><p><b>研究了什么：</b>用氧化还原聚合物电渗析从水中去除并浓缩 TFA 等超短链 PFAS，再与电化学销毁串联</p><p><b>怎么做的：</b>纳滤膜 + 水溶性氧化还原聚合物的电渗析装置；TFA 1 µM–1 mM；实际二级出水加标 10 µM；BDD 阳极对 1 mM TFA 做电化学脱氟</p><p><b>发现：</b>TFA 去除率 70–89%（随浓度升高而升高），实际二级出水中 82%；72 h 可把 TFA 浓缩到约 2.6 倍；BDD 6 h 使 TFA 完全降解和脱氟，但 20 mM 氯离子中 80% 以上被氧化成高氯酸盐</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a> · 许可：CC BY-NC-ND 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiang, Archirel, Hu, Ma, Mostafavi 2026</b> · <i>Nature Water</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">The O•−/electron tandem path for complete mineralization of trifluoroacetate and perfluorocarboxylic acids</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>在电离辐射产生的活性物种中寻找能完全矿化 TFA 的路径</p><p><b>怎么做的：</b>辐射化学（含商用电子束辐照）与理论计算</p><p><b>发现：</b>亲核的 O•⁻ 与 TFA 的反应速率常数为 5.1×10⁷ M⁻¹ s⁻¹，约为 e⁻aq 的 50 倍；O•⁻ 先氧化、e⁻aq 再还原，常温下完全转化为 F⁻ 和 CO₃²⁻；电子束下脱氟速率可达 0.27 mol L⁻¹ h⁻¹</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s44221-026-00632-x\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s44221-026-00632-x</a> · 许可：订阅（HAL 有作者稿）</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Austin, Purohit, Thomsen 等 2024</b> · <i>Environmental Science & Technology 58</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Hydrothermal Destruction and Defluorination of Trifluoroacetic Acid (TFA)</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>压缩液态水中 TFA 的热分解与加碱矿化</p><p><b>怎么做的：</b>150–250 °C、低于 30 MPa 的水热反应，考察 NaOH 的作用</p><p><b>发现：</b>限速步骤是热脱羧，生成 CHF₃ 和 CO₂；加 NaOH 后 CHF₃ 进一步矿化为 F⁻、甲酸盐和碳酸盐；TFA 消失速率与 NaOH 浓度基本无关</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.3c09404\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.3c09404</a> · 许可：订阅（ChemRxiv 有预印本）</p></div></details></div>",
+     "papers": [
+      "austin2024",
+      "jiang2026",
+      "kim2024"
+     ],
+     "q": [
+      "q-m-bdd-1",
+      "q-m-eb-1",
+      "q-m-hydro-1"
+     ]
+    },
+    {
+     "title": "横向对比：怎样给一种方法打分",
+     "min": 16,
+     "points": [
+      "m-compare"
+     ],
+     "en": "evaluation criteria, fluorine mass balance, energy, matrix",
+     "role": 3,
+     "body": "\n<p><b>一句话结论</b>：评价降解方法不能只看\"去除率多高\"，至少要看六项：脱氟率、氟平衡、副产物、能耗、基质适用性、规模化可能。目前没有一种方法在六项上都过关。</p>\n<p><b>六项评价标准</b>，每一项都对应前面学过的一个\"坑\"：</p>\n<table class=\"tbl\"><tr><th>标准</th><th>问的是什么</th><th>为什么要问（反例）</th></tr>\n<tr><td>① 脱氟率</td><td>F⁻ 释放了初始氟的百分之几</td><td>Sinha 2026：TFA 降解约 67%，F⁻ 回收只有约 15%</td></tr>\n<tr><td>② 氟平衡</td><td>F⁻ + 残余 TFA + 中间体 + 气体，加起来能否接近 100%</td><td>缺口说明有没测到的含氟产物</td></tr>\n<tr><td>③ 副产物</td><td>有没有 CHF₃、CF₄、ClO₄⁻、溶出金属</td><td>水热不加碱生成 CHF₃；BDD 生成 ClO₄⁻</td></tr>\n<tr><td>④ 能耗</td><td>EE/O 或每摩尔目标物的能耗</td><td>低浓度时能耗可高出上千倍（Kim 2024 图 5c）</td></tr>\n<tr><td>⑤ 基质适用性</td><td>在实际水（含 Cl⁻、NO₃⁻、天然有机物、近中性 pH）中是否仍有效</td><td>Cu–LMCT 在水中脱氟只剩 5%；e⁻aq 被 NO₃⁻ 和氧气淬灭</td></tr>\n<tr><td>⑥ 规模化</td><td>设备、试剂、催化剂能否放大、回收、长期稳定</td><td>Guo 2025 放大到 5 mmol 后脱氟从 100% 降到约 52%</td></tr></table>\n<p><b>用这六项给现有方法打一张总表</b>（本课程根据已读文献的整理，\"?\"表示文献未报告）：</p>\n<table class=\"tbl\"><tr><th>方法</th><th>①脱氟</th><th>②氟平衡</th><th>③副产物</th><th>④能耗</th><th>⑤实际水</th><th>⑥规模化</th><th>判断</th></tr>\n<tr><td>生物法</td><td>无</td><td>—</td><td>—</td><td>低</td><td>—</td><td>—</td><td>不可用</td></tr>\n<tr><td>RO / 离子交换 / 电渗析</td><td>不脱氟</td><td>—</td><td>浓缩液</td><td>中–高</td><td>可用</td><td>成熟</td><td>只能作为前段</td></tr>\n<tr><td>UV/亚硫酸盐、UV/KI</td><td>91–98%</td><td>部分报告</td><td>少量 CHF₃、CF₄</td><td>高</td><td>差（怕氧气、NO₃⁻）</td><td>中</td><td>有条件可用（浓缩液）</td></tr>\n<tr><td>BDD</td><td>约 100%</td><td>?</td><td>ClO₄⁻</td><td>中–高</td><td>受 Cl⁻ 限制</td><td>中</td><td>有条件可用（低氯浓缩液）</td></tr>\n<tr><td>电子束</td><td>约 100%</td><td>?</td><td>?</td><td>?</td><td>需强碱</td><td>设备昂贵</td><td>有条件可用</td></tr>\n<tr><td>水热 + 碱</td><td>高（加碱）</td><td>?</td><td>不加碱时 CHF₃</td><td>高</td><td>适合浓缩液</td><td>中</td><td>有条件可用</td></tr>\n<tr><td>Cu–LMCT（乙腈中）</td><td>>99%</td><td>报告</td><td>?</td><td>?</td><td><b>水中 5%</b></td><td>放大后下降</td><td>目前不可用于水</td></tr></table>\n<p>Guo 2025 自己也做过一张对比图，可以对照上表看：</p>\n<figure class=\"pfig\" id=\"fig-guo-f7\"><img src=\"img/41467_2025_66739_Fig7_HTML.jpg\" alt=\"与其他方法的对比：PFOA（a）与 TFA（b）\" loading=\"lazy\" data-zoom=\"img/41467_2025_66739_Fig7_HTML.jpg\"><figcaption><div class=\"flab\">Guo 2025 原文 Fig. 7　与其他方法的对比：PFOA（a）与 TFA（b）</div><dl><dt>这张图是什么</dt><dd>作者把本文方法与文献中其他方法的降解率（蓝色，左轴）和脱氟率（红色，右轴）画在同一张图里，横轴是所需时间。b 图专门比较 TFA。</dd><dt>怎么看</dt><dd>每个椭圆代表一篇文献的方法，椭圆里上方的蓝点是降解率、下方的红点是脱氟率；两点差得越远，说明'去除了但没脱氟'越严重。越靠左上角，方法越快越彻底。b 图横轴有截断，最右边的水热碱法需要约 300 h。</dd><dt>能看出什么</dt><dd>TFA 那张图里，本文方法在左上角（约 2 h、接近 100%），其他光催化、化学还原方法要几十小时或脱氟率低。<b>但要注意：这些方法的溶剂、浓度、光源都不同，</b>这张图是作者自己挑选的对比，只能看出量级差距，不能直接当作公平比较。</dd><dt>出处</dt><dd>Guo, Zhang, Yu, Fang, Sun 2025，<i>Nature Communications 16</i>，<a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a>。原图未经修改，按 CC BY-NC-ND 4.0 许可转载；点击图片可放大。</dd></dl></figcaption></figure>\n<p><b>读这类对比图要警惕</b>：作者挑选的对比对象和条件，往往对自己的方法有利（例如只比时间、不比能耗；只比纯溶剂、不比实际水）。你可以用上面六项检查它缺了哪几项。</p>\n<p><b>空白在哪里</b>：表中没有一种方法同时满足\"在实际水中有效 + 不生成有害副产物 + 能耗可接受\"。方向 2 想填的，正是\"在水中、用较温和的光、不生成 ClO₄⁻ 和 CHF₃\"这个空格。这张表也是你以后写论文引言和开题报告的骨架。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Guo, Zhang, Yu, Fang, Sun 2025</b> · <i>Nature Communications 16</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoexcited LMCT of Cu²⁺ perfluorocarboxylate for initiating efficient defluorination</p><p><b>研究了什么：</b>用 Cu²⁺ 与全氟羧酸根的配体–金属电荷转移（LMCT）在近紫外光下引发脱羧和完全脱氟</p><p><b>怎么做的：</b>标准条件：PFOA 0.1 mmol、NaOH 0.1 mmol（1 当量）、Cu(OTf)₂ 0.2 mmol（2 当量），乙腈 10 mL，365 nm LED，空气，室温（约 21 °C），300 min；用紫外–可见光谱、Job 法、原位红外、ESR、HPLC-MS/MS、¹⁹F NMR 与 DFT 研究机理</p><p><b>发现：</b>PFOA 300 min 内 100% 降解和脱氟；C2–C9 全氟羧酸链越短越快，TFA 60 min 降解与脱氟均 >99%；换成水、二氯甲烷、甲醇作溶剂时降解 36%、7%、18%，脱氟仅 5%、1%、3%；无氧几乎不反应；作者指出含氟铜盐和均相体系是局限，未来应开发非均相铜体系</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a> · 许可：CC BY-NC-ND 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Sinha, Chaturvedi, Pandey 等 2026</b> · <i>ChemSusChem 19</i> <span class=\"chip\">读取深度：部分全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Homogeneous Copper(I) Electrocatalyzed Degradation of Ultra-Short and Long-Chain Perfluoroalkyl Substances</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>分子铜(I) 催化剂在电化学还原条件下活化 TFA、氟代乙醇等超短链含氟物的 C–F 键</p><p><b>怎么做的：</b>[CuT₂]ClO₄ 催化剂，乙腈 / 0.1 M 高氯酸四丁基铵非水电解液，恒电流电解，¹⁹F NMR 定量</p><p><b>发现：</b>能在常温下活化 TFA 中 CF₃ 的 C–F 键；全部实验在非水电解液中进行</p><p class=\"small\"><a href=\"https://doi.org/10.1002/cssc.202502358\" target=\"_blank\" rel=\"noopener\">doi:10.1002/cssc.202502358</a> · 许可：CC BY 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Kim, Elbert, Shchukina 等 2024</b> · <i>Nature Communications 15</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Integrating redox-electrodialysis and electrosorption for the removal of ultra-short- to long-chain PFAS</p><p><b>研究了什么：</b>用氧化还原聚合物电渗析从水中去除并浓缩 TFA 等超短链 PFAS，再与电化学销毁串联</p><p><b>怎么做的：</b>纳滤膜 + 水溶性氧化还原聚合物的电渗析装置；TFA 1 µM–1 mM；实际二级出水加标 10 µM；BDD 阳极对 1 mM TFA 做电化学脱氟</p><p><b>发现：</b>TFA 去除率 70–89%（随浓度升高而升高），实际二级出水中 82%；72 h 可把 TFA 浓缩到约 2.6 倍；BDD 6 h 使 TFA 完全降解和脱氟，但 20 mM 氯离子中 80% 以上被氧化成高氯酸盐</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-024-52630-w\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-024-52630-w</a> · 许可：CC BY-NC-ND 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Austin, Purohit, Thomsen 等 2024</b> · <i>Environmental Science & Technology 58</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Hydrothermal Destruction and Defluorination of Trifluoroacetic Acid (TFA)</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>压缩液态水中 TFA 的热分解与加碱矿化</p><p><b>怎么做的：</b>150–250 °C、低于 30 MPa 的水热反应，考察 NaOH 的作用</p><p><b>发现：</b>限速步骤是热脱羧，生成 CHF₃ 和 CO₂；加 NaOH 后 CHF₃ 进一步矿化为 F⁻、甲酸盐和碳酸盐；TFA 消失速率与 NaOH 浓度基本无关</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.3c09404\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.3c09404</a> · 许可：订阅（ChemRxiv 有预印本）</p></div></details></div>",
+     "papers": [
+      "austin2024",
+      "guo2025",
+      "kim2024",
+      "sinha2026"
+     ],
+     "q": [
+      "q-m-compare-1"
+     ]
+    }
+   ],
+   "storyline": [
+    {
+     "role": "问题",
+     "text": "TFA 在水中浓度低、去不掉；现有技术路线各做到哪一步？",
+     "steps": [
+      1
+     ]
+    },
+    {
+     "role": "结果",
+     "text": "生物法：1994 年的快速降解无法重复，目前不可用。",
+     "steps": [
+      2
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "分离浓缩（RO、离子交换、改性炭、电渗析）只转移不销毁，必须与销毁串联。",
+     "steps": [
+      3
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "销毁：水合电子法 48 h 脱氟 91–98% 但怕氧和硝酸根；BDD 生成 ClO₄⁻；电子束设备昂贵；水热不加碱生成 CHF₃。",
+     "steps": [
+      4,
+      5
+     ]
+    },
+    {
+     "role": "新问题",
+     "text": "按六项标准打分，没有一种方法在实际水中同时过关，这就是方向 2 的空白；要证明一种方法过关，需要学会测脱氟、测副产物、算氟平衡。",
+     "steps": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L9",
+   "title": "实验与测量：怎样证明 TFA 真的被销毁了",
+   "module": "M5",
+   "points": [
+    "a-ic",
+    "a-nmr",
+    "a-lcms",
+    "a-gc",
+    "a-fmb",
+    "a-safety",
+    "a-fit"
+   ],
+   "steps": [
+    {
+     "title": "这节课解决什么问题",
+     "min": 3,
+     "points": [],
+     "en": "",
+     "role": 0,
+     "body": "\n<p>前面反复说\"只报告去除率不可信，要测脱氟、测副产物、算氟平衡\"。这一课教你<b>具体用什么仪器、测什么、怎么算、会在哪里出错</b>。这些是你进实验室后第一个月就要用到的技能。</p>\n<p>一个降解实验需要回答四个问题，每个问题对应一种测量：</p>\n<table class=\"tbl\"><tr><th>要回答的问题</th><th>测什么</th><th>常用仪器</th></tr>\n<tr><td>TFA 还剩多少？</td><td>母体浓度</td><td>LC-MS/MS、离子色谱、¹⁹F NMR</td></tr>\n<tr><td>氟有多少变成了 F⁻？</td><td>F⁻ 浓度</td><td>离子色谱、氟离子选择电极</td></tr>\n<tr><td>剩下的氟去了哪里？</td><td>含氟中间体、气体</td><td>¹⁹F NMR、顶空 GC-MS</td></tr>\n<tr><td>反应有多快、结论有多确定？</td><td>速率常数及其误差</td><td>Python 拟合</td></tr></table>\n<p class=\"note\">安全放在第 7 步，但请在进实验室前就读完它。</p>",
+     "papers": [],
+     "q": []
+    },
+    {
+     "title": "离子色谱测 F⁻：算出脱氟率",
+     "min": 14,
+     "points": [
+      "a-ic"
+     ],
+     "en": "ion chromatography, conductivity detection, defluorination ratio",
+     "role": 0,
+     "body": "\n<p><b>一句话结论</b>：离子色谱（IC）把水样中的阴离子分开后逐个检测，F⁻ 出峰最早；用 F⁻ 浓度除以理论最大值就是脱氟率，但要防止小分子有机酸的峰和 F⁻ 峰重叠。</p>\n<p><b>仪器怎样工作</b>（只讲你操作时需要知道的）：水样被注入一根装有阴离子交换填料的色谱柱，淋洗液（如 KOH 或碳酸盐溶液）推着各种阴离子前进；与填料作用弱的离子跑得快、先出来。出口的电导检测器记录电导变化，每种离子出一个峰，峰面积与浓度成正比。F⁻ 体积小、作用弱，通常第一个出峰，紧接着是 Cl⁻、NO₂⁻、SO₄²⁻ 等。</p>\n<p><b>脱氟率怎么算</b>：</p>\n<div class=\"def\">$$\\text{脱氟率}=\\frac{[\\mathrm{F^-}]_t-[\\mathrm{F^-}]_0}{3\\times[\\mathrm{TFA}]_0}\\times100\\%$$</div>\n<p class=\"plain\">分母乘 3，是因为一个 TFA 有 3 个氟。[F⁻]₀ 是反应开始前（空白）就有的 F⁻，要扣掉。注意单位要统一成 mmol/L。</p>\n<div class=\"ex\"><b>例：</b>[TFA]₀ = 0.05 mM，理论最大 F⁻ = 0.15 mM = 0.15 × 19.00 = 2.85 mg/L。<br>反应后 IC 测得 F⁻ 2.60 mg/L，空白 0.02 mg/L。<br>脱氟率 = (2.60 − 0.02) / 2.85 ≈ 90.5%</div>\n<p><b>三个常见的坑</b>：</p>\n<ul><li><b>峰重叠</b>：甲酸根、乙酸根等小分子有机酸在很多色谱柱上出峰位置接近 F⁻。而这些正是降解中间产物（Jiao 2022 就检出了甲酸、乙酸）。如果它们混进 F⁻ 峰，脱氟率会偏高。解决：用标准品确认保留时间，必要时换柱子或改淋洗梯度。</li>\n<li><b>基质干扰</b>：大量 Cl⁻、SO₄²⁻ 会让 F⁻ 峰变形，或超出色谱柱容量。高盐样品要稀释后再测。</li>\n<li><b>容器</b>：F⁻ 样品用聚丙烯（PP）管保存，不用玻璃，避免酸性含氟溶液与玻璃反应。</li></ul>\n<p><b>Cu–LMCT 体系的额外问题</b>：样品里有大量 Cu²⁺、乙腈和三氟甲磺酸根（OTf⁻）。OTf⁻ 本身含 CF₃，也是阴离子，可能出峰并干扰；Cu²⁺ 可能沉淀或损伤色谱柱。进样前常需要稀释、除金属（例如过阳离子交换小柱）。这些细节要在 Guo 2025 的补充材料里找原始做法。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiao, Zhang, Yang 等 2022</b> · <i>Chemical Engineering Journal（2022 年卷）</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoreductive defluorination of trifluoroacetic acid (TFA) in the aqueous phase by hydrated electrons</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>用 KI 作介体、UV 产生水合电子降解 TFA</p><p><b>怎么做的：</b>254 nm，pH 11.0，无氧，25 °C；最优 0.2 mM KI、0.05 mM TFA；离子色谱测 F⁻ 和小分子酸，GC-MS 测气相产物</p><p><b>发现：</b>48 h 释放 91.4% ± 1.1% 的氟；一级动力学 k = 0.147 ± 0.014 h⁻¹；产物有甲酸、乙酸，气相检出少量 CHF₃ 和 CF₄</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.cej.2021.132724\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.cej.2021.132724</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Guo, Zhang, Yu, Fang, Sun 2025</b> · <i>Nature Communications 16</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoexcited LMCT of Cu²⁺ perfluorocarboxylate for initiating efficient defluorination</p><p><b>研究了什么：</b>用 Cu²⁺ 与全氟羧酸根的配体–金属电荷转移（LMCT）在近紫外光下引发脱羧和完全脱氟</p><p><b>怎么做的：</b>标准条件：PFOA 0.1 mmol、NaOH 0.1 mmol（1 当量）、Cu(OTf)₂ 0.2 mmol（2 当量），乙腈 10 mL，365 nm LED，空气，室温（约 21 °C），300 min；用紫外–可见光谱、Job 法、原位红外、ESR、HPLC-MS/MS、¹⁹F NMR 与 DFT 研究机理</p><p><b>发现：</b>PFOA 300 min 内 100% 降解和脱氟；C2–C9 全氟羧酸链越短越快，TFA 60 min 降解与脱氟均 >99%；换成水、二氯甲烷、甲醇作溶剂时降解 36%、7%、18%，脱氟仅 5%、1%、3%；无氧几乎不反应；作者指出含氟铜盐和均相体系是局限，未来应开发非均相铜体系</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a> · 许可：CC BY-NC-ND 4.0</p></div></details></div>",
+     "papers": [
+      "guo2025",
+      "jiao2022"
+     ],
+     "q": [
+      "q-a-ic-1",
+      "q-a-ic-2"
+     ]
+    },
+    {
+     "title": "¹⁹F NMR：直接看见每一种含氟物种",
+     "min": 14,
+     "points": [
+      "a-nmr"
+     ],
+     "en": "fluorine-19 NMR, chemical shift, internal standard",
+     "role": 1,
+     "body": "\n<p><b>一句话结论</b>：¹⁹F NMR 让样品中每一种化学环境不同的氟各出一个峰，不需要事先知道产物是什么；加内标后还能定量，是找\"去向不明的氟\"最有力的工具。</p>\n<p><b>为什么 ¹⁹F NMR 特别好用</b>：</p>\n<ul><li>¹⁹F 的天然丰度 100%，灵敏度约为 ¹H 的 83%，信号强；</li>\n<li>化学位移范围很宽（数百 ppm），不同的含氟基团很少重叠；</li>\n<li>普通样品里几乎没有别的氟，背景干净，只看得到你关心的含氟物种。</li></ul>\n<p><b>怎么读谱</b>：横轴是化学位移（ppm），惯例是越往右越负。不同含氟基团出峰位置不同，例如 TFA 的 CF₃ 在约 −76 ppm（Sinha 2026 在乙腈中测得 −76.9 ppm），水中 F⁻ 在约 −120 ppm 附近（位置随溶剂、pH 和配对离子变化）。峰面积与该环境下的氟原子数成正比。</p>\n<p>下面这张图是一个真实例子：电解后 TFA 的峰消失了，却出现了一个新的含氟峰，而 F⁻ 回收只有约 15%。</p>\n<figure class=\"pfig\" id=\"fig-sinha-f4\"><img src=\"img/CSSC-19-e202502358-g007.jpg\" alt=\"TFA 电解前后的 ¹⁹F NMR 谱与降解、脱氟对比\" loading=\"lazy\" data-zoom=\"img/CSSC-19-e202502358-g007.jpg\"><figcaption><div class=\"flab\">Sinha 2026 原文 Figure 4　TFA 电解前后的 ¹⁹F NMR 谱与降解、脱氟对比</div><dl><dt>这张图是什么</dt><dd>A 是乙腈电解液中 36 mM TFA（图中记作 CF₃A）在铜(I) 催化恒电流电解前（下，红）和电解后（上，绿）的 ¹⁹F NMR 谱。带星号的两个峰是作为内标加入的 TBAPF₆。B 是四种短链全氟羧酸电解 8 h 后的降解率（橙）和 F⁻ 回收率（绿）。</dd><dt>怎么看</dt><dd>A 图横轴是化学位移（ppm），越往右越负；每种含氟环境在固定位置出峰。电解前 −76.9 ppm 的强峰就是 TFA；电解后这个峰消失，−75.1 ppm 出现一个新峰（作者标为脱羧后的产物）。内标峰的高度不变，可以拿来比较其他峰的面积变化。B 图每组两根柱子，左边橙色是母体降解率，右边绿色是 F⁻ 回收率。</dd><dt>能看出什么</dt><dd>B 图里 TFA 降解约 67%，F⁻ 回收只有约 15%：<b>大部分氟没有变成 F⁻，而是留在了新的含氟产物里</b>（A 图那个 −75.1 ppm 的峰）。这是'降解率不等于脱氟率'最直观的真实例子，也说明 ¹⁹F NMR 能直接看到这些'去向不明'的氟。</dd><dt>出处</dt><dd>Sinha, Chaturvedi, Pandey 等 2026，<i>ChemSusChem 19</i>，<a href=\"https://doi.org/10.1002/cssc.202502358\" target=\"_blank\" rel=\"noopener\">doi:10.1002/cssc.202502358</a>。原图未经修改，按 CC BY 4.0 许可转载；点击图片可放大。</dd></dl></figcaption></figure>\n<p><b>定量的要点</b>：</p>\n<ol><li><b>加内标</b>：加入已知量、不参与反应、峰位不重叠的含氟化合物（Sinha 用的是 TBAPF₆；水相常用三氟乙醇或氟苯类，需验证不反应）。</li>\n<li><b>按氟原子数换算</b>：$n_\\text{样品}=n_\\text{内标}\\times\\dfrac{A_\\text{样品}/N_{\\mathrm{F,样品}}}{A_\\text{内标}/N_{\\mathrm{F,内标}}}$，A 是峰面积，N_F 是该基团的氟原子数。</li>\n<li><b>等待充分弛豫</b>：两次扫描之间的等待时间要足够长（常用 5 倍 T₁），否则不同峰被不同程度地\"压低\"，面积比不准。</li></ol>\n<p><b>局限</b>：灵敏度比 IC 和 LC-MS/MS 低得多，一般需要 µM 到 mM 级浓度，所以适合机理实验，不适合 µg/L 级的实际水样。也正因此，Guo 2025 用 10 mM 量级的 PFOA 做机理研究是合理的。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Sinha, Chaturvedi, Pandey 等 2026</b> · <i>ChemSusChem 19</i> <span class=\"chip\">读取深度：部分全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Homogeneous Copper(I) Electrocatalyzed Degradation of Ultra-Short and Long-Chain Perfluoroalkyl Substances</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>分子铜(I) 催化剂在电化学还原条件下活化 TFA、氟代乙醇等超短链含氟物的 C–F 键</p><p><b>怎么做的：</b>[CuT₂]ClO₄ 催化剂，乙腈 / 0.1 M 高氯酸四丁基铵非水电解液，恒电流电解，¹⁹F NMR 定量</p><p><b>发现：</b>能在常温下活化 TFA 中 CF₃ 的 C–F 键；全部实验在非水电解液中进行</p><p class=\"small\"><a href=\"https://doi.org/10.1002/cssc.202502358\" target=\"_blank\" rel=\"noopener\">doi:10.1002/cssc.202502358</a> · 许可：CC BY 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Guo, Zhang, Yu, Fang, Sun 2025</b> · <i>Nature Communications 16</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoexcited LMCT of Cu²⁺ perfluorocarboxylate for initiating efficient defluorination</p><p><b>研究了什么：</b>用 Cu²⁺ 与全氟羧酸根的配体–金属电荷转移（LMCT）在近紫外光下引发脱羧和完全脱氟</p><p><b>怎么做的：</b>标准条件：PFOA 0.1 mmol、NaOH 0.1 mmol（1 当量）、Cu(OTf)₂ 0.2 mmol（2 当量），乙腈 10 mL，365 nm LED，空气，室温（约 21 °C），300 min；用紫外–可见光谱、Job 法、原位红外、ESR、HPLC-MS/MS、¹⁹F NMR 与 DFT 研究机理</p><p><b>发现：</b>PFOA 300 min 内 100% 降解和脱氟；C2–C9 全氟羧酸链越短越快，TFA 60 min 降解与脱氟均 >99%；换成水、二氯甲烷、甲醇作溶剂时降解 36%、7%、18%，脱氟仅 5%、1%、3%；无氧几乎不反应；作者指出含氟铜盐和均相体系是局限，未来应开发非均相铜体系</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a> · 许可：CC BY-NC-ND 4.0</p></div></details></div>",
+     "papers": [
+      "guo2025",
+      "sinha2026"
+     ],
+     "q": [
+      "q-a-nmr-1",
+      "q-a-nmr-2"
+     ]
+    },
+    {
+     "title": "LC-MS/MS 与顶空 GC-MS：测低浓度母体和逃走的气体",
+     "min": 14,
+     "points": [
+      "a-lcms",
+      "a-gc"
+     ],
+     "en": "LC-MS/MS, HILIC, headspace GC-MS",
+     "role": 1,
+     "body": "\n<p><b>一句话结论</b>：LC-MS/MS 用来测 µg/L 级的 TFA 和短链 PFCA，难点是 TFA 太亲水、在普通色谱柱上不保留，而且实验室到处是 TFA 污染；顶空 GC-MS 用来测 CHF₃、CF₄ 这类从溶液里逃走的含氟气体。</p>\n<p><b>LC-MS/MS 测 TFA 的三个难点</b>：</p>\n<ul><li><b>不保留</b>：最常用的 C18 反相色谱柱靠疏水作用保留分子，而 TFA 极亲水，会随溶剂前沿直接冲出，和大量盐一起进质谱，信号被压制。常用的解决办法是换用亲水作用色谱（HILIC）、阴离子交换或混合模式色谱柱，或直接用离子色谱–质谱联用。</li>\n<li><b>质量太小</b>：TFA 在负离子模式下是 m/z 113 的 [M−H]⁻，碎裂后得到 m/z 69 的 CF₃⁻。低质量区背景噪声大，碎片选择也少，定性要格外小心。</li>\n<li><b>本底污染</b>：TFA 本身是液相色谱流动相和多肽合成中极常用的添加剂，实验室的仪器、溶剂、手套都可能带有 TFA。测环境样品时必须做全流程空白，并确认仪器管路里没有残留的 TFA。</li></ul>\n<p><b>顶空 GC-MS 测气体</b>：CHF₃ 和 CF₄ 几乎不溶于水，生成后会进入反应瓶上方的气体空间（顶空）。如果反应器是敞口的或者不取气样，这部分氟就\"消失\"了，氟平衡出现缺口。做法：</p>\n<ol><li>用密封反应瓶（带隔垫），反应后用气密针从顶空抽取一定体积气体；</li>\n<li>注入 GC-MS，按保留时间和特征离子识别 CHF₃、CF₄；</li>\n<li>用标准气体做校准曲线定量，再按顶空体积和亨利定律换算成总量。</li></ol>\n<p><b>为什么非测不可</b>：CHF₃ 的温室效应约为 CO₂ 的 14800 倍。Jiao 2022 在 UV/KI 体系中检出了少量 CHF₃ 和 CF₄。一种\"降解 TFA\"的方法如果把氟变成了 CHF₃，就是把水污染变成了气候问题。Guo 2025 的路线经过 CF₃•，理论上也可能走 H/F 交换生成 CHF₃（第 5 课），所以你的实验必须测顶空。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Jiao, Zhang, Yang 等 2022</b> · <i>Chemical Engineering Journal（2022 年卷）</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoreductive defluorination of trifluoroacetic acid (TFA) in the aqueous phase by hydrated electrons</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>用 KI 作介体、UV 产生水合电子降解 TFA</p><p><b>怎么做的：</b>254 nm，pH 11.0，无氧，25 °C；最优 0.2 mM KI、0.05 mM TFA；离子色谱测 F⁻ 和小分子酸，GC-MS 测气相产物</p><p><b>发现：</b>48 h 释放 91.4% ± 1.1% 的氟；一级动力学 k = 0.147 ± 0.014 h⁻¹；产物有甲酸、乙酸，气相检出少量 CHF₃ 和 CF₄</p><p class=\"small\"><a href=\"https://doi.org/10.1016/j.cej.2021.132724\" target=\"_blank\" rel=\"noopener\">doi:10.1016/j.cej.2021.132724</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Neuwald, Hübner, Wiegand 等 2022</b> · <i>Environmental Science & Technology 56</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Ultra-Short-Chain PFASs in the Sources of German Drinking Water: Prevalent, Overlooked, Difficult to Remove, and Unregulated</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>德国饮用水水源中 C1–C3 超短链 PFAS 的分布与可去除性</p><p><b>怎么做的：</b>多地水源与水厂工艺调查</p><p><b>发现：</b>超短链 PFAS（以 TFA 为主）普遍存在、浓度高于常规监测的 PFAS，常规工艺难以去除，且大多未受监管</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acs.est.1c07949\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acs.est.1c07949</a> · 许可：绿色开放获取</p></div></details></div>",
+     "papers": [
+      "jiao2022",
+      "neuwald2022"
+     ],
+     "q": [
+      "q-a-lcms-1",
+      "q-a-gc-1"
+     ]
+    },
+    {
+     "title": "氟质量平衡：把每一个氟都找回来",
+     "min": 14,
+     "points": [
+      "a-fmb"
+     ],
+     "en": "fluorine mass balance",
+     "role": 2,
+     "body": "\n<p><b>一句话结论</b>：氟质量平衡把 F⁻、残余 TFA、含氟中间体和含氟气体中的氟加起来，除以初始的氟；接近 100% 才说明你知道所有氟去了哪里，缺口越大，结论越不可靠。</p>\n<div class=\"def\">$$\\text{氟平衡}=\\frac{[\\mathrm{F^-}]+3[\\mathrm{TFA}]_t+\\sum_i N_{\\mathrm{F},i}[\\text{中间体}_i]+\\sum_j N_{\\mathrm{F},j}\\,n_{\\text{气体},j}/V}{3\\,[\\mathrm{TFA}]_0}\\times100\\%$$</div>\n<p class=\"plain\">每一项都要换算成\"氟原子的物质的量\"：TFA 乘 3，CHF₃ 乘 3，CF₄ 乘 4，中间体按它含几个氟乘。气体用总物质的量除以溶液体积 V，换成和溶液一样的浓度单位。</p>\n<div class=\"ex\"><b>例（演示用数字）：</b>[TFA]₀ = 0.050 mM，初始氟 0.150 mM。反应后：<br>\nF⁻ = 0.110 mM（IC）<br>残余 TFA = 0.004 mM → 氟 0.012 mM（LC-MS/MS 或 ¹⁹F NMR）<br>顶空 CHF₃ 折合 0.002 mM → 氟 0.006 mM（GC-MS）<br>\n氟平衡 = (0.110 + 0.012 + 0.006) / 0.150 ≈ 85.3%，缺口约 15%。</div>\n<p><b>缺口可能藏在哪里</b>，以及对应的排查方法：</p>\n<table class=\"tbl\"><tr><th>可能去向</th><th>怎么查</th></tr>\n<tr><td>没被识别的含氟中间体（如 CF₃ 加合物）</td><td>¹⁹F NMR 找未知峰</td></tr>\n<tr><td>没测的气体（CF₄、COF₂ 等）</td><td>扩大 GC-MS 的检测范围；密封性检查</td></tr>\n<tr><td>F⁻ 被固体吸附或与金属沉淀（如 CuF₂、CaF₂）</td><td>酸溶固体后再测 F⁻</td></tr>\n<tr><td>F⁻ 与容器或金属形成络合物而测不准</td><td>加总离子强度调节缓冲液（TISAB）或换方法复测</td></tr></table>\n<p><b>真实例子</b>：Guo 2025 报告了氟平衡（第 LR2 课图 3），这是它可信度高的原因之一；Sinha 2026 降解约 67% 但 F⁻ 只回收约 15%，缺口靠 ¹⁹F NMR 中的新峰部分解释。<b>以后你读任何降解论文，第一件事就是找它有没有氟平衡。</b></p>\n<div class=\"evid\"><h3>证据与文献</h3><figure class=\"pfig\" id=\"fig-guo-f3\"><img src=\"img/41467_2025_66739_Fig3_HTML.jpg\" alt=\"LMCT 的光谱证据、配位比例与氟平衡\" loading=\"lazy\" data-zoom=\"img/41467_2025_66739_Fig3_HTML.jpg\"><figcaption><div class=\"flab\">Guo 2025 原文 Fig. 3　LMCT 的光谱证据、配位比例与氟平衡</div><dl><dt>这张图是什么</dt><dd>a：五种溶液的紫外–可见吸收光谱，只有 Cu(OTf)₂ + PFOA + NaOH 三者同时存在时，才在 265 nm 出现强吸收峰，并拖尾到 400 nm 以上。b：Job 法测配位比例。c、d：计算得到的 2:1 和 1:1 配合物结构。e：原位红外，CO₂ 信号增加、C–F 信号减弱。f：短链中间体随时间先升后降。g：氟质量平衡随时间的变化。</dd><dt>怎么看</dt><dd>a 图：横轴波长、纵轴吸光度，峰越高吸光越强；365 nm 处还有吸收，所以 365 nm LED 能激发它。b 图（Job 法）：保持铜和 PFOA 总量不变、改变两者比例，吸光度最高点对应的 PFOA 摩尔分数 X = 0.67，意味着 PFOA:Cu = 2:1。g 图：每根柱子是某一时刻的氟去向，浅蓝是残留 PFOA，深蓝是 F⁻，粉色是短链全氟羧酸；三者相加接近 1，说明氟平衡基本闭合。</dd><dt>能看出什么</dt><dd>a 图证明了'先配位才能吸光'，这正是第 3 课讲的配位与光；g 图是第 5 课'氟质量平衡'的真实范例：60 min 时短链中间体占一半，到 300 min 几乎全部变成 F⁻。</dd><dt>出处</dt><dd>Guo, Zhang, Yu, Fang, Sun 2025，<i>Nature Communications 16</i>，<a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a>。原图未经修改，按 CC BY-NC-ND 4.0 许可转载；点击图片可放大。</dd></dl></figcaption></figure><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Guo, Zhang, Yu, Fang, Sun 2025</b> · <i>Nature Communications 16</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoexcited LMCT of Cu²⁺ perfluorocarboxylate for initiating efficient defluorination</p><p><b>研究了什么：</b>用 Cu²⁺ 与全氟羧酸根的配体–金属电荷转移（LMCT）在近紫外光下引发脱羧和完全脱氟</p><p><b>怎么做的：</b>标准条件：PFOA 0.1 mmol、NaOH 0.1 mmol（1 当量）、Cu(OTf)₂ 0.2 mmol（2 当量），乙腈 10 mL，365 nm LED，空气，室温（约 21 °C），300 min；用紫外–可见光谱、Job 法、原位红外、ESR、HPLC-MS/MS、¹⁹F NMR 与 DFT 研究机理</p><p><b>发现：</b>PFOA 300 min 内 100% 降解和脱氟；C2–C9 全氟羧酸链越短越快，TFA 60 min 降解与脱氟均 >99%；换成水、二氯甲烷、甲醇作溶剂时降解 36%、7%、18%，脱氟仅 5%、1%、3%；无氧几乎不反应；作者指出含氟铜盐和均相体系是局限，未来应开发非均相铜体系</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a> · 许可：CC BY-NC-ND 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Sinha, Chaturvedi, Pandey 等 2026</b> · <i>ChemSusChem 19</i> <span class=\"chip\">读取深度：部分全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Homogeneous Copper(I) Electrocatalyzed Degradation of Ultra-Short and Long-Chain Perfluoroalkyl Substances</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>分子铜(I) 催化剂在电化学还原条件下活化 TFA、氟代乙醇等超短链含氟物的 C–F 键</p><p><b>怎么做的：</b>[CuT₂]ClO₄ 催化剂，乙腈 / 0.1 M 高氯酸四丁基铵非水电解液，恒电流电解，¹⁹F NMR 定量</p><p><b>发现：</b>能在常温下活化 TFA 中 CF₃ 的 C–F 键；全部实验在非水电解液中进行</p><p class=\"small\"><a href=\"https://doi.org/10.1002/cssc.202502358\" target=\"_blank\" rel=\"noopener\">doi:10.1002/cssc.202502358</a> · 许可：CC BY 4.0</p></div></details></div>",
+     "papers": [
+      "guo2025",
+      "sinha2026"
+     ],
+     "q": [
+      "q-a-fmb-1",
+      "q-a-fmb-2"
+     ]
+    },
+    {
+     "title": "用 Python 拟合速率常数并报告误差",
+     "min": 16,
+     "points": [
+      "a-fit"
+     ],
+     "en": "nonlinear least squares, confidence interval, replicates",
+     "role": 2,
+     "body": "\n<p><b>一句话结论</b>：用非线性最小二乘直接拟合 $C=C_0e^{-kt}$，得到 k 和它的标准误；但单条曲线拟合出的误差只反映这一次测量的散点，不反映实验之间的差异，后者要靠平行实验。</p>\n<p><b>例题数据</b>（演示用）：</p>\n<table class=\"tbl\"><tr><th>t / min</th><td>0</td><td>10</td><td>20</td><td>30</td><td>45</td><td>60</td></tr><tr><th>C / mM</th><td>0.500</td><td>0.312</td><td>0.196</td><td>0.124</td><td>0.061</td><td>0.031</td></tr></table>\n<pre class=\"code\">import numpy as np\nfrom scipy.optimize import curve_fit\n\nt = np.array([0, 10, 20, 30, 45, 60.])            # min\nC = np.array([0.500, 0.312, 0.196, 0.124, 0.061, 0.031])  # mM\n\ndef first_order(t, C0, k):\n    return C0 * np.exp(-k * t)\n\np, cov = curve_fit(first_order, t, C, p0=[0.5, 0.05])\nC0, k = p\nse_k = np.sqrt(np.diag(cov))[1]                  # k 的标准误\nprint(f\"k = {k:.4f} ± {se_k:.4f} min^-1\")\nprint(f\"95% CI ≈ {k-1.96*se_k:.4f} – {k+1.96*se_k:.4f}\")\nprint(f\"半衰期 = {np.log(2)/k:.1f} min\")</pre>\n<p><b>运行结果</b>：k = 0.0467 min⁻¹，标准误约 0.0001，95% 置信区间约 0.0464–0.0470 min⁻¹，半衰期约 14.8 min。</p>\n<p><b>这些数字怎么读</b>：</p>\n<ul><li>p0 是初始猜测值，非线性拟合需要它；猜得太离谱可能不收敛。可以先用 ln C 对 t 画图估一个 k。</li>\n<li>cov 是参数的协方差矩阵，对角线开方就是标准误。1.96 倍标准误是近似的 95% 置信区间（点数很少时应改用 t 分布）。</li>\n<li>这里的误差极小，是因为演示数据几乎完美落在曲线上。<b>真实实验中更大的误差来自批次之间</b>：灯的老化、温度、取样时间。所以要做至少三组平行实验，分别拟合 k，报告平均值 ± 标准差。</li></ul>\n<p><b>为什么不直接对 ln C 做直线拟合</b>：可以做，也很常见，但取对数会放大低浓度点的相对误差（浓度接近检出限时，ln C 的波动很大），使后期的点对斜率影响过大。直接非线性拟合更稳妥；两种方法差别大时，说明数据可能不符合一级动力学。</p>\n<p><b>检查模型是否合适</b>：拟合后画残差（实测减预测）对时间的图。残差应随机分布在 0 两侧；如果呈系统的弯曲，说明反应可能不是简单一级（例如催化剂失活、光被产物吸收）。</p>",
+     "papers": [],
+     "q": [
+      "q-a-fit-1",
+      "q-a-fit-2"
+     ]
+    },
+    {
+     "title": "安全：HF、氟化物与紫外光",
+     "min": 10,
+     "points": [
+      "a-safety"
+     ],
+     "en": "hydrofluoric acid, calcium gluconate, UV protection",
+     "role": 3,
+     "body": "\n<p><b>一句话结论</b>：脱氟实验的产物是氟离子，在酸性条件下会形成氢氟酸（HF）；HF 能穿透皮肤、夺走体内的钙，低浓度时疼痛会延迟出现。进实验室前要知道应急步骤，并遵守你所在实验室的安全规程。</p>\n<p class=\"note\">这一步是通用安全知识（补充），不能代替学校和课题组的安全培训与 SOP。实验前务必问清楚你们实验室的规定和葡萄糖酸钙凝胶放在哪里。</p>\n<p><b>为什么 HF 特别危险</b>：HF 是弱酸，大部分以分子形式存在，能穿透皮肤进入深层组织；在组织中释放的 F⁻ 与 Ca²⁺、Mg²⁺ 结合，造成组织坏死，严重时引起低钙血症和心律失常。稀 HF 接触后可能几个小时才感到疼痛，容易被忽视。</p>\n<p><b>你的实验中哪里会遇到含氟危险物</b>：</p>\n<ul><li>酸化含 F⁻ 的样品（例如为了测定而调低 pH）时会生成 HF；</li>\n<li>TFA 本身是强酸，浓溶液有强腐蚀性和刺激性；</li>\n<li>DHEH 循环的中间体 COF₂（碳酰氟）是有毒气体，会水解出 HF；</li>\n<li>含铜、含氟的废液不能倒进下水道。</li></ul>\n<p><b>皮肤接触的应急原则</b>（各机构的细节不同，以本单位规程为准）：</p>\n<ol><li>立即用大量流动水冲洗，同时脱去污染的衣物和手套；</li>\n<li>冲洗后在患处涂葡萄糖酸钙凝胶（常用 2.5%）并持续按摩，钙离子与 F⁻ 结合，阻止它继续夺取组织中的钙；</li>\n<li>无论疼痛轻重都要就医，并告诉医生是 HF 或氟化物接触。</li></ol>\n<p><b>日常防护</b>：在通风橱中操作；戴防护眼镜、实验服，以及适合 HF 的手套（实验室通常规定丁腈或氯丁橡胶，双层更好）；不用玻璃容器长期存放酸性含氟溶液；含氟废液按规定收集，常加钙盐使 F⁻ 沉淀为 CaF₂ 后交由专业处置。</p>\n<p><b>紫外光</b>：365 nm LED 和 254 nm 汞灯都会伤害眼睛和皮肤，254 nm 尤其严重。灯要罩住或放在避光箱里，开灯时戴防紫外眼镜，不要直视光源。</p>",
+     "papers": [],
+     "q": [
+      "q-a-safety-1"
+     ]
+    }
+   ],
+   "storyline": [
+    {
+     "role": "问题",
+     "text": "怎样用数据证明 TFA 真的被销毁，而不是变成了别的含氟物？",
+     "steps": [
+      1
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "IC 测 F⁻ 算脱氟率（防有机酸峰重叠）；¹⁹F NMR 直接看见所有含氟物种（加内标定量）。",
+     "steps": [
+      2,
+      3
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "LC-MS/MS 测低浓度母体（不保留、本底污染是难点）；顶空 GC-MS 测 CHF₃、CF₄。",
+     "steps": [
+      4
+     ]
+    },
+    {
+     "role": "结果",
+     "text": "把所有含氟项加起来算氟平衡，缺口说明有没找到的氟。",
+     "steps": [
+      5
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "非线性拟合 k，用平行实验报告误差，画残差检查模型。",
+     "steps": [
+      6
+     ]
+    },
+    {
+     "role": "新问题",
+     "text": "会测之后，还要学会读别人的论文、判断证据强弱，才能找到自己真正的空白。",
+     "steps": [
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "title": "文献获取与研读：从找到论文到写出一页纸计划",
+   "module": "M7",
+   "points": [
+    "l-search",
+    "l-structure",
+    "l-evidence",
+    "s-read",
+    "s-gap"
+   ],
+   "steps": [
+    {
+     "title": "这节课解决什么问题",
+     "min": 3,
+     "points": [],
+     "en": "",
+     "role": 0,
+     "body": "\n<p>这门课里的论文卡片都是替你读好的。研究生阶段真正要练的，是<b>自己找到论文、读懂、判断可不可信，并从中找出没人做过的问题</b>。这一课把这个过程拆成五步，每一步都用你已经熟悉的 TFA 论文做例子。</p>\n<p class=\"lbl\">学完你应该能：</p><ol><li>为\"水相 Cu–LMCT 降解 TFA\"写出检索式，并做引文追踪；</li><li>用三遍阅读法在 20 分钟内抓住一篇论文的骨架；</li><li>给一条结论标出证据强度；</li><li>用精读表拆解一篇降解论文；</li><li>写出一页纸研究计划。</li></ol>\n<p class=\"note\">建议：从今天起，每读一篇论文就填一张精读表（第 5 步），放在同一个文件夹里。三个月后这就是你的文献综述初稿。</p>",
+     "papers": [],
+     "q": []
+    },
+    {
+     "title": "检索与管理：怎样找全、找准",
+     "min": 14,
+     "points": [
+      "l-search"
+     ],
+     "en": "keyword search, Boolean operators, citation chasing, reference manager",
+     "role": 0,
+     "body": "\n<p><b>一句话结论</b>：用\"关键词检索 + 引文追踪\"两条腿走路，用文献管理软件统一保存，并设置新论文提醒。</p>\n<p><b>去哪里找</b>：</p>\n<table class=\"tbl\"><tr><th>数据库</th><th>特点</th><th>怎么用</th></tr>\n<tr><td>Web of Science（WoS）、Scopus</td><td>收录经过筛选的期刊，能按被引次数排序、看引文网络</td><td>学校图书馆订阅，校园网登录</td></tr>\n<tr><td>SciFinder（CAS）</td><td>化学专用，能按物质和反应检索</td><td>学校订阅；适合查\"某个化合物的所有反应\"</td></tr>\n<tr><td>Google Scholar</td><td>覆盖最广，含预印本和学位论文；噪声也大</td><td>补漏；看\"被引用\"列表</td></tr>\n<tr><td>OpenAlex</td><td>免费开放的学术索引</td><td>不用订阅也能检索和看引文</td></tr></table>\n<p><b>写检索式</b>：把问题拆成几个概念，同一概念的不同说法用 OR 连接，不同概念之间用 AND 连接，引号表示精确短语，星号表示词尾任意：</p>\n<pre class=\"code\">(\"trifluoroacetic acid\" OR trifluoroacetate OR \"ultrashort-chain PFAS\")\nAND (defluorinat* OR degradat* OR mineraliz*)\nAND (copper OR Cu OR \"ligand-to-metal charge transfer\" OR LMCT OR photo*)\nAND (water OR aqueous)</pre>\n<p><b>TFA 特有的陷阱</b>：TFA 是有机合成和多肽化学里最常用的试剂之一，单搜\"TFA\"会得到几十万篇\"用 TFA 脱保护\"之类的无关论文。所以一定要写全称并与\"降解、脱氟\"等概念组合。</p>\n<p><b>引文追踪</b>：找到一篇核心论文（例如 Guo 2025）后，往两个方向扩展：</p>\n<ul><li><b>向后</b>：看它的参考文献，找到它建立在哪些工作之上（例如 Bentel 2019 的 DHEH 循环）；</li>\n<li><b>向前</b>：在 WoS、Google Scholar 或 OpenAlex 里看\"谁引用了它\"，找到之后的新进展和反驳。</li></ul>\n<p class=\"plain\">关键词检索容易漏掉用词不同的论文，引文追踪能补上；两者结合，通常几轮之后新找到的论文越来越少，说明基本找全了。</p>\n<p><b>管理</b>：用 Zotero 等文献管理软件保存每篇论文的题录和 PDF，按主题打标签（如\"水相 LMCT\"\"分析方法\"\"综述\"），写论文时可以直接插入引用。再给关键检索式和核心论文设置邮件提醒，新论文出来就能看到。</p>",
+     "papers": [],
+     "q": [
+      "q-l-search-1",
+      "q-l-search-2"
+     ]
+    },
+    {
+     "title": "三遍阅读法：先抓骨架，再看细节",
+     "min": 14,
+     "points": [
+      "l-structure"
+     ],
+     "en": "three-pass approach, IMRaD, supporting information",
+     "role": 1,
+     "body": "\n<p><b>一句话结论</b>：不要从第一个字读到最后一个字。先花 10 分钟判断值不值得读，再花约 1 小时看懂图和主要论证，只有对你最重要的论文才进入第三遍\"在脑中重做实验\"。</p>\n<p><b>论文的标准结构</b>：引言（为什么做）、方法（怎么做）、结果（看到了什么）、讨论（这意味着什么），常简称 IMRaD。化学类论文还常有一份<b>补充材料</b>（Supporting Information），反应条件、表征数据、对照实验往往只在那里。</p>\n<p><b>Keshav 的三遍阅读法</b>：</p>\n<table class=\"tbl\"><tr><th></th><th>读什么</th><th>用时</th><th>读完应该能回答</th></tr>\n<tr><td>第一遍</td><td>标题、摘要、引言最后一段、所有小标题、图题、结论</td><td>5–10 分钟</td><td>这篇论文解决什么问题？用什么方法？主要结论是什么？值不值得继续读？</td></tr>\n<tr><td>第二遍</td><td>所有图表（逐个看懂坐标轴、条件、误差棒）和主要论证；先跳过推导细节</td><td>约 1 小时</td><td>每张图支持哪个结论？有没有缺对照？哪些参考文献需要追？</td></tr>\n<tr><td>第三遍</td><td>全文和补充材料，假设你要亲手重复这个实验</td><td>数小时</td><td>隐含的假设是什么？哪个条件换了会失败？我能怎样改进？</td></tr></table>\n<p><b>用 Guo 2025 练第二遍</b>：你在第 LR2 课已经看过它的图，现在换一个角度，问\"每张图在论证链中回答哪个问题\"：</p>\n<ol><li>图 1：为什么要用 LMCT 而不是活性物种路线？（动机）</li>\n<li>图 2：什么条件下效果最好？去掉某个组分会怎样？（条件筛选与对照）</li>\n<li>图 3：真的是 LMCT 吗？氟去哪了？（机理证据与氟平衡）</li>\n<li>图 4：分子怎样一步步断开？（降解路径）</li>\n<li>图 6：对不同链长都有效吗？（适用范围）</li>\n<li>图 7：比别的方法好在哪？（对比，需警惕选择性比较）</li></ol>\n<p class=\"plain\">一篇好论文的图就是它的论证骨架。能这样把每张图对应到一个问题，你就读懂了这篇论文；对应不上的图，往往就是论证薄弱的地方。</p>\n<p><b>别漏掉表格和补充材料</b>：Guo 2025 中对你最重要的一组数据（把溶剂换成水，降解 36%、脱氟只有 5%）只是图 2 条件筛选表里的一行，正文几乎一笔带过；很多反应细节和表征则只在补充材料里。<b>只读正文和摘要，你会错过方向 2 的出发点。</b></p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Keshav 2007</b> · <i>ACM SIGCOMM Computer Communication Review 37: 83–84</i> <span class=\"chip\">读取深度：全文（广为人知的两页短文）</span></summary><div class=\"pcb\"><p class=\"ptitle\">How to read a paper</p><p><b>研究了什么：</b>研究者高效读论文的方法</p><p><b>怎么做的：</b>经验总结</p><p><b>发现：</b>提出'三遍阅读法'：第一遍 5–10 分钟看标题、摘要、引言、小标题和结论，判断是否值得读；第二遍约 1 小时看懂图表和主要论证；第三遍在脑中'重做'一遍研究，找出隐含假设和问题</p><p class=\"small\"><a href=\"https://doi.org/10.1145/1273445.1273458\" target=\"_blank\" rel=\"noopener\">doi:10.1145/1273445.1273458</a> · 许可：订阅（作者主页有免费版）</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Guo, Zhang, Yu, Fang, Sun 2025</b> · <i>Nature Communications 16</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoexcited LMCT of Cu²⁺ perfluorocarboxylate for initiating efficient defluorination</p><p><b>研究了什么：</b>用 Cu²⁺ 与全氟羧酸根的配体–金属电荷转移（LMCT）在近紫外光下引发脱羧和完全脱氟</p><p><b>怎么做的：</b>标准条件：PFOA 0.1 mmol、NaOH 0.1 mmol（1 当量）、Cu(OTf)₂ 0.2 mmol（2 当量），乙腈 10 mL，365 nm LED，空气，室温（约 21 °C），300 min；用紫外–可见光谱、Job 法、原位红外、ESR、HPLC-MS/MS、¹⁹F NMR 与 DFT 研究机理</p><p><b>发现：</b>PFOA 300 min 内 100% 降解和脱氟；C2–C9 全氟羧酸链越短越快，TFA 60 min 降解与脱氟均 >99%；换成水、二氯甲烷、甲醇作溶剂时降解 36%、7%、18%，脱氟仅 5%、1%、3%；无氧几乎不反应；作者指出含氟铜盐和均相体系是局限，未来应开发非均相铜体系</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a> · 许可：CC BY-NC-ND 4.0</p></div></details></div>",
+     "papers": [
+      "guo2025",
+      "keshav2007"
+     ],
+     "q": [
+      "q-l-structure-1",
+      "q-l-structure-2"
+     ]
+    },
+    {
+     "title": "判断证据强度：哪些结论能当真",
+     "min": 14,
+     "points": [
+      "l-evidence"
+     ],
+     "en": "evidence strength, peer review, reproducibility, controls",
+     "role": 2,
+     "body": "\n<p><b>一句话结论</b>：同样写在论文里的结论，可信程度差别很大。用六个问题检查：你读到了多少、是否经过同行评审、是否被重复、对照是否齐全、氟是否平衡、条件是否接近真实。</p>\n<table class=\"tbl\"><tr><th>问题</th><th>强证据</th><th>弱证据</th><th>本课程中的例子</th></tr>\n<tr><td>① 你读到了多少？</td><td>读过全文和补充材料</td><td>只看了摘要或别人的转述</td><td>每张论文卡片都标了\"读取深度\"</td></tr>\n<tr><td>② 发表状态</td><td>经过同行评审的正式论文</td><td>预印本、会议摘要、新闻稿</td><td>Henne 2025 的\"60–70%\"来自预印本</td></tr>\n<tr><td>③ 是否被重复</td><td>多个独立实验室得到一致结果</td><td>只有一篇，或后续无法重复</td><td>Visscher 1994 的生物降解无法重复</td></tr>\n<tr><td>④ 对照是否齐全</td><td>有无光、无催化剂、无氧、无底物等对照</td><td>缺少关键对照</td><td>Guo 2025 有 N₂、无碱、换铜盐等对照</td></tr>\n<tr><td>⑤ 氟是否平衡</td><td>报告脱氟率和氟平衡，测了气相</td><td>只报告母体去除率</td><td>Sinha 2026 降解 67%、F⁻ 只有 15%</td></tr>\n<tr><td>⑥ 条件是否接近真实</td><td>环境相关浓度、实际水体</td><td>高浓度、纯溶剂、超纯水</td><td>Guo 2025 在乙腈中、mM 级浓度</td></tr></table>\n<p><b>写作时怎样体现证据强度</b>：用词要和证据匹配。</p>\n<ul><li>多篇独立研究一致：\"研究表明……\"</li>\n<li>一篇研究、条件特殊：\"Guo 等在乙腈中观察到……\"（把条件写进句子）</li>\n<li>预印本或未重复：\"有初步证据显示……（预印本）\"</li>\n<li>你的推断：\"这提示……可能……\"，并说明依据。</li></ul>\n<p><b>一个练习</b>：把第 8 课第 6 步那张总表里的每一格，按上面六个问题标一个强、中、弱。你会发现很多格只有一篇论文支撑，这些格正是值得你去验证的地方。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Visscher, Culbertson, Oremland 1994</b> · <i>Nature 369: 729</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Degradation of trifluoroacetate in oxic and anoxic sediments</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>沉积物微生物能否降解 TFA</p><p><b>怎么做的：</b>沉积物培养实验</p><p><b>发现：</b>报道有氧和厌氧条件下 TFA 可被快速降解（有氧时生成氟仿）；后续研究未能重复</p><p class=\"small\"><a href=\"https://doi.org/10.1038/369729a0\" target=\"_blank\" rel=\"noopener\">doi:10.1038/369729a0</a> · 许可：订阅</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Henne, Storck, Wöhrnschimmel 等 2025</b> · <i>EGUsphere（预印本，未经同行评审）</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">Trifluoroacetate (TFA) in Precipitation and Surface Waters in Switzerland: Trends, Input Pathways, and Precursor Contributions</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>瑞士降水和地表水中 TFA 的长期趋势与来源</p><p><b>怎么做的：</b>存档样品与长期监测 + 大气化学传输模拟</p><p><b>发现：</b>自 1996/97 年以来降水和河流中 TFA 上升了四到六倍；模拟的已知前体（以 HFO-1234yf 等含氟气体为主）降解能解释约 60–70% 的沉降量</p><p class=\"small\"><a href=\"https://doi.org/10.5194/egusphere-2025-2861\" target=\"_blank\" rel=\"noopener\">doi:10.5194/egusphere-2025-2861</a> · 许可：CC BY 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Sinha, Chaturvedi, Pandey 等 2026</b> · <i>ChemSusChem 19</i> <span class=\"chip\">读取深度：部分全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Homogeneous Copper(I) Electrocatalyzed Degradation of Ultra-Short and Long-Chain Perfluoroalkyl Substances</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>分子铜(I) 催化剂在电化学还原条件下活化 TFA、氟代乙醇等超短链含氟物的 C–F 键</p><p><b>怎么做的：</b>[CuT₂]ClO₄ 催化剂，乙腈 / 0.1 M 高氯酸四丁基铵非水电解液，恒电流电解，¹⁹F NMR 定量</p><p><b>发现：</b>能在常温下活化 TFA 中 CF₃ 的 C–F 键；全部实验在非水电解液中进行</p><p class=\"small\"><a href=\"https://doi.org/10.1002/cssc.202502358\" target=\"_blank\" rel=\"noopener\">doi:10.1002/cssc.202502358</a> · 许可：CC BY 4.0</p></div></details></div>",
+     "papers": [
+      "henne2025",
+      "sinha2026",
+      "visscher1994"
+     ],
+     "q": [
+      "q-l-evidence-1",
+      "q-l-evidence-2"
+     ]
+    },
+    {
+     "title": "精读表：用同一张表拆解每一篇降解论文",
+     "min": 14,
+     "points": [
+      "s-read"
+     ],
+     "en": "structured reading template",
+     "role": 2,
+     "body": "\n<p><b>一句话结论</b>：给所有降解论文用同一张精读表，固定记录体系、条件、指标、平衡、能耗、局限；表格统一，论文之间才能直接比较，空白也会自己显现出来。</p>\n<p><b>精读表模板</b>（建议复制到你的笔记软件或表格里）：</p>\n<table class=\"tbl\"><tr><th>栏目</th><th>填什么</th><th>Guo 2025 示例</th></tr>\n<tr><td>引用与读取深度</td><td>作者、年份、期刊、DOI；全文 / 摘要</td><td>Guo 等 2025，Nature Communications；全文 + 补充材料</td></tr>\n<tr><td>要解决的问题</td><td>一句话</td><td>不靠活性物种、在温和条件下让 PFCA 完全脱氟</td></tr>\n<tr><td>体系</td><td>催化剂、光源或能量、溶剂、添加剂</td><td>Cu(OTf)₂ 2 当量、NaOH 1 当量、乙腈、365 nm LED、空气</td></tr>\n<tr><td>底物与浓度</td><td>目标物、初始浓度、体积</td><td>PFOA 0.1 mmol / 10 mL（约 10 mM）；也测了 C2–C9</td></tr>\n<tr><td>关键结果</td><td>去除率、脱氟率、时间、k</td><td>PFOA 300 min 全脱氟；TFA 60 min 脱氟 >99%</td></tr>\n<tr><td>氟平衡与副产物</td><td>是否报告；数值；是否测气相</td><td>报告了氟平衡；气相副产物待核实</td></tr>\n<tr><td>机理证据</td><td>用了哪些实验支持机理</td><td>Job 曲线（2:1 配位）、N₂ 下 Cu⁺ 积累（联喹啉显色）、DFT</td></tr>\n<tr><td>对照</td><td>做了哪些、缺了哪些</td><td>N₂、无碱、换铜盐、换溶剂；缺实际水</td></tr>\n<tr><td>能耗 / 量子产率</td><td>是否报告</td><td>未报告</td></tr>\n<tr><td>局限（作者说的）</td><td>作者自己承认的不足</td><td>（精读时摘录讨论部分）</td></tr>\n<tr><td>局限（我发现的）</td><td>你自己看出的问题</td><td>水中脱氟只有 5%；需 2 当量铜；放大后下降</td></tr>\n<tr><td>对我的启发</td><td>能借鉴什么、能改进什么</td><td>方向 2 的出发点：让 Cu–羧酸根配位在水中保住</td></tr></table>\n<p><b>为什么要分\"作者说的局限\"和\"我发现的局限\"</b>：作者的讨论部分通常会把局限写得很轻。你自己发现的局限，尤其是那些作者没有讨论的，才是研究机会。</p>\n<p><b>积累的方式</b>：每读一篇就填一行（把上表转置，每篇论文一行、每个栏目一列），十几篇之后按\"实际水\"\"氟平衡\"\"能耗\"几列筛选，就能看出哪些问题很多人做、哪些几乎没人做。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Guo, Zhang, Yu, Fang, Sun 2025</b> · <i>Nature Communications 16</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoexcited LMCT of Cu²⁺ perfluorocarboxylate for initiating efficient defluorination</p><p><b>研究了什么：</b>用 Cu²⁺ 与全氟羧酸根的配体–金属电荷转移（LMCT）在近紫外光下引发脱羧和完全脱氟</p><p><b>怎么做的：</b>标准条件：PFOA 0.1 mmol、NaOH 0.1 mmol（1 当量）、Cu(OTf)₂ 0.2 mmol（2 当量），乙腈 10 mL，365 nm LED，空气，室温（约 21 °C），300 min；用紫外–可见光谱、Job 法、原位红外、ESR、HPLC-MS/MS、¹⁹F NMR 与 DFT 研究机理</p><p><b>发现：</b>PFOA 300 min 内 100% 降解和脱氟；C2–C9 全氟羧酸链越短越快，TFA 60 min 降解与脱氟均 >99%；换成水、二氯甲烷、甲醇作溶剂时降解 36%、7%、18%，脱氟仅 5%、1%、3%；无氧几乎不反应；作者指出含氟铜盐和均相体系是局限，未来应开发非均相铜体系</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a> · 许可：CC BY-NC-ND 4.0</p></div></details></div>",
+     "papers": [
+      "guo2025"
+     ],
+     "q": [
+      "q-s-read-1",
+      "q-s-read-2"
+     ]
+    },
+    {
+     "title": "从空白到一页纸计划",
+     "min": 16,
+     "points": [
+      "s-gap"
+     ],
+     "en": "research gap, hypothesis, one-page proposal",
+     "role": 3,
+     "body": "\n<p><b>一句话结论</b>：研究空白来自对比表里的空格和\"我发现的局限\"；把一个空白写成\"问题–假设–方法–判据–风险\"五行，就是可以拿去和导师讨论的一页纸计划。</p>\n<p><b>三种常见的空白</b>：</p>\n<ul><li><b>条件空白</b>：方法在某种条件下有效，换到更真实的条件就没人做过或失败了（例如 Cu–LMCT 从乙腈到水）。</li>\n<li><b>指标空白</b>：大家都没报告某项关键指标（例如几乎没有方法报告实际水中的氟平衡和能耗）。</li>\n<li><b>机理空白</b>：现象知道了，原因没搞清（例如水为什么让 Cu–LMCT 失活：是配位被抢占、Cu(OH)₂ 沉淀，还是激发态被水淬灭）。</li></ul>\n<p><b>一页纸计划的五行</b>，下面以方向 2 为例（这是示例写法，具体内容需要你和导师根据实验室条件确定）：</p>\n<table class=\"tbl\"><tr><th>栏目</th><th>要求</th><th>方向 2 示例</th></tr>\n<tr><td>问题</td><td>一句话，具体到条件</td><td>Cu–LMCT 在乙腈中能使 TFA 脱氟 >99%，在水中只有约 5%，原因不明，也没有能在水中工作的版本。</td></tr>\n<tr><td>假设</td><td>可被实验否定的陈述</td><td>水中失活的主因是水分子与羧酸根竞争配位 Cu²⁺；如果在疏水的限域环境中保住 Cu–羧酸根配位，水中脱氟率会显著提高。</td></tr>\n<tr><td>方法</td><td>关键实验，按顺序</td><td>① 复现乙腈体系；② 乙腈中逐步加水，同时测 UV-Vis 的 LMCT 吸收带和脱氟率，看两者是否同步下降；③ 制备疏水载体固载的铜，在水中测试；④ 低浓度与实际水验证。</td></tr>\n<tr><td>判据</td><td>什么结果算成功、什么结果算假设被否定</td><td>若 ② 中 LMCT 吸收带与脱氟率同步下降，支持配位竞争假设；若吸收带不变而脱氟率下降，说明主因在别处（如激发态淬灭），需改假设。③ 在水中脱氟率达到水合电子法的 90% 量级、氟平衡 >90%、铜溶出低于饮用水限值，算成功。</td></tr>\n<tr><td>风险与退路</td><td>最可能失败在哪，失败了怎么办</td><td>铜溶出、载体吸附 TFA 却不降解、光穿透差；退路是\"吸附浓缩后洗脱到少量有机溶剂中再光解\"的串联路线。</td></tr></table>\n<p><b>导师常问的三个问题</b>，写完后先自己回答一遍：</p>\n<ol><li><b>为什么是你、为什么是现在？</b>（Guo 2025 刚发表，水相版本是明显的下一步；课题组有含氟化学背景）</li>\n<li><b>最快多久能知道这条路走不走得通？</b>（第 ② 组实验大约几周就能给出判断，这就是\"先做最能否定假设的实验\"）</li>\n<li><b>失败了论文怎么写？</b>（即使水相效果不理想，系统地解释\"水为什么让 LMCT 失活\"本身也是有价值的机理研究）</li></ol>\n<p class=\"plain\">好的计划不是保证成功，而是保证每一步都能学到东西：成功了有方法，失败了有机理。</p>\n<div class=\"evid\"><h3>证据与文献</h3><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Guo, Zhang, Yu, Fang, Sun 2025</b> · <i>Nature Communications 16</i> <span class=\"chip\">读取深度：全文</span></summary><div class=\"pcb\"><p class=\"ptitle\">Photoexcited LMCT of Cu²⁺ perfluorocarboxylate for initiating efficient defluorination</p><p><b>研究了什么：</b>用 Cu²⁺ 与全氟羧酸根的配体–金属电荷转移（LMCT）在近紫外光下引发脱羧和完全脱氟</p><p><b>怎么做的：</b>标准条件：PFOA 0.1 mmol、NaOH 0.1 mmol（1 当量）、Cu(OTf)₂ 0.2 mmol（2 当量），乙腈 10 mL，365 nm LED，空气，室温（约 21 °C），300 min；用紫外–可见光谱、Job 法、原位红外、ESR、HPLC-MS/MS、¹⁹F NMR 与 DFT 研究机理</p><p><b>发现：</b>PFOA 300 min 内 100% 降解和脱氟；C2–C9 全氟羧酸链越短越快，TFA 60 min 降解与脱氟均 >99%；换成水、二氯甲烷、甲醇作溶剂时降解 36%、7%、18%，脱氟仅 5%、1%、3%；无氧几乎不反应；作者指出含氟铜盐和均相体系是局限，未来应开发非均相铜体系</p><p class=\"small\"><a href=\"https://doi.org/10.1038/s41467-025-66739-z\" target=\"_blank\" rel=\"noopener\">doi:10.1038/s41467-025-66739-z</a> · 许可：CC BY-NC-ND 4.0</p></div></details><details class=\"pcard\"><summary><span class=\"chip\">论文</span> <b>Qian, Zhao, Schierz 等 2024</b> · <i>ACS ES&T Engineering</i> <span class=\"chip\">读取深度：摘要</span></summary><div class=\"pcb\"><p class=\"ptitle\">A Deep Insight into Perfluorooctanoic Acid Photodegradation Using Metal Ion-Exchanged Zeolites</p><p class=\"small warn\">只读到摘要或部分内容：下面的条件和数字引用前请核对原文。</p><p><b>研究了什么：</b>不同过渡金属离子交换的 BEA 沸石对 PFOA 的吸附与光降解</p><p><b>怎么做的：</b>UV-A 照射，比较多种金属交换沸石</p><p><b>发现：</b>Fe 交换 BEA 沸石活性最显著：水相 PFOA 0.7 µg/L 时吸附系数 Kd 达 6.0×10⁵ L/kg，UV-A 下 PFOA 半衰期约 1.8 h</p><p class=\"small\"><a href=\"https://doi.org/10.1021/acsestengg.3c00462\" target=\"_blank\" rel=\"noopener\">doi:10.1021/acsestengg.3c00462</a> · 许可：开放获取（PMC）</p></div></details></div>",
+     "papers": [
+      "guo2025",
+      "qian2024"
+     ],
+     "q": [
+      "q-s-gap-1"
+     ]
+    }
+   ],
+   "storyline": [
+    {
+     "role": "问题",
+     "text": "离开替你读好的课程，怎样自己找论文、读论文、判断论文并找到课题？",
+     "steps": [
+      1
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "关键词检索 + 引文追踪找全；注意 TFA 作为试剂带来的大量噪声；用文献管理软件保存。",
+     "steps": [
+      2
+     ]
+    },
+    {
+     "role": "做法",
+     "text": "三遍阅读法：先判断值不值得读，再把每张图对应到论证链上的一个问题；补充材料必看。",
+     "steps": [
+      3
+     ]
+    },
+    {
+     "role": "结果",
+     "text": "六个问题判断证据强度；用统一精读表积累，论文之间可以直接比较。",
+     "steps": [
+      4,
+      5
+     ]
+    },
+    {
+     "role": "新问题",
+     "text": "从对比表的空格找空白，写成问题–假设–方法–判据–风险的一页纸计划，带去和导师讨论。",
+     "steps": [
+      6
+     ]
+    }
+   ]
   }
  ],
  "lesson_label": {
@@ -3210,7 +4124,12 @@
   "L3": "第 3 课",
   "L4": "第 4 课",
   "L5": "第 5 课",
-  "LR2": "方向 2 专题"
+  "LR2": "方向 2 专题",
+  "L6": "第 6 课",
+  "L7": "第 7 课",
+  "L8": "第 8 课",
+  "L9": "第 9 课",
+  "L10": "第 10 课"
  },
  "units": [
   {
@@ -3237,24 +4156,19 @@
    ]
   },
   {
-   "name": "TFA 环境科学",
-   "cat": "base",
-   "lessons": [],
-   "pending": "来源、大气生成、迁移与毒理（下一批）"
-  },
-  {
    "name": "降解化学原理",
    "cat": "base",
    "lessons": [
-    "L5"
-   ],
-   "pending": "活性物种、动力学进阶、电化学（下一批）"
+    "L5",
+    "L7"
+   ]
   },
   {
-   "name": "方法精读",
-   "cat": "spec",
-   "lessons": [],
-   "pending": "水合电子、BDD、电子束、水热、分离浓缩（下一批）"
+   "name": "TFA 环境科学",
+   "cat": "base",
+   "lessons": [
+    "L6"
+   ]
   },
   {
    "name": "研究方向 2",
@@ -3264,22 +4178,25 @@
    ]
   },
   {
+   "name": "方法精读",
+   "cat": "spec",
+   "lessons": [
+    "L8"
+   ]
+  },
+  {
    "name": "分析与实验",
    "cat": "method",
-   "lessons": [],
-   "pending": "IC、¹⁹F NMR、GC-MS、氟平衡、HF 安全（下一批）"
+   "lessons": [
+    "L9"
+   ]
   },
   {
-   "name": "研究设计",
-   "cat": "method",
-   "lessons": [],
-   "pending": "找空白与一页纸计划（下一批）"
-  },
-  {
-   "name": "读文献能力",
+   "name": "读文献与研究设计",
    "cat": "lit",
-   "lessons": [],
-   "pending": "检索与管理、论文结构、证据强度、精读表（下一批）"
+   "lessons": [
+    "L10"
+   ]
   }
  ],
  "questions": [
@@ -4486,6 +5403,1142 @@
    "tags": [
     "自测"
    ]
+  },
+  {
+   "id": "q-e-sources-1",
+   "points": [
+    "e-sources"
+   ],
+   "type": "mcq",
+   "depth": "recall",
+   "zh": "按 Arp 2024 的整理，欧盟范围内增长最快、预计到 2050 年可达每年数万吨的 TFA 来源是？",
+   "options": [
+    "含 CF₃ 农药",
+    "汽车空调制冷剂 HFO-1234yf",
+    "吸入麻醉剂氟烷",
+    "长链 PFAS 降解"
+   ],
+   "answer": 1,
+   "explain": "HFO-1234yf 在欧盟 2020 年约 6900 t/年，2050 年可能约 47650 t/年，远超其他来源。",
+   "traps": {
+    "0": "农药在德国约 457 t/年，量级较小。",
+    "2": "药物来源规模较小。",
+    "3": "长链 PFAS 降解是来源之一，但不是增长最快的。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-e-sources-2",
+   "points": [
+    "e-sources"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "瑞士研究用模型估算已知前体的降解，能解释约 60–70% 的降水 TFA 沉降。对这个结论，下列说法最恰当的是？",
+   "options": [
+    "说明 TFA 全部来自制冷剂",
+    "剩下 30–40% 来源不明是研究空白；且该数字来自预印本，引用要注明",
+    "说明模型错了，应忽略",
+    "说明农药是唯一的其他来源"
+   ],
+   "answer": 1,
+   "explain": "已知前体只能解释一部分沉降，剩余部分来源未知；Henne 2025 尚未经同行评审。",
+   "traps": {
+    "0": "60–70% 是'已知前体合计'，不是只有制冷剂，也不是全部。",
+    "3": "剩余部分的来源目前不明，不能断定。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-e-atm-1",
+   "points": [
+    "e-atm"
+   ],
+   "type": "order",
+   "depth": "explain",
+   "zh": "把 HFO-1234yf 变成降水中 TFA 的过程排序：",
+   "items": [
+    "HFO-1234yf 排放到大气",
+    "•OH 加成到 C=C 双键，经自由基中间体断键",
+    "生成三氟乙酰氟 CF₃C(O)F",
+    "CF₃C(O)F 在云滴、雨滴中水解成 TFA",
+    "随降水沉降到地面"
+   ],
+   "explain": "OH 进攻双键 → 断键生成 CF₃C(O)F（另一半成甲醛）→ 水解成 TFA 和 HF → 湿沉降。",
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-e-atm-2",
+   "points": [
+    "e-atm"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "同样排放 1 吨，为什么 HFO-1234yf 产生的 TFA 远多于 HFC-134a？",
+   "options": [
+    "HFO-1234yf 分子量更大",
+    "HFO-1234yf 生成 TFA 的摩尔产率接近 100%，HFC-134a 只有约 7–20%",
+    "HFC-134a 不会被 •OH 进攻",
+    "HFO-1234yf 直接以 TFA 形式排放"
+   ],
+   "answer": 1,
+   "explain": "HFO-1234yf 几乎每个分子都变成一个 TFA；HFC-134a 的分解路径不止一条。",
+   "traps": {
+    "2": "HFC-134a 也会与 •OH 反应，只是更慢、产物分布不同。",
+    "3": "HFO-1234yf 以气体形式排放，在大气中才转化为 TFA。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-e-fate-1",
+   "points": [
+    "e-fate"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "下列哪一项<b>不是</b> TFA 在环境中不可逆积累的原因？",
+   "options": [
+    "以阴离子形式存在，不挥发回大气",
+    "难被土壤吸附，随水迁移",
+    "几乎不被微生物和光降解",
+    "在大气中寿命只有十来天"
+   ],
+   "answer": 3,
+   "explain": "寿命十来天说的是前体 HFO-1234yf，它分解得快反而使 TFA 生成得快；TFA 本身在水中几乎不降解。",
+   "traps": {
+    "0": "这是原因之一：强酸、pKa 约 0.2–0.5，环境中几乎全是阴离子。",
+    "1": "这是原因之一。",
+    "2": "这是原因之一。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-e-fate-2",
+   "points": [
+    "e-fate"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "Arp 2024 汇总的数据中，植物中的 TFA 浓度可比水中高出许多个数量级。这一事实最直接的意义是？",
+   "options": [
+    "说明植物能降解 TFA",
+    "植物性食物和饮料是人体 TFA 暴露的重要途径",
+    "说明 TFA 只存在于植物中",
+    "说明水中数据测错了"
+   ],
+   "answer": 1,
+   "explain": "TFA 随水被植物吸收并富集（根部富集系数可 >1600 L/kg），进入食物链。",
+   "traps": {
+    "0": "植物富集不等于降解，TFA 在植物中仍然存在。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-e-tox-1",
+   "points": [
+    "e-tox"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "2026 年 ECHA 风险评估委员会建议把 TFA 归为生殖毒性 1B。下列理解正确的是？",
+   "options": [
+    "说明目前饮用水中的 TFA 已经对胎儿造成损害",
+    "这是对固有危害的认定，并未评估多大剂量才会造成损害",
+    "说明 TFA 急性毒性极高",
+    "说明 ADI 被取消"
+   ],
+   "answer": 1,
+   "explain": "危害分类回答'能不能'，风险评估回答'在实际暴露下会不会'。德国环境署也特别说明了这一点。",
+   "traps": {
+    "0": "危害分类不等于实际风险；风险还取决于暴露量。",
+    "2": "TFA 急性毒性低。",
+    "3": "EFSA 是把 ADI 下调到 0.014 mg/kg 体重/天，不是取消。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-e-tox-2",
+   "points": [
+    "e-tox"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "一个 50 kg 的人每天喝 2 L 含 TFA 10 µg/L 的水。按 ADI 0.014 mg/kg 体重/天，饮水摄入占 ADI 的百分之几？（保留一位小数）",
+   "answer": 2.9,
+   "tol": 0.1,
+   "unit": "%",
+   "explain": "ADI 上限 $0.014\\times50=0.70$ mg/d = 700 µg/d；饮水摄入 $2\\times10=20$ µg/d；$20/700\\approx2.9\\%$。",
+   "traps": [
+    {
+     "wrong": 0.029,
+     "why": "你算出的是比例（小数），题目要百分数。"
+    },
+    {
+     "wrong": 0.0029,
+     "why": "注意单位：0.70 mg = 700 µg。"
+    }
+   ],
+   "hints": [
+    "先算 ADI 上限（mg/d），再换成 µg/d。"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-d-species-1",
+   "points": [
+    "d-species"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "下列活性物种中，属于高级还原过程（ARP）核心物种、电位约 −2.9 V 的是？",
+   "options": [
+    "•OH",
+    "SO₄•⁻",
+    "e⁻aq（水合电子）",
+    "O•⁻"
+   ],
+   "answer": 2,
+   "explain": "e⁻aq 是强还原剂，电位约 −2.9 V（vs NHE）。•OH 和 SO₄•⁻ 是氧化性物种。",
+   "traps": {
+    "0": "•OH 是 AOP 的核心氧化剂。",
+    "1": "SO₄•⁻ 也是氧化剂。",
+    "3": "O•⁻ 是强碱下 •OH 去质子化产物，主要靠亲核反应。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-d-species-2",
+   "points": [
+    "d-species"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "•OH 的 pKa 约 11.9。在 pH = 13 时，O•⁻ 占（•OH + O•⁻）的比例约为多少？（填小数，保留两位）",
+   "answer": 0.93,
+   "tol": 0.02,
+   "unit": "",
+   "explain": "$\\alpha_{\\mathrm{O^{\\bullet-}}}=1/(1+10^{11.9-13})=1/(1+0.079)\\approx0.93$。",
+   "traps": [
+    {
+     "wrong": 0.07,
+     "why": "你算的是 •OH 的比例。"
+    }
+   ],
+   "hints": [
+    "和第 1 课的酸碱形态分布一样：α = 1/(1+10^(pKa−pH))。"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-d-whyoh-1",
+   "points": [
+    "d-whyoh"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "O•⁻ 能进攻 TFA 而 •OH 基本不能，最合理的解释是？",
+   "options": [
+    "O•⁻ 的氧化电位比 •OH 高得多",
+    "•OH 是亲电的，需要 C–H 或双键；O•⁻ 带负电、是亲核的，适合进攻被 CF₃ 抽走电子的羰基碳",
+    "O•⁻ 浓度永远比 •OH 高",
+    "TFA 在强碱下变成了 C–H 化合物"
+   ],
+   "answer": 1,
+   "explain": "同一个自由基换了 pH，'性格'从亲电变成亲核；TFA 缺电子的羰基碳正好是亲核进攻点。",
+   "traps": {
+    "0": "O•⁻ 主要靠亲核反应，不是靠更高的氧化电位。",
+    "3": "TFA 没有 C–H，碱性不会改变这一点。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-d-kin-1",
+   "points": [
+    "d-kin"
+   ],
+   "type": "mcq",
+   "depth": "transfer",
+   "zh": "论文 A 报告 UV/亚硫酸盐降解 TFA 的 k_obs = 0.20 h⁻¹，论文 B 报告 0.10 h⁻¹。能否据此说 A 的方法更好？",
+   "options": [
+    "能，k 越大越好",
+    "不能直接比较：k_obs = k₂[e⁻aq]ss，灯功率、亚硫酸盐浓度、水体淬灭剂都会改变 [e⁻aq]ss",
+    "能，只要都是 TFA",
+    "不能，因为单位不同"
+   ],
+   "answer": 1,
+   "explain": "k_obs 包含了活性物种稳态浓度，条件不同就不可比；要比较能效还需看 Φ 或 EE/O。",
+   "traps": {
+    "0": "条件不同时，k_obs 大可能只是灯更亮、药剂更多。",
+    "3": "两者单位都是 h⁻¹。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-d-kin-2",
+   "points": [
+    "d-kin"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "竞争动力学实验中，目标物 A 剩余 30%，参照物 B 剩余 60%。k₂,A / k₂,B 约为多少？（保留一位小数）",
+   "answer": 2.4,
+   "tol": 0.1,
+   "unit": "",
+   "explain": "$\\ln0.30/\\ln0.60=(-1.204)/(-0.511)\\approx2.4$。",
+   "traps": [
+    {
+     "wrong": 0.5,
+     "why": "你直接用了剩余比例 0.3/0.6，要先取对数。"
+    },
+    {
+     "wrong": 0.4,
+     "why": "比值倒过来了，应为 A 比 B。"
+    }
+   ],
+   "hints": [
+    "k₂,A/k₂,B = ln([A]t/[A]0) / ln([B]t/[B]0)。"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-d-qy-1",
+   "points": [
+    "d-qy"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "体系吸收光子通量 4.0×10⁻⁷ einstein/s，TFA 消耗速率 6.0×10⁻⁹ mol/s。量子产率 Φ 是多少？（保留三位小数）",
+   "answer": 0.015,
+   "tol": 0.001,
+   "unit": "",
+   "explain": "$\\Phi=6.0\\times10^{-9}/4.0\\times10^{-7}=0.015$。",
+   "traps": [
+    {
+     "wrong": 66.7,
+     "why": "分子分母倒过来了：Φ = 反应分子数 / 吸收光子数。"
+    }
+   ],
+   "hints": [
+    "1 einstein = 1 mol 光子。"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-d-qy-2",
+   "points": [
+    "d-qy"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "20 W 的灯处理 2 L 水，3 h 后 TFA 降到初始的 1/100。EE/O 是多少 kWh m⁻³ order⁻¹？",
+   "answer": 15,
+   "tol": 0.5,
+   "unit": "kWh m⁻³ order⁻¹",
+   "explain": "$\\mathrm{EE/O}=\\dfrac{0.020\\times3}{0.002\\times\\lg100}=\\dfrac{0.060}{0.004}=15$。",
+   "traps": [
+    {
+     "wrong": 30,
+     "why": "降到 1/100 是 2 个数量级，lg(C₀/C) = 2。"
+    },
+    {
+     "wrong": 0.015,
+     "why": "体积要换成 m³：2 L = 0.002 m³；功率换成 kW：20 W = 0.020 kW。"
+    }
+   ],
+   "hints": [
+    "P 用 kW、V 用 m³；1/100 对应几个数量级？"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-d-ec-1",
+   "points": [
+    "d-ec"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "0.2 L 中含 0.5 mmol/L TFA，完全矿化每个 TFA 需 2 个电子。若用 20 mA 电解 4 h，电流效率约为百分之几？（保留一位小数）",
+   "answer": 6.7,
+   "tol": 0.2,
+   "unit": "%",
+   "explain": "TFA $=1\\times10^{-4}$ mol；理论电量 $1\\times10^{-4}\\times2\\times96485\\approx19.3$ C；实际 $0.020\\times14400=288$ C；$19.3/288\\approx6.7\\%$。",
+   "traps": [
+    {
+     "wrong": 3.4,
+     "why": "电子数要乘 2。"
+    }
+   ],
+   "hints": [
+    "先算 TFA 的物质的量，再用 Q = nzF。"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-d-ec-2",
+   "points": [
+    "d-ec"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "用 BDD 处理含 TFA 和大量 Cl⁻ 的浓缩液，最需要额外监测的副产物是？",
+   "options": [
+    "甲醇",
+    "高氯酸盐 ClO₄⁻",
+    "乙腈",
+    "氮气"
+   ],
+   "answer": 1,
+   "explain": "Kim 2024 中 20 mM Cl⁻ 有 80% 以上被氧化成 ClO₄⁻，它会干扰甲状腺吸收碘。",
+   "traps": {
+    "0": "体系中没有生成甲醇的来源。",
+    "2": "水相 BDD 体系不涉及乙腈。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-m-bio-1",
+   "points": [
+    "m-bio"
+   ],
+   "type": "mcq",
+   "depth": "recall",
+   "zh": "关于 TFA 的生物降解，目前最准确的说法是？",
+   "options": [
+    "1994 年 Nature 已证明可快速降解，可直接用于水处理",
+    "1994 年的快速降解报道后续无法重复；长期反应器只见共代谢，2018 年富集实验未检出脱氟",
+    "只在有氧条件下能降解",
+    "只在厌氧条件下能降解"
+   ],
+   "answer": 1,
+   "explain": "可重复性是关键：多个实验室都没能重复 Visscher 1994 的结果。",
+   "traps": {
+    "0": "一篇无法重复的报道不能当作事实使用。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-m-sep-1",
+   "points": [
+    "m-sep"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "为什么说分离浓缩技术不能单独解决 TFA 问题？",
+   "options": [
+    "分离技术对 TFA 完全无效",
+    "它们只把 TFA 转移到浓缩液或再生液中，总量不减少，必须与销毁串联",
+    "分离后 TFA 会自动分解",
+    "分离会生成高氯酸盐"
+   ],
+   "answer": 1,
+   "explain": "RO 能几乎完全截留，但截留下来的 TFA 仍在浓水中。",
+   "traps": {
+    "0": "RO 几乎完全截留 TFA，离子交换、电渗析也能部分去除。",
+    "3": "生成高氯酸盐的是 BDD 电化学氧化。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-m-sep-2",
+   "points": [
+    "m-sep"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "Scheurer 2017 的水厂调查中，下列哪种工艺对 TFA 基本无效？",
+   "options": [
+    "反渗透",
+    "臭氧化和颗粒活性炭",
+    "离子交换",
+    "以上都有效"
+   ],
+   "answer": 1,
+   "explain": "臭氧（•OH 路线）攻不动 TFA；活性炭疏水表面抓不住极小极亲水的阴离子。",
+   "traps": {
+    "0": "反渗透几乎完全截留。",
+    "2": "离子交换能部分去除。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-m-eaq-1",
+   "points": [
+    "m-eaq"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "UV/亚硫酸盐或 UV/KI 法为什么更适合处理浓缩液，而不适合直接处理饮用水？",
+   "options": [
+    "它们需要 365 nm 光",
+    "e⁻aq 会被溶解氧、H⁺、NO₃⁻ 淬灭，需除氧、高 pH；低浓度时能耗很高、反应时间长",
+    "它们会生成高氯酸盐",
+    "它们对 TFA 完全无效"
+   ],
+   "answer": 1,
+   "explain": "浓缩液体积小，除氧调碱的成本可接受；大量饮用水难以这样处理。",
+   "traps": {
+    "0": "它们用 254 nm 紫外光。",
+    "2": "高氯酸盐是 BDD 的问题。",
+    "3": "48 h 脱氟可达 91–98%。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-m-eaq-2",
+   "points": [
+    "m-eaq"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "Jiao 2022 报告 k = 0.147 h⁻¹。按一级动力学，TFA 降到初始浓度 1% 需要约多少小时？（保留整数）",
+   "answer": 31,
+   "tol": 1,
+   "unit": "h",
+   "explain": "$t=\\ln100/k=4.605/0.147\\approx31$ h。",
+   "traps": [
+    {
+     "wrong": 4.7,
+     "why": "这是半衰期，不是降到 1% 的时间。"
+    }
+   ],
+   "hints": [
+    "C/C₀ = e^(−kt)，解出 t = ln(C₀/C)/k。"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-m-bdd-1",
+   "points": [
+    "m-bdd"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "BDD 阳极能氧化 TFA 的主要原因是？",
+   "options": [
+    "BDD 能产生水合电子",
+    "BDD 析氧电位高，电极电位可推得很正，使羧酸根在表面直接失电子并伴随 •OH 参与",
+    "BDD 能吸附并永久固定 TFA",
+    "BDD 释放铜离子催化"
+   ],
+   "answer": 1,
+   "explain": "直接电子转移启动脱羧，后续机理与 DHEH 一致。",
+   "traps": {
+    "0": "BDD 是阳极氧化，不产生水合电子。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-m-eb-1",
+   "points": [
+    "m-eb"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "Jiang 2026 的电子束路线中，O•⁻ 与 e⁻aq 是什么关系？",
+   "options": [
+    "互相淬灭，效果抵消",
+    "O•⁻ 先把 TFA 氧化启动，e⁻aq 再接力还原，串联实现常温完全矿化",
+    "只有 e⁻aq 起作用",
+    "只有 O•⁻ 起作用，e⁻aq 是副产物"
+   ],
+   "answer": 1,
+   "explain": "O•⁻ 与 TFA 反应速率常数 5.1×10⁷ M⁻¹ s⁻¹，约为 e⁻aq 的 50 倍；两者串联。",
+   "traps": {},
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-m-hydro-1",
+   "points": [
+    "m-hydro"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "Austin 2024 发现 TFA 消失速率与 NaOH 浓度基本无关，但 F⁻ 生成取决于 NaOH。这说明？",
+   "options": [
+    "NaOH 对反应没有作用",
+    "限速步骤是热脱羧生成 CHF₃；NaOH 作用在下一步，把 CHF₃ 矿化为 F⁻",
+    "实验数据矛盾",
+    "TFA 在高温下直接变成 F⁻"
+   ],
+   "answer": 1,
+   "explain": "如果只测 TFA 去除率，不加碱的实验也会显得'有效'，但氟全进了 CHF₃。",
+   "traps": {
+    "0": "NaOH 决定 F⁻ 能否生成。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-m-compare-1",
+   "points": [
+    "m-compare"
+   ],
+   "type": "open",
+   "depth": "transfer",
+   "zh": "某新论文报告：用一种光催化剂在超纯水中 2 h 内使 10 mM TFA 去除 95%，未报告 F⁻ 和气相产物，也未测实际水。请用六项评价标准指出它缺了什么，并给出'可用 / 有条件可用 / 不可用 / 证据不足'的判断。",
+   "rubric": [
+    "指出缺脱氟率（只有去除率）",
+    "指出缺氟平衡和气相副产物（CHF₃、CF₄）",
+    "指出缺能耗或量子产率",
+    "指出高浓度、超纯水，缺实际水基质验证",
+    "指出缺规模化或催化剂稳定性信息",
+    "给出'证据不足'一类的判断并说明理由"
+   ],
+   "ref": "缺 ①脱氟率、②氟平衡、③副产物、④能耗、⑤实际水、⑥规模化中的大部分；只有去除率，无法判断 TFA 是被矿化还是变成了 CHF₃ 等含氟产物。结论：证据不足，需要补充 F⁻、¹⁹F NMR、顶空 GC-MS、能耗和实际水实验。",
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-ic-1",
+   "points": [
+    "a-ic"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "[TFA]₀ = 0.10 mM。反应后 IC 测得 F⁻ 4.80 mg/L，空白 F⁻ 0.05 mg/L。脱氟率约为百分之几？（F = 19.00，保留一位小数）",
+   "answer": 83.3,
+   "tol": 0.3,
+   "unit": "%",
+   "explain": "理论最大 F⁻ $=0.30$ mM $=5.70$ mg/L；$(4.80-0.05)/5.70\\approx83.3\\%$。",
+   "traps": [
+    {
+     "wrong": 250,
+     "why": "分母要乘 3（每个 TFA 有 3 个氟），并且要换成 mg/L。"
+    },
+    {
+     "wrong": 84.2,
+     "why": "别忘了扣除空白。"
+    }
+   ],
+   "hints": [
+    "先算理论最大 F⁻ 的 mg/L。"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-ic-2",
+   "points": [
+    "a-ic"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "用 IC 测脱氟率时，下列哪种情况最可能使脱氟率<b>偏高</b>？",
+   "options": [
+    "样品稀释过度",
+    "降解中间产物甲酸根、乙酸根与 F⁻ 峰重叠",
+    "用 PP 管保存样品",
+    "扣除了空白"
+   ],
+   "answer": 1,
+   "explain": "有机酸峰混进 F⁻ 峰，会把它们误算成 F⁻。用标准品确认保留时间。",
+   "traps": {
+    "0": "稀释会降低信号，但按稀释倍数换算后不会系统偏高。",
+    "2": "PP 管是推荐做法。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-nmr-1",
+   "points": [
+    "a-nmr"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "相比 IC，¹⁹F NMR 在降解机理研究中的最大优势是？",
+   "options": [
+    "灵敏度更高，能测 ng/L",
+    "不需要事先知道产物是什么，每种含氟环境都会出峰，能发现未知含氟中间体",
+    "能测 Cl⁻",
+    "不需要内标就能精确定量"
+   ],
+   "answer": 1,
+   "explain": "IC 只能测已知的 F⁻ 等离子；¹⁹F NMR 能看到所有含氟物种。",
+   "traps": {
+    "0": "¹⁹F NMR 灵敏度比 IC 和 LC-MS/MS 低得多，一般需要 µM–mM。",
+    "3": "定量需要内标和足够的弛豫等待时间。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-nmr-2",
+   "points": [
+    "a-nmr"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "¹⁹F NMR 中加入 0.010 mmol 内标三氟乙醇（CF₃ 基团，3 个 F），峰面积 3.00；TFA 的 CF₃ 峰面积 4.50。样品中 TFA 约多少 mmol？",
+   "answer": 0.015,
+   "tol": 0.001,
+   "unit": "mmol",
+   "explain": "两者都是 CF₃（N_F 都是 3），$n=0.010\\times4.50/3.00=0.015$ mmol。",
+   "traps": [
+    {
+     "wrong": 0.0067,
+     "why": "面积比倒过来了。"
+    }
+   ],
+   "hints": [
+    "n样品 = n内标 × (A样品/N_F样品)/(A内标/N_F内标)。"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-lcms-1",
+   "points": [
+    "a-lcms"
+   ],
+   "type": "mcq",
+   "depth": "recall",
+   "zh": "用 LC-MS/MS 测环境水样中的 TFA，下列哪项<b>不是</b>主要难点？",
+   "options": [
+    "在 C18 反相柱上几乎不保留",
+    "质量小、低质量区背景高",
+    "实验室普遍存在 TFA 本底污染（它是常用流动相添加剂）",
+    "TFA 在质谱中只能检测阳离子"
+   ],
+   "answer": 3,
+   "explain": "TFA 在负离子模式下以 m/z 113 的 [M−H]⁻ 检测，碎片 m/z 69（CF₃⁻）。",
+   "traps": {
+    "0": "这是主要难点之一，常改用 HILIC、阴离子交换或混合模式色谱柱。",
+    "2": "这是主要难点之一，必须做全流程空白。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-gc-1",
+   "points": [
+    "a-gc"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "为什么 Cu–LMCT 降解 TFA 的实验必须用密封反应瓶并测顶空气体？",
+   "options": [
+    "为了测溶液 pH",
+    "路线经过 CF₃•，可能经 H/F 交换生成 CHF₃ 等难溶气体；不测就会造成氟平衡缺口并漏掉强温室气体",
+    "为了防止乙腈结冰",
+    "顶空气体里有 F⁻"
+   ],
+   "answer": 1,
+   "explain": "CHF₃ 温室效应约为 CO₂ 的 14800 倍；Jiao 2022 在 UV/KI 体系中就检出了 CHF₃ 和 CF₄。",
+   "traps": {
+    "3": "F⁻ 是离子，留在溶液里。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-fmb-1",
+   "points": [
+    "a-fmb"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "[TFA]₀ = 0.20 mM。反应后：F⁻ 0.45 mM，残余 TFA 0.02 mM，顶空 CF₄ 折合 0.01 mM。氟平衡约为百分之几？（保留一位小数）",
+   "answer": 91.7,
+   "tol": 0.3,
+   "unit": "%",
+   "explain": "初始氟 0.60 mM；回收 $0.45+3\\times0.02+4\\times0.01=0.55$ mM；$0.55/0.60\\approx91.7\\%$。",
+   "traps": [
+    {
+     "wrong": 80.0,
+     "why": "残余 TFA 要乘 3、CF₄ 要乘 4 换成氟原子。"
+    },
+    {
+     "wrong": 90.0,
+     "why": "CF₄ 有 4 个氟，不是 3 个。"
+    }
+   ],
+   "hints": [
+    "每一项都换算成氟原子的物质的量。"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-fmb-2",
+   "points": [
+    "a-fmb"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "氟平衡只有 70%，下列哪项排查<b>最不相关</b>？",
+   "options": [
+    "用 ¹⁹F NMR 找未知含氟峰",
+    "检查反应瓶密封性并扩大 GC-MS 检测范围",
+    "酸溶固体残渣后再测 F⁻，看是否有 CuF₂ 等沉淀",
+    "提高光源功率重做一遍"
+   ],
+   "answer": 3,
+   "explain": "提高功率改变的是反应速度，不能回答'缺失的氟去了哪里'。",
+   "traps": {
+    "0": "可能有未识别的含氟中间体。",
+    "1": "可能有没测到的气体。",
+    "2": "F⁻ 可能被固体吸附或沉淀。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-safety-1",
+   "points": [
+    "a-safety"
+   ],
+   "type": "mcq",
+   "depth": "recall",
+   "zh": "皮肤接触稀 HF 溶液后，正确的做法是？",
+   "options": [
+    "不痛就不用处理",
+    "立即大量流动水冲洗并脱去污染衣物，随后涂葡萄糖酸钙凝胶，并就医告知是 HF 接触",
+    "用碳酸氢钠溶液中和后即可",
+    "涂抹乙醇消毒"
+   ],
+   "answer": 1,
+   "explain": "稀 HF 的疼痛可能延迟数小时出现；F⁻ 会夺取组织中的钙。具体以本单位规程为准。",
+   "traps": {
+    "0": "稀 HF 疼痛延迟，不痛不代表没事。",
+    "2": "关键是用钙离子结合 F⁻，并就医。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-fit-1",
+   "points": [
+    "a-fit"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "用 curve_fit 拟合单条降解曲线得到 k = 0.047 ± 0.0001 min⁻¹。下列说法最恰当的是？",
+   "options": [
+    "k 的实验不确定度就是 ±0.0001",
+    "这个标准误只反映单条曲线的散点，不反映批次差异；应做至少三组平行实验，报告平均值 ± 标准差",
+    "误差这么小说明不需要平行实验",
+    "应改用 ln C 直线拟合来减小误差"
+   ],
+   "answer": 1,
+   "explain": "真实实验更大的误差来自灯、温度、取样等批次差异。",
+   "traps": {
+    "3": "对数线性拟合会放大低浓度点的误差，并不能消除批次差异。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-a-fit-2",
+   "points": [
+    "a-fit"
+   ],
+   "type": "numeric",
+   "depth": "apply",
+   "zh": "三组平行实验拟合得到 k = 0.045、0.049、0.047 min⁻¹。平均值是多少 min⁻¹？",
+   "answer": 0.047,
+   "tol": 0.0005,
+   "unit": "min⁻¹",
+   "explain": "$(0.045+0.049+0.047)/3=0.047$；样本标准差 $=0.002$，报告为 $0.047\\pm0.002$ min⁻¹。",
+   "traps": [],
+   "hints": [
+    "三个数相加除以 3。"
+   ],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-l-search-1",
+   "points": [
+    "l-search"
+   ],
+   "type": "mcq",
+   "depth": "apply",
+   "zh": "下列哪个检索式最适合找'水相 Cu–LMCT 降解 TFA'的相关论文？",
+   "options": [
+    "TFA",
+    "(\"trifluoroacetic acid\" OR trifluoroacetate) AND (defluorinat* OR degradat*) AND (copper OR LMCT OR photo*) AND (water OR aqueous)",
+    "copper AND water",
+    "\"trifluoroacetic acid\" OR copper OR water"
+   ],
+   "answer": 1,
+   "explain": "同一概念内用 OR、不同概念之间用 AND；TFA 要写全称并与降解概念组合，避免合成化学中的大量噪声。",
+   "traps": {
+    "0": "单搜 TFA 会得到大量把它当试剂用的合成论文。",
+    "3": "全用 OR 会让结果爆炸，几乎什么都能搜到。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-l-search-2",
+   "points": [
+    "l-search"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "找到 Guo 2025 后，想知道之后有哪些新进展或反驳，应该？",
+   "options": [
+    "看它的参考文献列表",
+    "在 WoS、Google Scholar 或 OpenAlex 中查'谁引用了它'（向前追踪）",
+    "重新用同样的关键词检索",
+    "只看它的摘要"
+   ],
+   "answer": 1,
+   "explain": "参考文献是向后追踪（它建立在哪些工作上）；被引列表是向前追踪（之后的发展）。",
+   "traps": {
+    "0": "参考文献只能找到它之前的工作。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-l-structure-1",
+   "points": [
+    "l-structure"
+   ],
+   "type": "mcq",
+   "depth": "apply",
+   "zh": "三遍阅读法中，第一遍（5–10 分钟）应该读什么？",
+   "options": [
+    "全文从头到尾",
+    "标题、摘要、引言最后一段、小标题、图题和结论",
+    "只读方法部分",
+    "只读补充材料"
+   ],
+   "answer": 1,
+   "explain": "第一遍的目的是判断这篇论文解决什么问题、值不值得继续读。",
+   "traps": {},
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-l-structure-2",
+   "points": [
+    "l-structure"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "Guo 2025 中'把溶剂换成水，脱氟只剩 5%'这一对方向 2 最关键的数据出现在哪里？",
+   "options": [
+    "摘要第一句",
+    "图 2 的条件筛选表中的一行，正文几乎一笔带过",
+    "标题中",
+    "论文没有报告"
+   ],
+   "answer": 1,
+   "explain": "关键信息常藏在表格的一行或补充材料里，只读摘要和正文会错过。",
+   "traps": {},
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-l-evidence-1",
+   "points": [
+    "l-evidence"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "下列哪条结论的证据最弱？",
+   "options": [
+    "多个独立实验室都报道 UV/亚硫酸盐 48 h 可使 TFA 高度脱氟",
+    "Guo 2025 在乙腈中报道 TFA 60 min 脱氟 >99%，并有氟平衡和多组对照",
+    "某预印本估算已知前体能解释约 60–70% 的沉降",
+    "1994 年报道的 TFA 快速生物降解，后续多个实验室无法重复"
+   ],
+   "answer": 3,
+   "explain": "无法重复的结论证据最弱；预印本是'有待确认'，但未被否定。",
+   "traps": {
+    "2": "预印本证据较弱，但没有被反驳；无法重复的结论更弱。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-l-evidence-2",
+   "points": [
+    "l-evidence"
+   ],
+   "type": "mcq",
+   "depth": "apply",
+   "zh": "根据 Guo 2025 写综述句子，哪种写法与证据强度最匹配？",
+   "options": [
+    "研究表明，Cu–LMCT 能在水中完全降解 TFA。",
+    "Guo 等在乙腈中观察到 Cu–LMCT 可使 TFA 在 60 min 内脱氟超过 99%，但换成水后脱氟仅约 5%。",
+    "Cu–LMCT 是目前最好的 TFA 处理技术。",
+    "Cu–LMCT 对所有 PFAS 都有效。"
+   ],
+   "answer": 1,
+   "explain": "把条件写进句子，并如实写出局限。",
+   "traps": {
+    "0": "条件错了：高效是在乙腈中，水中只有 5%。",
+    "2": "单篇论文、纯溶剂条件，不能得出'最好'。",
+    "3": "只测了全氟羧酸等，不能推广到所有 PFAS。"
+   },
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-s-read-1",
+   "points": [
+    "s-read"
+   ],
+   "type": "mcq",
+   "depth": "explain",
+   "zh": "精读表为什么要把'作者说的局限'和'我发现的局限'分成两栏？",
+   "options": [
+    "为了让表格更长",
+    "作者往往把局限写得轻；作者没讨论、你自己发现的局限才是潜在的研究机会",
+    "因为作者的局限一定是错的",
+    "为了方便引用格式"
+   ],
+   "answer": 1,
+   "explain": "例如 Guo 2025 的'水中仅 5%'就是方向 2 的出发点。",
+   "traps": {},
+   "hints": [],
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-s-read-2",
+   "points": [
+    "s-read"
+   ],
+   "type": "open",
+   "depth": "apply",
+   "zh": "选一篇你读过的 TFA 降解论文（例如 Bentel 2019 或 Kim 2024），按精读表的栏目填写：体系、底物与浓度、关键结果、氟平衡与副产物、对照、能耗、两类局限、对你的启发。",
+   "rubric": [
+    "体系和条件写到具体数值",
+    "关键结果同时有去除率和脱氟率",
+    "写明是否报告氟平衡和气相产物",
+    "列出做了和缺了的对照",
+    "区分作者的局限和自己的发现",
+    "启发与方向 2 挂钩"
+   ],
+   "ref": "以 Bentel 2019 为例：UV/亚硫酸盐，254 nm、10 mM Na₂SO₃、pH 9.5、25 µM；TFA 48 h 脱氟约 98%；提出 DHEH；需高 pH、长时间；启发：DHEH 机理与 Cu–LMCT 后半段相同，可借鉴其产物分析方法。",
+   "tags": [
+    "自测"
+   ]
+  },
+  {
+   "id": "q-s-gap-1",
+   "points": [
+    "s-gap"
+   ],
+   "type": "open",
+   "depth": "transfer",
+   "zh": "用'问题–假设–方法–判据–风险'五行，写一份你自己的方向 2 一页纸计划（可以与课堂示例不同），并回答导师三问中的'最快多久能知道这条路走不走得通'。",
+   "rubric": [
+    "问题具体到条件（如乙腈→水）",
+    "假设可被实验否定",
+    "方法按'先做最能否定假设的实验'排序",
+    "判据写清成功和假设被否定的标准，含脱氟率、氟平衡、副产物",
+    "风险至少两项并有退路",
+    "回答了最快验证时间"
+   ],
+   "ref": "参考课堂第 6 步示例：以'水竞争配位导致失活'为假设，先做乙腈加水梯度并同步测 LMCT 吸收带与脱氟率，几周内即可判断假设方向。",
+   "tags": [
+    "自测"
+   ]
   }
  ],
  "glossary": [
@@ -5176,6 +7229,120 @@
    "en": "CC Attribution-NonCommercial-NoDerivatives",
    "def": "允许署名、非商业、不改动地转载",
    "abbr": "CC BY-NC-ND"
+  },
+  {
+   "zh": "MoE（暴露边际）",
+   "en": "margin of exposure",
+   "def": "安全阈值剂量（如动物无不良效应剂量）除以实际暴露量；数值越大越安全，常以 100 作为判断线",
+   "abbr": "MoE"
+  },
+  {
+   "zh": "H360D（危险说明 H360D）",
+   "en": "hazard statement H360D",
+   "def": "欧盟 CLP 法规的危险说明代码，含义是'可能损害胎儿'；对应生殖毒性 1B 类等",
+   "abbr": "H360D"
+  },
+  {
+   "zh": "HFC-134a（1,1,1,2-四氟乙烷）",
+   "en": "HFC-134a",
+   "def": "上一代汽车空调制冷剂，不破坏臭氧层但温室效应强，正被 HFO-1234yf 替代；生成 TFA 的产率约 7–20%",
+   "abbr": "HFC-134a"
+  },
+  {
+   "zh": "GAC（颗粒活性炭）",
+   "en": "granular activated carbon",
+   "def": "水厂常用的吸附材料，对疏水有机物有效，对 TFA 这类极小极亲水的阴离子基本无效",
+   "abbr": "GAC"
+  },
+  {
+   "zh": "MPa（兆帕）",
+   "en": "megapascal",
+   "def": "压强单位，1 MPa ≈ 10 个大气压",
+   "abbr": "MPa"
+  },
+  {
+   "zh": "UV-Vis（紫外–可见吸收光谱）",
+   "en": "ultraviolet–visible spectroscopy",
+   "def": "测样品对 200–800 nm 光的吸收；可用来观察 LMCT 吸收带的出现和消失",
+   "abbr": "UV-Vis"
+  },
+  {
+   "zh": "TBAPF（六氟磷酸四丁基铵（TBAPF₆））",
+   "en": "tetrabutylammonium hexafluorophosphate",
+   "def": "非水电化学中常用的支持电解质；含 PF₆⁻，在 ¹⁹F NMR 中出峰，可兼作内标",
+   "abbr": "TBAPF"
+  },
+  {
+   "zh": "IMRaD（引言–方法–结果–讨论）",
+   "en": "Introduction, Methods, Results and Discussion",
+   "def": "科研论文最常见的正文结构",
+   "abbr": "IMRaD"
+  },
+  {
+   "zh": "DOI（数字对象标识符）",
+   "en": "digital object identifier",
+   "def": "论文的永久编号，形如 10.xxxx/…；在 doi.org 后加上它就能打开论文页面",
+   "abbr": "DOI"
+  },
+  {
+   "zh": "PDF（便携式文档格式）",
+   "en": "portable document format",
+   "def": "论文全文最常见的文件格式",
+   "abbr": "PDF"
+  },
+  {
+   "zh": "WoS（Web of Science 数据库）",
+   "en": "Web of Science",
+   "def": "科睿唯安的引文数据库，能按被引次数排序、看引文网络；需学校订阅",
+   "abbr": "WoS"
+  },
+  {
+   "zh": "CAS（美国化学文摘社）",
+   "en": "Chemical Abstracts Service",
+   "def": "化学物质和化学文献的权威索引机构，运营 SciFinder",
+   "abbr": "CAS"
+  },
+  {
+   "zh": "SciFinder（SciFinder 化学数据库）",
+   "en": "SciFinder",
+   "def": "CAS 的化学文献与物质数据库，能按化合物结构和反应检索；需学校订阅",
+   "abbr": "SciFinder"
+  },
+  {
+   "zh": "AND（布尔运算符'与'）",
+   "en": "Boolean AND",
+   "def": "检索式中要求两个概念同时出现",
+   "abbr": "AND"
+  },
+  {
+   "zh": "OR（布尔运算符'或'）",
+   "en": "Boolean OR",
+   "def": "检索式中只要出现其中一个说法即可，常用来连接同义词",
+   "abbr": "OR"
+  },
+  {
+   "zh": "ChemRxiv（化学预印本平台）",
+   "en": "ChemRxiv",
+   "def": "化学领域的预印本服务器；论文在正式发表前公开，未经同行评审",
+   "abbr": "ChemRxiv"
+  },
+  {
+   "zh": "EGUsphere（欧洲地球科学联合会预印本平台）",
+   "en": "EGUsphere",
+   "def": "地球科学预印本与公开评审平台；上面的论文在评审完成前不算正式发表",
+   "abbr": "EGUsphere"
+  },
+  {
+   "zh": "ACM（美国计算机协会）",
+   "en": "Association for Computing Machinery",
+   "def": "计算机领域的学术组织和出版机构",
+   "abbr": "ACM"
+  },
+  {
+   "zh": "SIGCOMM（ACM 数据通信专业组）",
+   "en": "ACM Special Interest Group on Data Communication",
+   "def": "ACM 下属的计算机网络专业组，出版 Keshav 2007 所在的通讯刊物",
+   "abbr": "SIGCOMM"
   }
  ],
  "papers": {
@@ -5343,6 +7510,138 @@
    "studied": "不同来源微生物对一、二、三氟乙酸的好氧降解",
    "method": "工业污染场地沉积物、芦苇根际和市政活性污泥作接种物；TFA 作单一碳源（20 mg/L）或与乙酸共代谢（5 mg/L）；约 4 个月富集",
    "finding": "所有条件下都没有检测到 TFA 脱氟；13 株能降解单氟乙酸的菌株组成的菌群也不能降解 TFA"
+  },
+  "scheurer2017": {
+   "cite": "Scheurer, Nödler, Freeling 等 2017",
+   "journal": "Water Research 126: 460–471",
+   "title": "Small, mobile, persistent: Trifluoroacetate in the water cycle – Overlooked sources, pathways, and consequences for drinking water supply",
+   "doi": "10.1016/j.watres.2017.09.045",
+   "license": "订阅",
+   "depth": "摘要",
+   "studied": "德国内卡河流域 TFA 污染的来源、迁移，以及水厂和污水厂能否去除它",
+   "method": "流域空间分辨监测、全规模水厂调查与实验室批次试验",
+   "finding": "一家工业企业排放使河水 TFA 超过 100 µg/L，河岸过滤后的自来水超过 20 µg/L；臭氧化和颗粒活性炭基本无效，离子交换部分去除，反渗透完全截留；污水厂生物处理和合流制溢流土壤过滤都去除不了 TFA，污水中的前体物还可能在处理中生成 TFA"
+  },
+  "neuwald2022": {
+   "cite": "Neuwald, Hübner, Wiegand 等 2022",
+   "journal": "Environmental Science & Technology 56",
+   "title": "Ultra-Short-Chain PFASs in the Sources of German Drinking Water: Prevalent, Overlooked, Difficult to Remove, and Unregulated",
+   "doi": "10.1021/acs.est.1c07949",
+   "license": "绿色开放获取",
+   "depth": "摘要",
+   "studied": "德国饮用水水源中 C1–C3 超短链 PFAS 的分布与可去除性",
+   "method": "多地水源与水厂工艺调查",
+   "finding": "超短链 PFAS（以 TFA 为主）普遍存在、浓度高于常规监测的 PFAS，常规工艺难以去除，且大多未受监管"
+  },
+  "freeling2020": {
+   "cite": "Freeling, Behringer, Heydel 等 2020",
+   "journal": "Environmental Science & Technology 54",
+   "title": "Trifluoroacetate in Precipitation: Deriving a Benchmark Data Set",
+   "doi": "10.1021/acs.est.0c02910",
+   "license": "订阅",
+   "depth": "摘要",
+   "studied": "德国降水中 TFA 的浓度与沉降通量基准",
+   "method": "全国多站点一年期降水采样",
+   "finding": "建立了德国降水 TFA 的基准数据集；Arp 2024 引用其降水中位数约 0.21 µg/L，并据此估算湿沉降通量的增长"
+  },
+  "dekant2023": {
+   "cite": "Dekant, Dekant 2023",
+   "journal": "Archives of Toxicology 97",
+   "title": "Mammalian toxicity of trifluoroacetate and assessment of human health risks due to environmental exposures",
+   "doi": "10.1007/s00204-023-03454-y",
+   "license": "订阅",
+   "depth": "摘要",
+   "studied": "TFA 的哺乳动物毒理数据与环境暴露下的人体健康风险",
+   "method": "毒理数据综述 + 暴露边际（MoE）计算",
+   "finding": "按当时饮用水和膳食中的 TFA 水平，MoE 远大于 100，认为不构成健康风险（该结论早于 2026 年 RAC 建议和 EFSA 下调 ADI）"
+  },
+  "wipplinger2025": {
+   "cite": "Wipplinger, Meusburger, Dottolo 等 2025",
+   "journal": "Life 15: 1825",
+   "title": "The Effects of Trifluoroacetic Acid (TFA) in Humans: A Rapid Review",
+   "doi": "10.3390/life15121825",
+   "license": "CC BY 4.0",
+   "depth": "部分全文",
+   "studied": "人体 TFA 暴露与健康效应的已有证据",
+   "method": "快速综述（rapid review），纳入有明确 TFA 暴露的人体研究",
+   "finding": "TFA 急性毒性低；人体已知效应主要与氟烷麻醉代谢产生的 TFA（氟烷肝炎）和强酸灼伤有关；长期低剂量暴露的后果目前无法下结论，建议做生物监测的系统综述"
+  },
+  "duan2020": {
+   "cite": "Duan, Sun, Yao 等 2020",
+   "journal": "Environment International 134",
+   "title": "Distribution of novel and legacy per-/polyfluoroalkyl substances in serum and its associations with two glycemic biomarkers among Chinese adult men and women with normal blood glucose levels",
+   "doi": "10.1016/j.envint.2019.105295",
+   "license": "CC BY-NC-ND",
+   "depth": "摘要",
+   "studied": "中国天津成人血清中新型与传统 PFAS（含 TFA）的分布",
+   "method": "血清样本 PFAS 测定与统计分析",
+   "finding": "TFA 检出率超过 90%，中位数 8.46 ng/mL，浓度仅次于 PFOA 和 PFOS"
+  },
+  "henne2025": {
+   "cite": "Henne, Storck, Wöhrnschimmel 等 2025",
+   "journal": "EGUsphere（预印本，未经同行评审）",
+   "title": "Trifluoroacetate (TFA) in Precipitation and Surface Waters in Switzerland: Trends, Input Pathways, and Precursor Contributions",
+   "doi": "10.5194/egusphere-2025-2861",
+   "license": "CC BY 4.0",
+   "depth": "摘要",
+   "studied": "瑞士降水和地表水中 TFA 的长期趋势与来源",
+   "method": "存档样品与长期监测 + 大气化学传输模拟",
+   "finding": "自 1996/97 年以来降水和河流中 TFA 上升了四到六倍；模拟的已知前体（以 HFO-1234yf 等含氟气体为主）降解能解释约 60–70% 的沉降量"
+  },
+  "zhou2022": {
+   "cite": "Zhou, Saeidi, Wick 等 2022",
+   "journal": "Journal of Hazardous Materials 436",
+   "title": "Efficient removal of trifluoroacetic acid from water using surface-modified activated carbon and electro-assisted desorption",
+   "doi": "10.1016/j.jhazmat.2022.129051",
+   "license": "订阅",
+   "depth": "摘要",
+   "studied": "用改性活性炭毡吸附 TFA、再用低电压辅助脱附回收",
+   "method": "表面去官能化并引入阴离子交换位点的活性炭毡；共存 Cl⁻、SO₄²⁻、NO₃⁻ 的竞争吸附实验",
+   "finding": "在 Cl⁻、SO₄²⁻ 存在下仍对 TFA 有高亲和力；电辅助脱附回收率 87% 以上；NO₃⁻ 会明显共吸附"
+  },
+  "austin2024": {
+   "cite": "Austin, Purohit, Thomsen 等 2024",
+   "journal": "Environmental Science & Technology 58",
+   "title": "Hydrothermal Destruction and Defluorination of Trifluoroacetic Acid (TFA)",
+   "doi": "10.1021/acs.est.3c09404",
+   "license": "订阅（ChemRxiv 有预印本）",
+   "depth": "摘要",
+   "studied": "压缩液态水中 TFA 的热分解与加碱矿化",
+   "method": "150–250 °C、低于 30 MPa 的水热反应，考察 NaOH 的作用",
+   "finding": "限速步骤是热脱羧，生成 CHF₃ 和 CO₂；加 NaOH 后 CHF₃ 进一步矿化为 F⁻、甲酸盐和碳酸盐；TFA 消失速率与 NaOH 浓度基本无关"
+  },
+  "kim2000": {
+   "cite": "Kim, Suidan, Wallington 等 2000",
+   "journal": "Environmental Engineering Science 17",
+   "title": "Biodegradability of Trifluoroacetic Acid",
+   "doi": "10.1089/ees.2000.17.337",
+   "license": "订阅",
+   "depth": "摘要",
+   "studied": "厌氧条件下 TFA 能否被生物降解",
+   "method": "长期运行（约 90 周）的工程化厌氧反应器",
+   "finding": "只观察到共代谢降解；同期多个实验室未能重复 1994 年报道的快速降解"
+  },
+  "zhang2023atm": {
+   "cite": "Zhang, Zhang, Ma, Quan 2023",
+   "journal": "Atmospheric Environment",
+   "title": "Atmospheric chemistry of CF₃C≡CH: Kinetics, products, mechanism of gas-phase reaction with OH radicals, and atmospheric implications — an effort for novel 'class' of refrigerant",
+   "doi": "10.1016/j.atmosenv.2022.119467",
+   "license": "订阅",
+   "depth": "仅题目",
+   "studied": "新型制冷剂候选物 3,3,3-三氟丙炔（CF₃C≡CH）与大气 OH 自由基反应的速率、产物和机理（权恒道课题组）",
+   "method": "待精读原文核实",
+   "finding": "待精读原文核实。它代表课题组已有的'含氟气体大气降解'研究基础，与 TFA 的大气生成直接相关"
+  },
+  "keshav2007": {
+   "cite": "Keshav 2007",
+   "journal": "ACM SIGCOMM Computer Communication Review 37: 83–84",
+   "title": "How to read a paper",
+   "doi": "10.1145/1273445.1273458",
+   "license": "订阅（作者主页有免费版）",
+   "depth": "全文（广为人知的两页短文）",
+   "studied": "研究者高效读论文的方法",
+   "method": "经验总结",
+   "finding": "提出'三遍阅读法'：第一遍 5–10 分钟看标题、摘要、引言、小标题和结论，判断是否值得读；第二遍约 1 小时看懂图表和主要论证；第三遍在脑中'重做'一遍研究，找出隐含假设和问题"
   }
  },
  "figs": {
@@ -5444,6 +7743,24 @@
    "what": "A：单电子转移，TFA 在光生空穴或阳极上被氧化成 CF₃CO₂•，再脱羧；B：先让 TFA 衍生物与给体形成电子给体–受体（EDA）复合物，光照下电子转移；C：TFA 根与金属配位，光照下发生 LMCT。",
    "how": "三条路线的终点相同（CF₃• + CO₂），区别在'电子从哪里、以什么方式被拿走'。",
    "key": "路线 C 与 Guo 2025 同属 LMCT。合成化学家想把 CF₃• 接到药物分子上，环境化学家想让 CF₃• 继续脱氟矿化；起点相同，目的相反。这说明有机合成领域积累的 LMCT 知识（如 Fe、Ag、Ce 配合物）可以直接借鉴到 TFA 降解中。"
+  },
+  "sinha-f4": {
+   "file": "img/CSSC-19-e202502358-g007.jpg",
+   "paper": "sinha2026",
+   "label": "Sinha 2026 原文 Figure 4",
+   "title": "TFA 电解前后的 ¹⁹F NMR 谱与降解、脱氟对比",
+   "what": "A 是乙腈电解液中 36 mM TFA（图中记作 CF₃A）在铜(I) 催化恒电流电解前（下，红）和电解后（上，绿）的 ¹⁹F NMR 谱。带星号的两个峰是作为内标加入的 TBAPF₆。B 是四种短链全氟羧酸电解 8 h 后的降解率（橙）和 F⁻ 回收率（绿）。",
+   "how": "A 图横轴是化学位移（ppm），越往右越负；每种含氟环境在固定位置出峰。电解前 −76.9 ppm 的强峰就是 TFA；电解后这个峰消失，−75.1 ppm 出现一个新峰（作者标为脱羧后的产物）。内标峰的高度不变，可以拿来比较其他峰的面积变化。B 图每组两根柱子，左边橙色是母体降解率，右边绿色是 F⁻ 回收率。",
+   "key": "B 图里 TFA 降解约 67%，F⁻ 回收只有约 15%：<b>大部分氟没有变成 F⁻，而是留在了新的含氟产物里</b>（A 图那个 −75.1 ppm 的峰）。这是'降解率不等于脱氟率'最直观的真实例子，也说明 ¹⁹F NMR 能直接看到这些'去向不明'的氟。"
+  },
+  "kim-f5": {
+   "file": "img/41467_2024_52630_Fig5_HTML.jpg",
+   "paper": "kim2024",
+   "label": "Kim 2024 原文 Fig. 5",
+   "title": "TFA 浓度对去除率、速率和能耗的影响",
+   "what": "上排是 TFA，下排是 PFPrA。a、d：初始浓度 1–1000 µM 时的去除率。b、e：10 µM TFA 与 10 mM Cl⁻ 共存时，进料通道中两者浓度随时间的变化。c、f：去除每毫摩尔目标物所需的能量。",
+   "how": "c 图纵轴是对数坐标（每格 10 倍）。蓝色方块只把能耗算在 PFAS 头上，红色圆点把能耗算在'NaCl + PFAS'一起去除的头上。",
+   "key": "蓝线从 1 µM 时约 3000 kJ/mmol 降到 1 mM 时约 3 kJ/mmol：<b>污染物越稀，单位能耗越高</b>，相差约一千倍。这就是为什么低浓度 TFA 不宜直接销毁，而要先浓缩。作者主张按'脱盐 + 去除 PFAS'一起算能耗（红线，约 0.3 kJ/mmol，与浓度无关），这种算法本身也值得讨论：同一组数据换一种分母，结论的观感完全不同。"
   }
  },
  "route": [
@@ -5567,7 +7884,11 @@
   },
   {
    "date": "2026-11-29",
-   "summary": "更新：知识点按两层能力聚类归类（8 个能力簇，归入基础知识 / 专精方向知识 / 研究方法 / 读文献能力 4 个大类），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 61 个知识点、50 道题"
+   "summary": "第二批：第 6–10 课（环境科学、降解原理进阶、技术路线全景、实验与测量、文献研读与研究设计），新增 12 篇论文卡片、2 张原图、46 道题"
+  },
+  {
+   "date": "2026-11-29",
+   "summary": "更新：知识点按两层能力聚类归类（8 个能力簇，归入基础知识 / 专精方向知识 / 研究方法 / 读文献能力 4 个大类），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 61 个知识点、96 道题"
   }
  ],
  "course_notes": [

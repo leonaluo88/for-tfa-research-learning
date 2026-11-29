@@ -62,7 +62,7 @@ L5 = {"id": "L5", "title": "降解原理节选：LMCT、脱羧与脱氟指标", 
  {"title": "这节课解决什么问题", "min": 2, "points": [], "en": "", "role": 0, "body": r"""
 <p>上一课的结论是：•OH 打不开 TFA，必须另找进攻点。这节课讲方向 2 用到的那条路：<b>用光让铜从 TFA 的羧酸根上"借走"一个电子 → 羧基以 CO<sub>2</sub> 形式脱掉 → CF<sub>3</sub>• 一步步吐出三个氟</b>。最后讲怎样用数据证明氟真的被"吐"出来了。</p>
 <p class="lbl">学完你应该能：</p><ol><li>画出 LMCT 的电子去向；</li><li>写出脱羧反应；</li><li>按步骤写出 CF<sub>3</sub>• 怎样释放三个 F⁻；</li><li>说明 CHF<sub>3</sub> 为什么是要专门检测的副产物；</li><li>根据数据算脱氟率和氟质量平衡。</li></ol>
-<p class="small">本课是"降解化学原理"模块中与方向 2 直接相关的部分；活性物种家族、动力学进阶、电化学等内容在后续批次补上。</p>"""},
+<p class="small">本课是"降解化学原理"模块中与方向 2 直接相关的部分；活性物种家族、动力学进阶、能效指标和电化学在<a href="#lesson-L7-0">第 7 课</a>。</p>"""},
  {"title": "LMCT：光把电子从配体推给金属", "min": 12, "points": ["d-lmct"], "en": "ligand-to-metal charge transfer (LMCT)", "role": 1, "body": r"""
 <p>回忆第 3 课：配合物里电子可以从配体的轨道跳到金属的空轨道。如果这种跳跃由光驱动，就叫<b>配体到金属的电荷转移</b>（LMCT）。效果是：</p>
 <div class="def">$$[\mathrm{Cu^{II}}\!-\!\mathrm{O_2CCF_3}]^{+}\ \xrightarrow{\ h\nu\ }\ \mathrm{Cu^{I}}\ +\ \mathrm{CF_3COO^{\bullet}}$$

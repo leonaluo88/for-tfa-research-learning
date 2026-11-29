@@ -182,6 +182,7 @@ kbd{font-family:"JetBrains Mono",monospace;font-size:11px;border:1px solid var(-
 .plist tr.grp th{background:transparent;border-bottom:2px solid var(--c);color:var(--ink);font-size:15px;padding-top:16px}
 .jump{margin-top:6px}
 /* 证据与文献 */
+pre.code{background:var(--soft,#f4f6f8);border:1px solid var(--line);border-radius:8px;padding:12px 14px;overflow-x:auto;font:12.5px/1.6 "JetBrains Mono",ui-monospace,monospace;white-space:pre}
 .evid{margin-top:22px;padding-top:14px;border-top:2px solid var(--line)}
 .evid>h3{font-size:16px;margin:0 0 10px;color:var(--teal)}
 .pcard{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:var(--soft)}
@@ -374,7 +375,7 @@ function renderStep(){
  }else{title='逻辑主线';head=`<span>第 ${i+1} 步 · 约 5 分钟</span><span>回顾整课</span>`;
   body=`<p>不看细节，只看因果：这一课从什么问题出发，用什么思路和做法，得到什么结果，又留下什么新问题。每一环都可以点回对应的步骤。</p>${storyHTML(l)}`;qs=[MLQ['ml-'+l.id]];
   const ni=D.lessons.findIndex(x=>x.id===l.id)+1;if(ni<D.lessons.length)body+=`<p class="note">下一课：<a href="#lesson-${D.lessons[ni].id}-0">${D.lesson_label[D.lessons[ni].id]}　${esc(D.lessons[ni].title)}</a></p>`;
-  else body+=`<p class="note">这是第一批的最后一课。环境科学、方法精读、分析与实验、研究设计四个模块会在下一批生成；在"总览 → 地图"里可以看到它们的位置。</p>`}
+  else body+=`<p class="note">这是目前的最后一课。建议回到"刷题"把未掌握的题过一遍，再按第 10 课第 6 步写出你的一页纸计划，拿去和导师讨论。</p>`}
  const role=last?4:(l.steps[i].role||0);
  const pos=`<div class="pos">${ROLE.map((r,j)=>`<span class="${j===role?'on':''}">${r}</span>`).join('')}</div>`;
  const tip=S.tips.lesson?'':`<div class="tip">一次只看一步：读完正文，做下面的自测题，再点"下一步"。没把握的题不要勾"已掌握"。<button data-tipclose="lesson">知道了</button></div>`;
@@ -487,11 +488,11 @@ function selectPt(id){
  const p=P[id];const qs=D.questions.filter(q=>q.points.includes(id));const qm=qs.filter(q=>S.mq[q.id]).length;
  const where=(p.where||[]).map(([l,i])=>`<a href="#lesson-${l}-${i}">${D.lesson_label[l]} 第 ${i+1} 步</a>`);
  const together=[...new Set((p.where||[]).flatMap(([l,i])=>Lm[l].steps[i].points).filter(x=>x!==id))];
- const jump=(p.where||[]).length?`<button class="pri jump" onclick="location.hash='lesson-${p.where[0][0]}-${p.where[0][1]}'">去课堂学这个知识点</button>`:'<p class="small">这个知识点的课堂下一批生成。</p>';
+ const jump=(p.where||[]).length?`<button class="pri jump" onclick="location.hash='lesson-${p.where[0][0]}-${p.where[0][1]}'">去课堂学这个知识点</button>`:'<p class="small">这个知识点暂未安排课堂。</p>';
  $('#panel').innerHTML=`<div class="small"><span class="dot" style="display:inline-block;background:${Cm[p.cat].color}"></span> ${esc(Cm[p.cat].name)} › ${esc(Km[p.cluster].name)} · #${p.no} · ${esc(Mm[p.module].name)}</div><h3 style="font-size:18px;margin:4px 0 8px">${esc(p.title)}</h3><p style="margin:0 0 8px">${esc(p.full)}</p>
  <p style="margin:0 0 8px"><b>掌握标准：</b>${esc(p.mastery)}</p>
  <p style="margin:0 0 8px"><b>直接前置：</b>${p.pre.length?p.pre.map(e=>ptag(e.id)+(e.kind==='soft'?'<span class="small">（只用到：'+esc(e.why||'部分概念')+'）</span>':'')).join('、'):'无'}</p>
- <p style="margin:0 0 8px"><b>在课堂里：</b>${where.length?where.join('、'):'<span class="small">下一批生成</span>'}</p>
+ <p style="margin:0 0 8px"><b>在课堂里：</b>${where.length?where.join('、'):'<span class="small">暂未安排</span>'}</p>
  ${together.length?`<p style="margin:0 0 8px"><b>同一步一起讲：</b>${together.map(ptag).join('、')}</p>`:''}
  <p style="margin:0 0 8px"><b>题目：</b>${qs.length?`${qm}/${qs.length} 已掌握`:'暂无'}</p>
  <p class="small" style="margin:0 0 8px">来源：${p.src.map(s=>srcLabel(s.source)).join('；')}</p>
@@ -515,7 +516,7 @@ $('#mapwrap').addEventListener('click',e=>{const tc=e.target.closest('[data-tipc
 // ---------- 学习路径 ----------
 function renderRoute(){
  $('#route').innerHTML=`<h2 style="font-size:22px;margin:4px 0 6px">学习路径</h2><p class="small" style="margin:0 0 12px">学习者：${esc(D.course.learner)}。重点：${esc(D.course.focus)}。按每周 10–15 小时估算，不设上限。</p>`+D.route.map(r=>`<div class="stage"><h3>${esc(r.stage)}</h3><div class="small">${esc(r.weeks)}</div><p style="margin:6px 0"><b>目标：</b>${esc(r.goal)}</p>
- <p style="margin:6px 0"><b>课堂：</b>${r.lessons.length?r.lessons.map(id=>`<a href="#lesson-${id}-0">${D.lesson_label[id]}　${esc(Lm[id].title)}</a>`).join('；'):'<span class="small">下一批生成</span>'}</p>
+ <p style="margin:6px 0"><b>课堂：</b>${r.lessons.length?r.lessons.map(id=>`<a href="#lesson-${id}-0">${D.lesson_label[id]}　${esc(Lm[id].title)}</a>`).join('；'):'<span class="small">暂未安排</span>'}</p>
  <p style="margin:6px 0"><b>资源：</b>${r.res.map(srcLabel).join('；')}</p><p style="margin:6px 0"><b>检验：</b>${esc(r.check)}</p></div>`).join('')+
  `<div class="stage"><h3>本次更新</h3>${D.changelog.map(c=>`<p style="margin:4px 0">${esc(c.date)}：${esc(c.summary)}</p>`).join('')}</div>`}
 // ---------- 视图与路由 ----------
