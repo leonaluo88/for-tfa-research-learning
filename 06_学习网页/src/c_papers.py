@@ -173,3 +173,40 @@ FIGS.update({
    "how": "c 图纵轴是对数坐标（每格 10 倍）。蓝色方块只把能耗算在 PFAS 头上，红色圆点把能耗算在'NaCl + PFAS'一起去除的头上。",
    "key": "蓝线从 1 µM 时约 3000 kJ/mmol 降到 1 mM 时约 3 kJ/mmol：<b>污染物越稀，单位能耗越高</b>，相差约一千倍。这就是为什么低浓度 TFA 不宜直接销毁，而要先浓缩。作者主张按'脱盐 + 去除 PFAS'一起算能耗（红线，约 0.3 kJ/mmol，与浓度无关），这种算法本身也值得讨论：同一组数据换一种分母，结论的观感完全不同。"},
 })
+
+# ---- 2026-12-02 增补：Zotero 中新存的全文 ----
+PAPERS["visscher1994"].update({"depth": "全文", "license": "订阅（已通过墨尔本大学访问存入 Zotero）",
+  "studied": "沉积物微生物能否降解痕量 TFA", "method": "¹⁴C 标记 TFA（0.185–1.85 µM），盐沼和淡水湖沉积物泥浆，厌氧（产甲烷、硫酸盐还原、硝酸盐）和有氧条件，灭菌与抑制剂对照",
+  "finding": "产甲烷条件下 TFA 依次经二氟乙酸、单氟乙酸、乙酸变为 CH₄，7 天转化约 66–80%；有氧时只在 TFA 低于 0.463 µM 时生成 CHF₃；1 µM 以上的 TFA 抑制产甲烷；后续多个实验室未能重复"})
+PAPERS["jiao2022"].update({"depth": "全文", "license": "订阅（已存入 Zotero）",
+  "studied": "UV/碘化钾产生的水合电子能否在水中使 TFA 脱氟", "method": "740 mL 不锈钢反应器、15 W 低压汞灯 254 nm；0.05 mM TFA、0.2 mM KI、pH 11、通氮除氧；无光、无 KI、通氧、氧化法对照；IC、GC-MS 测产物；激光闪光光解确认 e⁻aq",
+  "finding": "48 h 降解 95.7%、脱氟 91.4%；k = 0.147 h⁻¹；24 h 氟回收接近 100%、碳回收 91.7%；同条件下 UV/过硫酸盐脱氟只有 32.9%；pH 11 最佳，pH 13 与 pH 6 一样差；EE/O = 326.3 kWh m⁻³ order⁻¹；气相检出少量 CHF₃ 和 CF₄"})
+PAPERS["dekant2023"].update({"depth": "全文", "license": "订阅（已存入 Zotero）",
+  "finding": "大鼠 90 天研究 NOAEL 约 10 mg/kg/天（肝脏变大为主要效应）；人尿排出半衰期约 42 h；饮用水最高值 4.8 µg/L 时 MoE 为 62 500，膳食暴露的 MoE 为 4 000（膳食是主要途径）；作者认为不构成健康风险（早于 2026 年 RAC 建议和 EFSA 下调 ADI）"})
+PAPERS["freeling2020"].update({"depth": "全文", "license": "订阅（已存入 Zotero）",
+  "method": "德国 8 个站点、12 个月（2018.2–2019.1）、1187 个降水样品",
+  "finding": "中位数 0.210 µg/L，降水量加权平均 0.335 µg/L，最高 38 µg/L；全年湿沉降 190 µg/m²（全德约 68 t）；加权平均比 1995/96 年高 3–4 倍；夏季浓度和沉降最高，与光化学 •OH 增多一致"})
+PAPERS["scheurer2017"].update({"depth": "全文", "license": "订阅（已存入 Zotero）",
+  "finding": "内卡河排放点下游 5.4–140 µg/L（上游约 1 µg/L），河岸过滤自来水超过 20 µg/L；臭氧化和颗粒活性炭无效，离子交换部分去除，反渗透中试产水始终低于检出限；污水厂去除不了 TFA；臭氧化含 CF₃ 的药物和农药会生成 TFA（氟西汀、呋草酮约 40%，氟吡菌酰胺 32%，氟噻草胺 19%）"})
+PAPERS["ohagan2008"].update({"depth": "全文", "license": "订阅（已存入 Zotero）",
+  "finding": "C–F 键解离能 105.4 kcal/mol，是有机化学中最强的单键（C–C 83.1）；同一碳上氟越多，C–F 越强越短（CH₃F 107 → CF₄ 116 kcal/mol）；强度主要来自 Cδ+ 与 Fδ− 的静电吸引；F⁻ 是很差的离去基团，但相邻有负电荷时易发生 E1cB 消除"})
+PAPERS["bentel2019"].update({"depth": "全文", "license": "ACS AuthorChoice（允许非商业转载）",
+  "finding": "C3–C11 全氟羧酸 48 h 脱氟都停在约 55%，TFA 衰减最慢但脱氟 98.2%；TFA 的衰减与脱氟同步，二氟、单氟乙酸最高只脱氟 78% 和 57%，说明 TFA 并非逐个摘氟；作者用（更早文献提出的）DHEH 解释链缩短，并推算长链 PFCA 第一步约 75% 走 H/F 交换；TFA 中 C–F 键解离能约 118–123 kcal/mol"})
+PAPERS.update({
+ "solomon2016": {"cite": "Solomon, Velders, Wilson 等 2016", "journal": "Journal of Toxicology and Environmental Health, Part B 19: 289–304", "title": "Sources, fates, toxicity, and risks of trifluoroacetic acid and its salts: Relevance to substances regulated under the Montreal and Kyoto Protocols",
+   "doi": "10.1080/10937404.2016.1175981", "license": "订阅（已存入 Zotero）", "depth": "全文（重点部分）",
+   "studied": "TFA 的来源、归宿、毒性，以及《蒙特利尔议定书》管控物质对 TFA 风险的贡献", "method": "综述 + 到 2050 年的最坏情景估算",
+   "finding": "海洋约 200 ng/L、千年以上深层水约 160 ng/L，作者认为海洋 TFA 大部分是天然的，但地表淡水中的 TFA 更可能是人为的；HFC-134a 的 TFA 平均摩尔产率约 21%；TFA 终端汇为海洋、盐湖和干盐湖，半衰期可达数百年；藻类 NOEC 120 µg/L；结论：按当时预测，议定书管控物质产生的 TFA 风险很小，但仍需持续关注"},
+ "wu2026": {"cite": "Wu, Jia, Qing, 权恒道（Quan） 2026", "journal": "精细化工 43(3): 474–485", "title": "三氟乙酸的污染现状、趋势分析及对策",
+   "doi": "10.13550/j.jxhg.20250110", "license": "订阅", "depth": "摘要",
+   "studied": "TFA 污染的现状、趋势与对策（权恒道课题组综述）", "method": "综述",
+   "finding": "TFA 主要来自第三代（HFC）和第四代（HFO）ODS 替代品的降解，四氟丙烯的 TFA 摩尔转化率高达 100%；部分水体超过安全阈值，现有 PFAS 水处理技术无法有效去除；建议统一全球 PFAS 定义、将 TFA 纳入监管，并发展零 ODP、低 GWP、降解不产生 TFA 的第五代 ODS 替代品"},
+ "joudan2021": {"cite": "Joudan, De Silva, Young 2021", "journal": "Environmental Science: Processes & Impacts", "title": "Insufficient evidence for the existence of natural trifluoroacetic acid",
+   "doi": "10.1039/d1em00306b", "license": "未核实", "depth": "仅题目",
+   "studied": "海洋天然 TFA 来源的证据是否充分", "method": "待读原文", "finding": "待读原文。从题目看，作者认为天然 TFA 存在的证据不足，与 Solomon 2016 的观点相反"},
+})
+FIGS["bentel-f6"] = {"file": "img/bentel2019_fig6.png", "paper": "bentel2019", "label": "Bentel 2019 原文 Figure 6",
+  "title": "三氟、二氟、单氟乙酸在 UV/亚硫酸盐中的衰减与脱氟",
+  "what": "上图 (a) 是三种氟代乙酸的剩余比例 C/C₀ 随时间的变化，下图 (b) 是它们各自的脱氟率。条件：25 µM 底物、10 mM 亚硫酸钠、pH 9.5、18 W 低压汞灯 254 nm、20 °C。",
+  "how": "横轴都是反应时间（0–48 h）。比较时注意两件事：同一种物质的 a、b 两条曲线是否同步；三种物质在 b 图中的最终高度。橙色圆点是 TFA，绿色菱形是 DFA，黄色方块是 MFA。",
+  "key": "TFA 的脱氟率最终接近 100%，高于 DFA（约 78%）和 MFA（约 57%）；而且 TFA 的消失与脱氟几乎同步。<b>如果 TFA 是一个个摘氟、依次变成 DFA 和 MFA，它的脱氟率不可能超过 DFA 和 MFA</b>，所以这张图否定了逐步脱氟的设想，支持 DHEH 那种'一次放出全部氟'的路径。"}

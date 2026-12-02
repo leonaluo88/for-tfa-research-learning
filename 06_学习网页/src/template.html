@@ -198,6 +198,9 @@ mark.sh{background:light-dark(#ffe98a,#6b5a00);color:inherit;border-radius:2px;p
 mark.sh.cur{background:light-dark(#ff9b3d,#c76a00);color:light-dark(#000,#fff);box-shadow:0 0 0 2px light-dark(#ff9b3d,#c76a00)}
 #pad.searching{outline:2px solid #ff9b3d;border-radius:14px}
 @media(max-width:700px){#sbox{flex:1 1 100%;order:5}}
+.newdot{display:inline-block;margin-left:5px;font-size:10.5px;padding:0 5px;border-radius:6px;background:color-mix(in srgb,var(--teal) 15%,transparent);color:var(--teal);vertical-align:1px}
+.upd{margin:18px 0 6px;padding:12px 14px 6px;border:1px dashed var(--teal);border-radius:10px;background:color-mix(in srgb,var(--teal) 5%,transparent)}
+.updtag{display:inline-block;font-size:12px;color:var(--teal);font-weight:600;margin-bottom:4px}
 pre.code{background:var(--soft,#f4f6f8);border:1px solid var(--line);border-radius:8px;padding:12px 14px;overflow-x:auto;font:12.5px/1.6 "JetBrains Mono",ui-monospace,monospace;white-space:pre}
 .evid{margin-top:22px;padding-top:14px;border-top:2px solid var(--line)}
 .evid>h3{font-size:16px;margin:0 0 10px;color:var(--teal)}
@@ -367,7 +370,7 @@ function refreshSide(){
   const has=u.lessons.includes(L);const open=S.units[ui]!==undefined?S.units[ui]:has;
   let rows=u.lessons.map(id=>{const l=Lm[id];const c=Mm[l.module].color;const d=lessonDone(id),n=nSteps(id);
    let r=`<div class="lrow ${id===L?'cur':''}" data-go="${id}"><span class="dot" style="background:${c}"></span><span>${D.lesson_label[id]}　${esc(l.title)}</span><span class="tagp">${d}/${n}</span></div>`;
-   if(id===L){r+=`<div class="steps"><button class="mlbtn" data-story="${id}">本课主线</button>`+[...l.steps.map(s=>s.title),'逻辑主线'].map((t,i)=>{const k=stepKey(id,i);return `<div class="st ${i===S.curStep?'on':''} ${S.sd[k]?'done':''}" data-step="${i}"><span class="n">${S.sd[k]?'✓':i+1}</span><span>${esc(t)}</span><span class="tm">${S.time[k]?fmt(S.time[k]):''}</span></div>`}).join('')+'</div>'}
+   if(id===L){r+=`<div class="steps"><button class="mlbtn" data-story="${id}">本课主线</button>`+[...l.steps.map(s=>s.title),'逻辑主线'].map((t,i)=>{const k=stepKey(id,i);return `<div class="st ${i===S.curStep?'on':''} ${S.sd[k]?'done':''}" data-step="${i}"><span class="n">${S.sd[k]?'✓':i+1}</span><span>${esc(t)}${l.steps[i]&&l.steps[i].updated?'<span class="newdot" title="2026-12 有增补内容">增补</span>':''}</span><span class="tm">${S.time[k]?fmt(S.time[k]):''}</span></div>`}).join('')+'</div>'}
    return r}).join('');
   if(u.pending)rows+=`<div class="lrow pend"><span class="dot" style="background:var(--line)"></span><span>${esc(u.pending)}</span></div>`;
   h+=`<details class="unit" data-u="${ui}" ${open?'open':''}><summary><span>${esc(u.name)}</span><span class="tagp">${u.lessons.length?u.lessons.reduce((a,id)=>a+lessonDone(id),0)+'/'+u.lessons.reduce((a,id)=>a+nSteps(id),0):'待生成'}</span></summary>${rows}</details>`});

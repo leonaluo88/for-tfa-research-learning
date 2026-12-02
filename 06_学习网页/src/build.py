@@ -10,6 +10,7 @@ from c_questions2 import Q2
 from c_questions import Q
 from c_papers import PAPERS, FIGS
 from c_evidence import E as EVID
+from c_supplement import FIXES, SUP
 Q = Q + Q2
 from c_points import ABBR
 import html as _html
@@ -72,6 +73,11 @@ for k in EVID:
         if (x[0]=='paper' and x[1] not in PAPERS) or (x[0]=='fig' and x[1] not in FIGS): errs.append(f"{k} 引用不存在 {x}")
 for L in LESSONS:
     for i, s in enumerate(L["steps"]):
+        for (fl, fi, fo, fn) in FIXES:
+            if fl == L["id"] and fi == i:
+                if fo not in s["body"]: errs.append(f"{fl} 步{fi} 更正未命中：{fo[:30]}")
+                s["body"] = s["body"].replace(fo, fn)
+        if (L["id"], i) in SUP: s["body"] = s["body"] + SUP[(L["id"], i)]; s["updated"] = True
         for x in re.findall(r'\[\[(paper|fig):([\w-]+)\]\]', s["body"]):
             if (x[0]=='paper' and x[1] not in PAPERS) or (x[0]=='fig' and x[1] not in FIGS): errs.append(f"{L['id']} 步{i} 引用不存在 {x}")
         inl = re.findall(r'\[\[paper:([\w-]+)\]\]', s["body"]) + [FIGS[f]['paper'] for f in re.findall(r'\[\[fig:([\w-]+)\]\]', s["body"]) if f in FIGS]
@@ -167,7 +173,7 @@ svg = re.sub(r'<!--.*?-->', '', svg, flags=re.S)
 course = {"course": COURSE, "cats": CATS, "clusters": CLUSTERS, "modules": MODULES, "sources": SOURCES, "points": POINTS, "storyline": STORYLINE,
           "lessons": LESSONS, "lesson_label": LESSON_LABEL, "units": UNITS, "questions": Q,
           "glossary": [{"zh": a, "en": b, "def": c} for a, b, c in GLOSSARY] + [{"zh": f"{a}（{b}）", "en": c, "def": d, "abbr": a} for a, b, c, d in ABBR], "papers": PAPERS, "figs": FIGS, "route": ROUTE,
-          "changelog": [{"date": "2026-11-29", "summary": "第一批：全路线拓扑图 + 第 0–5 课 + 方向 2 专题"}, {"date": "2026-11-29", "summary": "第二批：第 6–10 课（环境科学、降解原理进阶、技术路线全景、实验与测量、文献研读与研究设计），新增 12 篇论文卡片、2 张原图、46 道题"}, {"date": "2026-11-29", "summary": "更新：知识点按两层能力聚类归类（8 个能力簇，归入基础知识 / 专精方向知识 / 研究方法 / 读文献能力 4 个大类），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 %d 个知识点、%d 道题" % (len(POINTS), len(Q))}],
+          "changelog": [{"date": "2026-11-29", "summary": "第一批：全路线拓扑图 + 第 0–5 课 + 方向 2 专题"}, {"date": "2026-11-29", "summary": "第二批：第 6–10 课（环境科学、降解原理进阶、技术路线全景、实验与测量、文献研读与研究设计），新增 12 篇论文卡片、2 张原图、46 道题"}, {"date": "2026-12-02", "summary": "内容增补：精读 Zotero 中新存的 8 篇全文，在第 4、5、6、8、9 课的 11 个步骤加入增补块，新增 3 张论文卡片、1 张原文图、6 道题，更正 5 处表述"}, {"date": "2026-11-29", "summary": "更新：知识点按两层能力聚类归类（8 个能力簇，归入基础知识 / 专精方向知识 / 研究方法 / 读文献能力 4 个大类），新增读文献能力模块（3 个知识点）；课堂支持方向键和屏幕方向键；修复拓扑图点击无反应，新增知识点搜索与跳转。现共 %d 个知识点、%d 道题" % (len(POINTS), len(Q))}],
           "course_notes": [{"date": "2026-11-29", "note": "学习者化学基础薄弱：先讲直觉与日常类比，每个化学术语首次出现时解释；研究方向 2（水相 Cu–LMCT）为重点，后续批次的讲解尽量与方向 2 建立联系。"}]}
 os.makedirs("site/data", exist_ok=True)
 json.dump(course, open("site/data/course.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
